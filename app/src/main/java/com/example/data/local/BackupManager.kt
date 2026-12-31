@@ -13,7 +13,10 @@ data class BackupPayload(
     val savedWords: List<SavedWordEntity>,
     val notes: List<NoteEntity>,
     val dailyActivity: List<DailyActivityEntity>,
-    val skills: List<SkillStatEntity>
+    val skills: List<SkillStatEntity>,
+    val shopInventory: List<ShopInventoryEntity> = emptyList(),
+    val purchaseHistory: List<PurchaseHistoryEntity> = emptyList(),
+    val questClaims: List<QuestClaimEntity> = emptyList()
 )
 
 object BackupManager {
@@ -48,6 +51,18 @@ object BackupManager {
                             put("xpToday", s.xpToday)
                             put("correctAnswersTotal", s.correctAnswersTotal)
                             put("wrongAnswersTotal", s.wrongAnswersTotal)
+                            put("streakFreezesOwned", s.streakFreezesOwned)
+                            put("xpBoostLessonsRemaining", s.xpBoostLessonsRemaining)
+                            put("lessonHintsOwned", s.lessonHintsOwned)
+                            put("equippedAvatarId", s.equippedAvatarId)
+                            put("equippedThemeId", s.equippedThemeId)
+                            put("equippedBadgeId", s.equippedBadgeId)
+                            put("highestUnlockedLevel", s.highestUnlockedLevel)
+                            put("wordsLearnedToday", s.wordsLearnedToday)
+                            put("conversationsCompletedToday", s.conversationsCompletedToday)
+                            put("listeningCompletedToday", s.listeningCompletedToday)
+                            put("speakingCompletedToday", s.speakingCompletedToday)
+                            put("mistakesReviewedToday", s.mistakesReviewedToday)
                         })
                     }
 
@@ -113,6 +128,37 @@ object BackupManager {
                             })
                         }
                     })
+
+                    put("shopInventory", JSONArray().apply {
+                        payload.shopInventory.forEach { inv ->
+                            put(JSONObject().apply {
+                                put("itemId", inv.itemId)
+                                put("quantity", inv.quantity)
+                                put("isEquipped", inv.isEquipped)
+                                put("purchasedAt", inv.purchasedAt)
+                            })
+                        }
+                    })
+
+                    put("purchaseHistory", JSONArray().apply {
+                        payload.purchaseHistory.forEach { h ->
+                            put(JSONObject().apply {
+                                put("itemId", h.itemId)
+                                put("itemTitleBn", h.itemTitleBn)
+                                put("costCoins", h.costCoins)
+                                put("purchasedAt", h.purchasedAt)
+                            })
+                        }
+                    })
+
+                    put("questClaims", JSONArray().apply {
+                        payload.questClaims.forEach { c ->
+                            put(JSONObject().apply {
+                                put("claimKey", c.claimKey)
+                                put("claimedAt", c.claimedAt)
+                            })
+                        }
+                    })
                 }
 
                 val out = context.contentResolver.openOutputStream(uri)
@@ -133,10 +179,10 @@ object BackupManager {
                 val stats = statsObj?.let { s ->
                     LearnerStatsEntity(
                         id = 1,
-                        totalXp = s.optInt("totalXp", 0),
-                        coins = s.optInt("coins", 0),
-                        starsTotal = s.optInt("starsTotal", 0),
-                        streakDays = s.optInt("streakDays", 0),
+                        totalXp = s.optInt("totalXp", 0).coerceAtLeast(0),
+                        coins = s.optInt("coins", 0).coerceAtLeast(0),
+                        starsTotal = s.optInt("starsTotal", 0).coerceAtLeast(0),
+                        streakDays = s.optInt("streakDays", 0).coerceAtLeast(0),
                         hearts = s.optInt("hearts", 100).coerceIn(0, 100),
                         maxHearts = s.optInt("maxHearts", 100).coerceAtLeast(100),
                         lastActiveDate = s.optString("lastActiveDate", ""),
@@ -148,7 +194,19 @@ object BackupManager {
                         lessonsCompletedToday = s.optInt("lessonsCompletedToday", 0),
                         xpToday = s.optInt("xpToday", 0),
                         correctAnswersTotal = s.optInt("correctAnswersTotal", 0),
-                        wrongAnswersTotal = s.optInt("wrongAnswersTotal", 0)
+                        wrongAnswersTotal = s.optInt("wrongAnswersTotal", 0),
+                        streakFreezesOwned = s.optInt("streakFreezesOwned", 0).coerceAtLeast(0),
+                        xpBoostLessonsRemaining = s.optInt("xpBoostLessonsRemaining", 0).coerceAtLeast(0),
+                        lessonHintsOwned = s.optInt("lessonHintsOwned", 0).coerceAtLeast(0),
+                        equippedAvatarId = s.optString("equippedAvatarId", "default"),
+                        equippedThemeId = s.optString("equippedThemeId", "default"),
+                        equippedBadgeId = s.optString("equippedBadgeId", ""),
+                        highestUnlockedLevel = s.optInt("highestUnlockedLevel", 1).coerceIn(1, 100),
+                        wordsLearnedToday = s.optInt("wordsLearnedToday", 0),
+                        conversationsCompletedToday = s.optInt("conversationsCompletedToday", 0),
+                        listeningCompletedToday = s.optInt("listeningCompletedToday", 0),
+                        speakingCompletedToday = s.optInt("speakingCompletedToday", 0),
+                        mistakesReviewedToday = s.optInt("mistakesReviewedToday", 0)
                     )
                 }
 
@@ -235,7 +293,50 @@ object BackupManager {
                     }
                 }
 
-                BackupPayload(stats, progress, savedWords, notes, daily, skills)
+                val inventory = buildList {
+                    val arr = root.optJSONArray("shopInventory") ?: JSONArray()
+                    for (i in 0 until arr.length()) {
+                        val o = arr.getJSONObject(i)
+                        add(
+                            ShopInventoryEntity(
+                                itemId = o.getString("itemId"),
+                                quantity = o.optInt("quantity", 1).coerceAtLeast(1),
+                                isEquipped = o.optBoolean("isEquipped", false),
+                                purchasedAt = o.optLong("purchasedAt", System.currentTimeMillis())
+                            )
+                        )
+                    }
+                }
+
+                val purchases = buildList {
+                    val arr = root.optJSONArray("purchaseHistory") ?: JSONArray()
+                    for (i in 0 until arr.length()) {
+                        val o = arr.getJSONObject(i)
+                        add(
+                            PurchaseHistoryEntity(
+                                itemId = o.getString("itemId"),
+                                itemTitleBn = o.optString("itemTitleBn", ""),
+                                costCoins = o.optInt("costCoins", 0).coerceAtLeast(0),
+                                purchasedAt = o.optLong("purchasedAt", System.currentTimeMillis())
+                            )
+                        )
+                    }
+                }
+
+                val claims = buildList {
+                    val arr = root.optJSONArray("questClaims") ?: JSONArray()
+                    for (i in 0 until arr.length()) {
+                        val o = arr.getJSONObject(i)
+                        add(
+                            QuestClaimEntity(
+                                claimKey = o.getString("claimKey"),
+                                claimedAt = o.optLong("claimedAt", System.currentTimeMillis())
+                            )
+                        )
+                    }
+                }
+
+                BackupPayload(stats, progress, savedWords, notes, daily, skills, inventory, purchases, claims)
             }
         }
 }

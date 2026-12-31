@@ -71,7 +71,7 @@ interface NoteDao {
 
 @Dao
 interface HistoryDao {
-    @Query("SELECT * FROM history ORDER BY timestamp DESC LIMIT 50")
+    @Query("SELECT * FROM history ORDER BY timestamp DESC LIMIT 100")
     fun observeRecent(): Flow<List<HistoryEntity>>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
@@ -118,4 +118,46 @@ interface SkillStatDao {
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsert(stat: SkillStatEntity)
+}
+
+@Dao
+interface ShopInventoryDao {
+    @Query("SELECT * FROM shop_inventory")
+    fun observeAll(): Flow<List<ShopInventoryEntity>>
+
+    @Query("SELECT * FROM shop_inventory")
+    suspend fun getAllOnce(): List<ShopInventoryEntity>
+
+    @Query("SELECT * FROM shop_inventory WHERE itemId = :itemId")
+    suspend fun getById(itemId: String): ShopInventoryEntity?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsert(item: ShopInventoryEntity)
+}
+
+@Dao
+interface PurchaseHistoryDao {
+    @Query("SELECT * FROM purchase_history ORDER BY purchasedAt DESC LIMIT 100")
+    fun observeAll(): Flow<List<PurchaseHistoryEntity>>
+
+    @Query("SELECT * FROM purchase_history ORDER BY purchasedAt DESC LIMIT 100")
+    suspend fun getAllOnce(): List<PurchaseHistoryEntity>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insert(entry: PurchaseHistoryEntity)
+}
+
+@Dao
+interface QuestClaimDao {
+    @Query("SELECT * FROM quest_claims")
+    fun observeAll(): Flow<List<QuestClaimEntity>>
+
+    @Query("SELECT * FROM quest_claims")
+    suspend fun getAllOnce(): List<QuestClaimEntity>
+
+    @Query("SELECT * FROM quest_claims WHERE claimKey = :claimKey")
+    suspend fun getByKey(claimKey: String): QuestClaimEntity?
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insert(claim: QuestClaimEntity): Long
 }

@@ -42,7 +42,7 @@ fun PracticeHubScreen(
     onConsumePendingPrompt: () -> Unit,
     onRecordSpeakingPractice: (String, Int) -> Unit,
     onRecordListeningPractice: (String, Boolean) -> Unit = { _, _ -> },
-    onRecordGameReward: (String, Int, Int, Int, Int) -> Unit = { _, _, _, _, _ -> },
+    onRecordGameReward: (String, Int, Int, Int, Int, Boolean) -> Unit = { _, _, _, _, _, _ -> },
     onStartCoachRoleplay: (String) -> Unit,
     onPlayAudio: (String, Boolean) -> Unit,
     onToggleSaveWord: (VocabItem) -> Unit,

@@ -76,6 +76,8 @@ fun DashboardScreen(
     vocabCount: Int,
     onContinueLesson: (LessonInfo) -> Unit,
     onClaimDailyReward: () -> Unit = {},
+    onOpenCoinShop: () -> Unit = {},
+    onOpenLevelMap: () -> Unit = {},
     onOpenPetrolStation: () -> Unit,
     onOpenShopEnglish: () -> Unit,
     onOpenGames: () -> Unit = {},
@@ -117,9 +119,10 @@ fun DashboardScreen(
                         color = MaterialTheme.colorScheme.onBackground
                     )
                     Text(
-                        text = state.levelName,
+                        text = "${state.levelName} • লেভেল ম্যাপ দেখো ›",
                         style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
-                        color = GamePurple
+                        color = GamePurple,
+                        modifier = Modifier.clickable(onClick = onOpenLevelMap).testTag("home_level_map_link")
                     )
                 }
                 AriyanAvatar(
@@ -132,15 +135,15 @@ fun DashboardScreen(
             }
         }
 
-        // 2. Game Economy Bar: 100 Hearts | XP | Coins | Streak
+        // 2. Game Economy Bar: 100 Hearts | XP | Coins (opens Shop) | Streak
         item {
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 GameStatPill(Icons.Rounded.Favorite, "${state.stats.hearts}", GameCoralDark, GameCoralSoft, Modifier.weight(1f))
-                GameStatPill(Icons.Rounded.Star, "${state.stats.totalXp}", GamePurpleDark, GameLavender, Modifier.weight(1f))
-                GameStatPill(Icons.Rounded.MonetizationOn, "${state.stats.coins}", GameGoldDark, GameGoldSoft, Modifier.weight(1f))
+                GameStatPill(Icons.Rounded.Star, "${state.stats.totalXp}", GamePurpleDark, GameLavender, Modifier.weight(1f).clickable(onClick = onOpenLevelMap))
+                GameStatPill(Icons.Rounded.MonetizationOn, "${state.stats.coins}", GameGoldDark, GameGoldSoft, Modifier.weight(1f).clickable(onClick = onOpenCoinShop).testTag("home_coins_pill"))
                 GameStatPill(Icons.Rounded.LocalFireDepartment, "${state.stats.streakDays}d", GameOrangeDark, GameOrangeSoft, Modifier.weight(1f))
             }
         }
@@ -298,15 +301,19 @@ fun DashboardScreen(
                     HomeWorldTile("শপ ইংরেজি", "ক্রেতা সেবা", Icons.Rounded.Storefront, GameMintDark, GameMintSoft, onOpenShopEnglish, Modifier.weight(1f).testTag("home_shop_card"))
                 }
                 Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    HomeWorldTile("১০টি গেম", "খেলে শেখো", Icons.Rounded.SportsEsports, GameCoralDark, GameCoralSoft, onOpenGames, Modifier.weight(1f).testTag("home_games_card"))
+                    HomeWorldTile("১২টি গেম", "খেলে শেখো", Icons.Rounded.SportsEsports, GameCoralDark, GameCoralSoft, onOpenGames, Modifier.weight(1f).testTag("home_games_card"))
+                    HomeWorldTile("কয়েন শপ", "পাওয়ার-আপ ও থিম", Icons.Rounded.MonetizationOn, GameGoldDark, GameGoldSoft, onOpenCoinShop, Modifier.weight(1f).testTag("home_coin_shop_card"))
+                }
+                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     HomeWorldTile("কথা বলা", "মাইক অনুশীলন", Icons.Rounded.Mic, GamePurpleDark, GameLavender, onOpenSpeaking, Modifier.weight(1f).testTag("home_speak_card"))
+                    HomeWorldTile("১০০ লেভেল", "লেভেল ${state.levelNumber}/100", Icons.Rounded.Star, GameMintDark, GameMintSoft, onOpenLevelMap, Modifier.weight(1f).testTag("home_level_map_card"))
                 }
                 HomeWorldTile(
                     titleBn = "শব্দভান্ডার ও ফ্ল্যাশকার্ড (${vocabCount}টি যাচাইকৃত শব্দ)",
                     subtitle = "৩০টি টপিক • স্বাভাবিক বাংলা অনুবাদ",
                     icon = Icons.Rounded.Book,
-                    accent = GameGoldDark,
-                    softBg = GameGoldSoft,
+                    accent = GameOrangeDark,
+                    softBg = GameOrangeSoft,
                     onClick = onOpenVocab,
                     modifier = Modifier.fillMaxWidth().testTag("home_vocab_card")
                 )

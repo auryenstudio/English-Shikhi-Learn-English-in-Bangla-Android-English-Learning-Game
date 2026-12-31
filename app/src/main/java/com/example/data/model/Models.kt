@@ -203,8 +203,19 @@ data class DailyMission(
     val titleBn: String,
     val progress: Int,
     val target: Int,
-    val xpBonus: Int
+    val xpBonus: Int,
+    val coinBonus: Int = 15,
+    val isWeekly: Boolean = false,
+    val claimed: Boolean = false,
+    val claimKey: String = ""
 )
+
+sealed interface ShopPurchaseResult {
+    data class Success(val messageBn: String) : ShopPurchaseResult
+    data class InsufficientCoins(val needed: Int) : ShopPurchaseResult
+    data class AlreadyOwned(val messageBn: String) : ShopPurchaseResult
+    data class Failed(val messageBn: String) : ShopPurchaseResult
+}
 
 data class PlacementQuestion(
     val id: String,

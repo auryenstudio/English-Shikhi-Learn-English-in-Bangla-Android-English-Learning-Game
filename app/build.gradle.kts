@@ -17,8 +17,8 @@ android {
     applicationId = "com.aistudio.englishshikhi.rkqmvz"
     minSdk = 24
     targetSdk = 37
-    versionCode = 606
-    versionName = "AR.6.0.6"
+    versionCode = 707
+    versionName = "AR.7.0.7"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }

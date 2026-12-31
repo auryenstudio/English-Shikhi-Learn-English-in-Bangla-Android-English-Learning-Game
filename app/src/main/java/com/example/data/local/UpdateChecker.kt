@@ -41,10 +41,10 @@ sealed interface UpdateStatus {
  */
 object UpdateChecker {
 
-    const val CURRENT_VERSION = "AR.6.0.6"
-    const val CURRENT_VERSION_NAME = "AR.6.0.6"
-    const val CURRENT_VERSION_CODE = 606
-    const val CURRENT_RELEASE_ID = "AR606"
+    const val CURRENT_VERSION = "AR.7.0.7"
+    const val CURRENT_VERSION_NAME = "AR.7.0.7"
+    const val CURRENT_VERSION_CODE = 707
+    const val CURRENT_RELEASE_ID = "AR707"
     private const val TIMEOUT_MS = 5_000
 
     suspend fun checkForUpdates(manifestUrl: String): UpdateStatus = withContext(Dispatchers.IO) {

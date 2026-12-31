@@ -64,7 +64,7 @@ object VocabDatabase {
             val loaded = runCatching {
                 val list = ArrayList<VocabItem>(1200)
                 val seen = HashSet<String>(1600)
-                context.assets.open("vocab_ar6.tsv").bufferedReader(Charsets.UTF_8).useLines { lines ->
+                context.assets.open("vocab_ar7.tsv").bufferedReader(Charsets.UTF_8).useLines { lines ->
                     lines.forEach { raw ->
                         if (raw.isBlank() || raw.startsWith("#")) return@forEach
                         val parts = raw.split('\t')

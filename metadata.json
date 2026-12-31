@@ -1,6 +1,6 @@
 {
   "name": "English Shikhi",
-  "description": "English Shikhi AR.6.0.6 (AR606) — Colourful Android English-learning game for Robin by Ariyan Riyad with 100 hearts, coins, stars, 10 game modes, 712 verified Bangla-English entries across 30 topics, Petrol Station & Shop courses, hardened microphone speaking system, and 15 activities per lesson.",
+  "description": "English Shikhi AR.7.0.7 (AR707) — Practical English learning game for Robin by Ariyan Riyad featuring 100 XP-based levels, Coin Shop, 100 hearts, 12 game modes & simulators, 839 verified Bangla-English entries across 30 topics, 15 activities per lesson, and hardened speaking/listening tools.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

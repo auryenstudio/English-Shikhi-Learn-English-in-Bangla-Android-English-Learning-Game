@@ -3,6 +3,9 @@ package com.example.ui
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
+import com.example.data.curriculum.LevelSystem
+import com.example.data.curriculum.VocabDatabase
+import com.example.data.local.BackupManager
 import com.example.data.local.DailyActivityEntity
 import com.example.data.local.HistoryEntity
 import com.example.data.local.LearnerPreferences
@@ -10,18 +13,21 @@ import com.example.data.local.LearnerStatsEntity
 import com.example.data.local.LessonProgressEntity
 import com.example.data.local.NoteEntity
 import com.example.data.local.PreferencesRepository
+import com.example.data.local.PurchaseHistoryEntity
+import com.example.data.local.QuestClaimEntity
 import com.example.data.local.SavedWordEntity
+import com.example.data.local.ShopInventoryEntity
 import com.example.data.local.SkillStatEntity
 import com.example.data.local.ThemeMode
+import com.example.data.local.UpdateChecker
+import com.example.data.local.UpdateStatus
 import com.example.data.model.AchievementBadge
 import com.example.data.model.DailyMission
 import com.example.data.model.LessonInfo
 import com.example.data.model.ModuleInfo
+import com.example.data.model.ShopPurchaseResult
 import com.example.data.model.VocabItem
 import com.example.data.repository.LearningRepository
-import com.example.data.curriculum.VocabDatabase
-import com.example.data.local.UpdateChecker
-import com.example.data.local.UpdateStatus
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -43,11 +49,14 @@ data class MainUiState(
     val weeklyActivity: List<Pair<String, Int>> = emptyList(),
     val dailyActivityMap: Map<String, Int> = emptyMap(),
     val skillStats: List<SkillStatEntity> = emptyList(),
+    val shopInventory: List<ShopInventoryEntity> = emptyList(),
+    val purchaseHistory: List<PurchaseHistoryEntity> = emptyList(),
     val modules: List<ModuleInfo> = emptyList(),
     val completedLessonsCount: Int = 0,
     val completedModulesCount: Int = 0,
     val totalLessonsCount: Int = 0,
-    val levelName: String = "Level 1 • Absolute Zero",
+    val levelNumber: Int = 1,
+    val levelName: String = "Level 1 • Beginner",
     val levelProgress: Float = 0f,
     val dailyWord: VocabItem? = null,
     val motivationBn: String = "",
@@ -68,10 +77,18 @@ class MainViewModel(
     private val _updateStatus = MutableStateFlow<UpdateStatus>(UpdateStatus.Idle)
     val updateStatus: StateFlow<UpdateStatus> = _updateStatus.asStateFlow()
 
+    private val _shopFeedback = MutableStateFlow<String?>(null)
+    val shopFeedback: StateFlow<String?> = _shopFeedback.asStateFlow()
+
+    private val _levelUpNumber = MutableStateFlow<Int?>(null)
+    val levelUpNumber: StateFlow<Int?> = _levelUpNumber.asStateFlow()
+
+    private val _backupMessage = MutableStateFlow<String?>(null)
+    val backupMessage: StateFlow<String?> = _backupMessage.asStateFlow()
+
     init {
         viewModelScope.launch {
             repository.ensureInitialStatsAndGreeting()
-            // Quiet one-shot update check only if a manifest URL is configured
             val manifestUrl = preferencesRepository.preferencesFlow.first().updateManifestUrl
             if (manifestUrl.isNotBlank()) {
                 _updateStatus.value = UpdateStatus.Checking
@@ -84,6 +101,18 @@ class MainViewModel(
         viewModelScope.launch {
             _vocabWords.value = VocabDatabase.ensureLoaded(context.applicationContext)
         }
+    }
+
+    fun dismissLevelUp() {
+        _levelUpNumber.value = null
+    }
+
+    fun clearShopFeedback() {
+        _shopFeedback.value = null
+    }
+
+    fun clearBackupMessage() {
+        _backupMessage.value = null
     }
 
     fun checkForUpdates(manifestUrl: String? = null) {
@@ -120,6 +149,12 @@ class MainViewModel(
         val skills: List<SkillStatEntity>
     )
 
+    private data class PartC(
+        val inventory: List<ShopInventoryEntity>,
+        val purchases: List<PurchaseHistoryEntity>,
+        val claims: List<QuestClaimEntity>
+    )
+
     val uiState: StateFlow<MainUiState> = combine(
         combine(
             preferencesRepository.preferencesFlow,
@@ -132,8 +167,13 @@ class MainViewModel(
             repository.historyFlow,
             repository.dailyActivityFlow,
             repository.skillStatsFlow
-        ) { n, h, d, sk -> PartB(n, h, d, sk) }
-    ) { a, b ->
+        ) { n, h, d, sk -> PartB(n, h, d, sk) },
+        combine(
+            repository.shopInventoryFlow,
+            repository.purchaseHistoryFlow,
+            repository.questClaimsFlow
+        ) { inv, pur, cl -> PartC(inv, pur, cl) }
+    ) { a, b, c ->
         val progressMap = a.progress.associateBy { it.lessonId }
         val modules = repository.allModules
         val completedModules = modules.count { mod ->
@@ -146,6 +186,7 @@ class MainViewModel(
         }
         val now = System.currentTimeMillis()
         val due = a.savedWords.filter { it.nextReviewAt <= now }
+        val claimedKeys = c.claims.map { it.claimKey }.toSet()
 
         val rankedSkills = b.skills.mapNotNull { stat ->
             val total = stat.correctCount + stat.wrongCount
@@ -153,6 +194,8 @@ class MainViewModel(
         }
         val strengths = rankedSkills.filter { it.second >= 0.7f }.sortedByDescending { it.second }.map { it.first }
         val weak = rankedSkills.filter { it.second < 0.7f }.sortedBy { it.second }.map { it.first }
+
+        val levelNum = LevelSystem.currentLevelNumber(a.stats.totalXp)
 
         MainUiState(
             isReady = true,
@@ -166,16 +209,19 @@ class MainViewModel(
             weeklyActivity = last7,
             dailyActivityMap = dailyMap,
             skillStats = b.skills,
+            shopInventory = c.inventory,
+            purchaseHistory = c.purchases,
             modules = modules,
             completedLessonsCount = completedLessons,
             completedModulesCount = completedModules,
             totalLessonsCount = repository.allLessons.size,
+            levelNumber = levelNum,
             levelName = repository.levelNameForXp(a.stats.totalXp),
             levelProgress = repository.levelProgressFraction(a.stats.totalXp),
             dailyWord = repository.getDailyWord(),
             motivationBn = repository.getMotivationMessage(),
             badges = repository.computeBadges(a.stats, completedLessons, a.savedWords.size, completedModules),
-            dailyMissions = repository.computeDailyMissions(a.stats, a.prefs.dailyGoalXp),
+            dailyMissions = repository.computeDailyAndWeeklyMissions(a.stats, a.prefs.dailyGoalXp, b.daily, claimedKeys),
             strengths = strengths,
             weakAreas = weak
         )
@@ -215,7 +261,40 @@ class MainViewModel(
     }
 
     fun claimDailyReward() {
-        viewModelScope.launch { repository.claimDailyReward() }
+        viewModelScope.launch {
+            val leveledUp = repository.claimDailyReward()
+            if (leveledUp != null) _levelUpNumber.value = leveledUp
+        }
+    }
+
+    fun claimQuestReward(mission: DailyMission) {
+        viewModelScope.launch {
+            val (ok, leveledUp) = repository.claimQuestReward(mission)
+            if (ok) {
+                _shopFeedback.value = "🎉 +${mission.xpBonus} XP ও +${mission.coinBonus} কয়েন পাওয়া গেছে!"
+            }
+            if (leveledUp != null) _levelUpNumber.value = leveledUp
+        }
+    }
+
+    fun purchaseShopItem(itemId: String) {
+        viewModelScope.launch {
+            val result = repository.purchaseShopItem(itemId)
+            _shopFeedback.value = when (result) {
+                is ShopPurchaseResult.Success -> "✅ ${result.messageBn}"
+                is ShopPurchaseResult.InsufficientCoins -> "আরও ${result.needed} কয়েন লাগবে!"
+                is ShopPurchaseResult.AlreadyOwned -> result.messageBn
+                is ShopPurchaseResult.Failed -> result.messageBn
+            }
+        }
+    }
+
+    fun toggleEquipShopItem(itemId: String) {
+        viewModelScope.launch { repository.toggleEquipShopItem(itemId) }
+    }
+
+    suspend fun useLessonHint(): Boolean {
+        return repository.consumeLessonHint()
     }
 
     fun savePlacement(scorePercent: Int) {
@@ -228,12 +307,16 @@ class MainViewModel(
         viewModelScope.launch {
             preferencesRepository.savePlacementResult(level, recommendedModule)
             preferencesRepository.setHasSeenWelcome(true)
-            repository.addBonusXp(25, "প্লেসমেন্ট টেস্ট সম্পন্ন ($level)", coins = 20, heartEarn = 5)
+            val leveledUp = repository.addBonusXp(25, "প্লেসমেন্ট টেস্ট সম্পন্ন ($level)", coins = 20, heartEarn = 5)
+            if (leveledUp != null) _levelUpNumber.value = leveledUp
         }
     }
 
     fun completeLesson(lesson: LessonInfo, scorePercent: Int, correct: Int, wrong: Int) {
-        viewModelScope.launch { repository.completeLesson(lesson, scorePercent, correct, wrong) }
+        viewModelScope.launch {
+            val leveledUp = repository.completeLesson(lesson, scorePercent, correct, wrong)
+            if (leveledUp != null) _levelUpNumber.value = leveledUp
+        }
     }
 
     fun recordSkillAttempt(skillTag: String, isCorrect: Boolean) {
@@ -241,16 +324,32 @@ class MainViewModel(
         viewModelScope.launch { repository.recordSkillAttempt(skillTag, isCorrect, penalty) }
     }
 
-    fun recordGameReward(gameTitleBn: String, scorePercent: Int, xpReward: Int, coinReward: Int, heartEarn: Int = 3) {
-        viewModelScope.launch { repository.recordGameReward(gameTitleBn, scorePercent, xpReward, coinReward, heartEarn) }
+    fun recordGameReward(
+        gameTitleBn: String,
+        scorePercent: Int,
+        xpReward: Int,
+        coinReward: Int,
+        heartEarn: Int = 3,
+        isConversation: Boolean = false
+    ) {
+        viewModelScope.launch {
+            val leveledUp = repository.recordGameReward(gameTitleBn, scorePercent, xpReward, coinReward, heartEarn, isConversation)
+            if (leveledUp != null) _levelUpNumber.value = leveledUp
+        }
     }
 
     fun recordSpeakingPractice(phraseEn: String, scorePercent: Int) {
-        viewModelScope.launch { repository.recordSpeakingPractice(phraseEn, scorePercent) }
+        viewModelScope.launch {
+            val leveledUp = repository.recordSpeakingPractice(phraseEn, scorePercent)
+            if (leveledUp != null) _levelUpNumber.value = leveledUp
+        }
     }
 
     fun recordListeningPractice(phraseEn: String, isCorrect: Boolean) {
-        viewModelScope.launch { repository.recordListeningPractice(phraseEn, isCorrect) }
+        viewModelScope.launch {
+            val leveledUp = repository.recordListeningPractice(phraseEn, isCorrect)
+            if (leveledUp != null) _levelUpNumber.value = leveledUp
+        }
     }
 
     fun refillHearts() {
@@ -270,17 +369,10 @@ class MainViewModel(
         viewModelScope.launch { repository.saveNote(id, title, content) }
     }
 
-    private val _backupMessage = kotlinx.coroutines.flow.MutableStateFlow<String?>(null)
-    val backupMessage: StateFlow<String?> = _backupMessage
-
-    fun clearBackupMessage() {
-        _backupMessage.value = null
-    }
-
     fun exportBackup(context: android.content.Context, uri: android.net.Uri) {
         viewModelScope.launch {
             val payload = repository.buildBackupPayload()
-            val result = com.example.data.local.BackupManager.writeBackupToUri(context, uri, payload)
+            val result = BackupManager.writeBackupToUri(context, uri, payload)
             _backupMessage.value = result.fold(
                 onSuccess = { "ব্যাকআপ সেভ হয়েছে!" },
                 onFailure = { "ব্যাকআপ হয়নি: ${it.localizedMessage ?: "সমস্যা"}" }
@@ -290,7 +382,7 @@ class MainViewModel(
 
     fun importBackup(context: android.content.Context, uri: android.net.Uri) {
         viewModelScope.launch {
-            val result = com.example.data.local.BackupManager.readBackupFromUri(context, uri)
+            val result = BackupManager.readBackupFromUri(context, uri)
             result.fold(
                 onSuccess = { payload ->
                     repository.restoreBackupPayload(payload)

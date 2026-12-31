@@ -1,8 +1,10 @@
 package com.example.data.curriculum
 
 /**
- * Natural, grammatically verified everyday conversation library for English Shikhi AR.6.0.6.
- * Covers all 17 requested real-life situations with interactive customer/worker replies.
+ * AR.7.0.7 Expanded real-life conversation library with natural English and accurate Bangla.
+ * Covers Petrol Station (fuel, litres, payment, change, receipt, complaints, safety),
+ * Shop (greetings, prices, discounts, sizes, stock, change, receipts, complaints),
+ * Airport, Hotel, Restaurant, Taxi, Hospital, Work, Directions, Phone & Everyday life.
  */
 data class ConversationPrompt(
     val id: String,
@@ -18,7 +20,7 @@ data class ConversationPrompt(
 object ConversationCatalog {
 
     val allPrompts: List<ConversationPrompt> = listOf(
-        // Petrol Station (real customer games)
+        // --- Petrol Station Simulator (8 realistic turns) ---
         ConversationPrompt(
             id = "p1", topicBn = "পেট্রল পাম্প", promptSpeaker = "Customer",
             promptEn = "Hello! Can you fill it with petrol?",
@@ -37,20 +39,20 @@ object ConversationCatalog {
             promptEn = "I need fifty riyals of diesel.",
             promptBn = "আমার পঞ্চাশ রিয়ালের ডিজেল দরকার।",
             options = listOf(
-                "Sure. Please open the fuel cap." to "ঠিক আছে। দয়া করে তেলের ঢাকনা খুলুন।",
+                "Sure. Please turn off the engine and open the fuel cap." to "ঠিক আছে। দয়া করে ইঞ্জিন বন্ধ করুন এবং তেলের ঢাকনা খুলুন।",
                 "Go to the airport." to "এয়ারপোর্টে যান।",
                 "Buy a new shirt." to "নতুন শার্ট কিনুন।",
                 "I eat rice." to "আমি ভাত খাই।"
             ),
             correctIndex = 0,
-            explanationBn = "তেল ভরার আগে কাস্টমারকে তেলের ঢাকনা খুলতে বলবে।"
+            explanationBn = "নিরাপত্তার জন্য তেল ভরার আগে ইঞ্জিন বন্ধ ও ঢাকনা খুলতে বলবে।"
         ),
         ConversationPrompt(
             id = "p3", topicBn = "পেট্রল পাম্প", promptSpeaker = "Customer",
             promptEn = "Do you take card payments?",
             promptBn = "আপনারা কি কার্ডে পেমেন্ট নেন?",
             options = listOf(
-                "Yes, cash or card. Please tap here." to "হ্যাঁ, নগদ বা কার্ড। দয়া করে এখানে স্পর্শ করুন।",
+                "Yes, cash or card. Please tap your card here." to "হ্যাঁ, নগদ বা কার্ড। দয়া করে এখানে কার্ড স্পর্শ করুন।",
                 "No fuel today." to "আজ তেল নেই।",
                 "Turn off the light." to "লাইট বন্ধ করুন।",
                 "Wait until Monday." to "সোমবার পর্যন্ত অপেক্ষা করুন।"
@@ -71,7 +73,60 @@ object ConversationCatalog {
             correctIndex = 0,
             explanationBn = "পেমেন্ট সমস্যা হলে শান্ত ও ভদ্রভাবে বিকল্প উপায় বলতে হবে।"
         ),
-        // Shop & Customer
+        ConversationPrompt(
+            id = "p5", topicBn = "পেট্রল পাম্প", promptSpeaker = "Customer",
+            promptEn = "Please fill the tank completely.",
+            promptBn = "দয়া করে ট্যাংক সম্পূর্ণ ভরে দিন।",
+            options = listOf(
+                "Sure, full tank. Would you like ninety-one or ninety-five?" to "ঠিক আছে, ফুল ট্যাংক। ৯১ নাকি ৯৫ দেবো?",
+                "I live near the market." to "আমি বাজারের কাছে থাকি।",
+                "No receipt available." to "রসিদ নেই।",
+                "My phone is broken." to "আমার ফোন ভেঙে গেছে।"
+            ),
+            correctIndex = 0,
+            explanationBn = "মধ্যপ্রাচ্যের পাম্পে ফুল ট্যাংক বললে ফুয়েল গ্রেড (৯১ বা ৯৫) জিজ্ঞাসা করা হয়।"
+        ),
+        ConversationPrompt(
+            id = "p6", topicBn = "পেট্রল পাম্প", promptSpeaker = "Customer",
+            promptEn = "Here is one hundred riyals. The total is seventy-five.",
+            promptBn = "এই নিন একশো রিয়াল। মোট বিল পঁচাত্তর।",
+            options = listOf(
+                "Thank you. Here is twenty-five riyals change and your receipt." to "ধন্যবাদ। এই নিন পঁচিশ রিয়াল ভাংতি ও আপনার রসিদ।",
+                "Please keep driving fast." to "দয়া করে জোরে গাড়ি চালান।",
+                "Check the expiry date." to "মেয়াদ শেষের তারিখ দেখুন।",
+                "I am going to sleep." to "আমি ঘুমাতে যাচ্ছি।"
+            ),
+            correctIndex = 0,
+            explanationBn = "১০০ - ৭৫ = ২৫। ভাংতি এবং রসিদ একসাথে ভদ্রভাবে দাও।"
+        ),
+        ConversationPrompt(
+            id = "p7", topicBn = "পেট্রল পাম্প", promptSpeaker = "Customer",
+            promptEn = "Can I smoke near the pump?",
+            promptBn = "আমি কি পাম্পের কাছে ধূমপান করতে পারি?",
+            options = listOf(
+                "No sir, smoking is strictly forbidden near the fuel pumps." to "না স্যার, পাম্পের কাছে ধূমপান সম্পূর্ণ নিষেধ।",
+                "Yes, please smoke here." to "হ্যাঁ, এখানেই ধূমপান করুন।",
+                "That costs ten riyals." to "এটার দাম দশ রিয়াল।",
+                "Go straight and turn left." to "সোজা গিয়ে বামে ঘুরুন।"
+            ),
+            correctIndex = 0,
+            explanationBn = "জ্বালানি নিরাপত্তা সবচেয়ে জরুরি—ধূমপান নিষেধ স্পষ্টভাবে জানাতে হয়।"
+        ),
+        ConversationPrompt(
+            id = "p8", topicBn = "পেট্রল পাম্প", promptSpeaker = "Customer",
+            promptEn = "Wait, you put the wrong amount of fuel!",
+            promptBn = "দাঁড়ান, আপনি ভুল পরিমাণে তেল দিয়েছেন!",
+            options = listOf(
+                "I apologize sir. Let me check the meter and call my supervisor." to "দুঃখিত স্যার। আমি মিটার চেক করে সুপারভাইজারকে ডাকছি।",
+                "That is your fault." to "এটা আপনার দোষ।",
+                "Please pay more money." to "আরও টাকা দিন।",
+                "The shop is closed." to "দোকান বন্ধ।"
+            ),
+            correctIndex = 0,
+            explanationBn = "কাস্টমার অভিযোগ করলে তর্ক না করে ক্ষমা চেয়ে মিটার চেক করবে।"
+        ),
+
+        // --- Shop & Customer Service Simulator (6 realistic turns) ---
         ConversationPrompt(
             id = "s1", topicBn = "দোকান", promptSpeaker = "Customer",
             promptEn = "Excuse me, how much is this bottle of water?",
@@ -90,13 +145,13 @@ object ConversationCatalog {
             promptEn = "Do you have this shirt in large size?",
             promptBn = "আপনাদের কাছে কি এই শার্টের বড় সাইজ আছে?",
             options = listOf(
-                "Let me check for you. Yes, it is in stock!" to "আমি দেখে নিচ্ছি। হ্যাঁ, এটি স্টকে আছে!",
+                "Let me check the stock for you. Yes, it is available!" to "আমি স্টক দেখে নিচ্ছি। হ্যাঁ, এটি পাওয়া যাচ্ছে!",
                 "No smoking here." to "এখানে ধূমপান নিষেধ।",
                 "Please call a doctor." to "দয়া করে ডাক্তার ডাকুন।",
                 "My flight is delayed." to "আমার ফ্লাইট দেরি হয়েছে।"
             ),
             correctIndex = 0,
-            explanationBn = "দোকানে সাইজ বা পণ্য খুঁজতে হলে 'Let me check for you.' বলবে।"
+            explanationBn = "দোকানে সাইজ বা পণ্য খুঁজতে হলে 'Let me check the stock for you.' বলবে।"
         ),
         ConversationPrompt(
             id = "s3", topicBn = "দোকান", promptSpeaker = "Customer",
@@ -124,7 +179,60 @@ object ConversationCatalog {
             correctIndex = 0,
             explanationBn = "অভিযোগ শুনলে প্রথমে দুঃখ প্রকাশ করে সমাধান প্রস্তাব করো।"
         ),
-        // Everyday Life
+        ConversationPrompt(
+            id = "s5", topicBn = "দোকান", promptSpeaker = "Customer",
+            promptEn = "Would you mind giving me a plastic bag?",
+            promptBn = "আমাকে একটি প্লাস্টিক ব্যাগ দেবেন?",
+            options = listOf(
+                "Of course! Here is your bag and receipt." to "অবশ্যই! এই নিন আপনার ব্যাগ ও রসিদ।",
+                "Turn off the pump." to "পাম্প বন্ধ করুন।",
+                "I work in a factory." to "আমি ফ্যাক্টরিতে কাজ করি।",
+                "Good night yesterday." to "গতকাল শুভ রাত্রি।"
+            ),
+            correctIndex = 0,
+            explanationBn = "ক্রেতাকে ব্যাগ ও রসিদ দেওয়ার সময় 'Of course! Here is...' বলো।"
+        ),
+        ConversationPrompt(
+            id = "s6", topicBn = "দোকান", promptSpeaker = "Customer",
+            promptEn = "Is the bread fresh today?",
+            promptBn = "আজকের রুটি কি তাজা?",
+            options = listOf(
+                "Yes, it arrived fresh this morning." to "হ্যাঁ, এটি আজ সকালে তাজা এসেছে।",
+                "No diesel today." to "আজ ডিজেল নেই।",
+                "Turn right at the gate." to "গেটে ডানে ঘুরুন।",
+                "I have a passport." to "আমার পাসপোর্ট আছে।"
+            ),
+            correctIndex = 0,
+            explanationBn = "তাজা পণ্যের ব্যাপারে নিশ্চিত উত্তর দিতে 'arrived fresh this morning' ব্যবহার করো।"
+        ),
+
+        // --- Airport, Hotel, Restaurant, Taxi, Hospital & Everyday ---
+        ConversationPrompt(
+            id = "a1", topicBn = "এয়ারপোর্ট", promptSpeaker = "Officer",
+            promptEn = "May I see your passport and ticket, please?",
+            promptBn = "আমি কি আপনার পাসপোর্ট এবং টিকিট দেখতে পারি?",
+            options = listOf(
+                "Yes sir, here is my passport and boarding pass." to "জি স্যার, এই নিন আমার পাসপোর্ট ও বোর্ডিং পাস।",
+                "Two litres of petrol." to "দুই লিটার পেট্রল।",
+                "It costs twenty riyals." to "এটার দাম বিশ রিয়াল।",
+                "I need a doctor." to "আমার ডাক্তার দরকার।"
+            ),
+            correctIndex = 0,
+            explanationBn = "ইমিগ্রেশন বা এয়ারপোর্টে ভদ্রভাবে 'Yes sir, here is...' বলবে।"
+        ),
+        ConversationPrompt(
+            id = "h1", topicBn = "হোটেল", promptSpeaker = "Receptionist",
+            promptEn = "Good evening! Do you have a reservation?",
+            promptBn = "শুভ সন্ধ্যা! আপনার কি বুকিং আছে?",
+            options = listOf(
+                "Yes, under the name Robin for two nights." to "হ্যাঁ, রবিন নামে দুই রাতের বুকিং আছে।",
+                "Please fill the tank." to "দয়া করে ট্যাংক ভরে দিন।",
+                "The milk is expired." to "দুধের মেয়াদ শেষ।",
+                "Turn off your phone." to "ফোন বন্ধ করুন।"
+            ),
+            correctIndex = 0,
+            explanationBn = "হোটেলে নিজের নাম ও কত রাত থাকবে তা স্পষ্টভাবে জানাও।"
+        ),
         ConversationPrompt(
             id = "e1", topicBn = "পরিচিতি", promptSpeaker = "New Friend",
             promptEn = "Hi! What is your name?",

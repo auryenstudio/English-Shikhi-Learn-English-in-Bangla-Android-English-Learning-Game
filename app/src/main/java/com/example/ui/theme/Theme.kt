@@ -88,9 +88,46 @@ val EnglishShikhiShapes = Shapes(
 @Composable
 fun EnglishShikhiTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
+    equippedThemeId: String = "default",
     content: @Composable () -> Unit
 ) {
-    val colorScheme = if (darkTheme) DarkColorScheme else LightColorScheme
+    val baseScheme = if (darkTheme) DarkColorScheme else LightColorScheme
+    val colorScheme = when (equippedThemeId) {
+        "theme_sunrise" -> if (darkTheme) {
+            baseScheme.copy(primary = Color(0xFFFFB066), secondary = Color(0xFFFF8800), tertiary = Color(0xFFFFD166))
+        } else {
+            baseScheme.copy(
+                primary = Color(0xFFE06D00),
+                primaryContainer = Color(0xFFFFEED9),
+                onPrimaryContainer = Color(0xFF7A3800),
+                secondary = Color(0xFF7B3FE4),
+                background = Color(0xFFFFFBF4)
+            )
+        }
+        "theme_mint" -> if (darkTheme) {
+            baseScheme.copy(primary = Color(0xFF4CE3B6), secondary = Color(0xFF38BDF8), tertiary = Color(0xFFA7F3D0))
+        } else {
+            baseScheme.copy(
+                primary = Color(0xFF0E8F65),
+                primaryContainer = Color(0xFFDDF8EE),
+                onPrimaryContainer = Color(0xFF065139),
+                secondary = Color(0xFF0284C7),
+                background = Color(0xFFF6FDF9)
+            )
+        }
+        "theme_coral" -> if (darkTheme) {
+            baseScheme.copy(primary = Color(0xFFFF8FA0), secondary = Color(0xFFFFA552), tertiary = Color(0xFFFFC2DC))
+        } else {
+            baseScheme.copy(
+                primary = Color(0xFFD93B58),
+                primaryContainer = Color(0xFFFFE6EB),
+                onPrimaryContainer = Color(0xFF7C162A),
+                secondary = Color(0xFFFF7A29),
+                background = Color(0xFFFFF6F8)
+            )
+        }
+        else -> baseScheme
+    }
     val view = LocalView.current
     if (!view.isInEditMode) {
         SideEffect {

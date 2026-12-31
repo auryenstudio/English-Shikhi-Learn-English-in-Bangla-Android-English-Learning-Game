@@ -47,9 +47,14 @@ import androidx.compose.ui.unit.dp
 import com.example.data.local.ThemeMode
 import com.example.data.model.LessonInfo
 import com.example.speech.SpeechHelper
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import com.example.data.curriculum.LevelSystem
+import com.example.ui.screens.CoinShopScreen
 import com.example.ui.screens.DashboardScreen
 import com.example.ui.screens.LearnPathScreen
 import com.example.ui.screens.LessonPlayerScreen
+import com.example.ui.screens.LevelMapScreen
 import com.example.ui.screens.PlacementTestScreen
 import com.example.ui.screens.PracticeHubScreen
 import com.example.ui.screens.ProfileScreen
@@ -58,7 +63,7 @@ import com.example.ui.theme.EnglishShikhiTheme
 import com.example.ui.theme.GameLavender
 import com.example.ui.theme.GamePurple
 
-// AR.6.0.6: EXACTLY FOUR MAIN MENUS — Home (হোম), Learn (শিখি), Practice (খেলি), Profile (প্রোফাইল)
+// AR.7.0.7: EXACTLY FOUR MAIN MENUS — Home (হোম), Learn (শিখি), Practice (খেলি), Profile (প্রোফাইল)
 private enum class AppTab(
     val labelBn: String,
     val selectedIcon: ImageVector,
@@ -80,6 +85,8 @@ fun EnglishShikhiApp(
     val vocabWords by mainViewModel.vocabWords.collectAsState()
     val updateStatus by mainViewModel.updateStatus.collectAsState()
     val backupMessage by mainViewModel.backupMessage.collectAsState()
+    val shopFeedback by mainViewModel.shopFeedback.collectAsState()
+    val levelUpNumber by mainViewModel.levelUpNumber.collectAsState()
     val context = LocalContext.current
     val systemDark = isSystemInDarkTheme()
     val darkTheme = when (state.preferences.themeMode) {
@@ -97,11 +104,31 @@ fun EnglishShikhiApp(
     var practiceSegment by remember { mutableIntStateOf(0) } // 0=Games, 1=Speak/Listen, 2=Vocab, 3=Ariyan
     var activeLesson by remember { mutableStateOf<LessonInfo?>(null) }
     var showPlacement by remember { mutableStateOf(false) }
+    var showCoinShop by remember { mutableStateOf(false) }
+    var showLevelMap by remember { mutableStateOf(false) }
     var pendingAiPrompt by remember { mutableStateOf<String?>(null) }
 
     val savedWordIds = remember(state.savedWords) { state.savedWords.map { it.wordId }.toSet() }
 
-    EnglishShikhiTheme(darkTheme = darkTheme) {
+    EnglishShikhiTheme(darkTheme = darkTheme, equippedThemeId = state.stats.equippedThemeId) {
+        if (levelUpNumber != null) {
+            val lvlInfo = LevelSystem.allLevels[(levelUpNumber!! - 1).coerceIn(0, 99)]
+            AlertDialog(
+                onDismissRequest = { mainViewModel.dismissLevelUp() },
+                title = { Text("🎉 লেভেল আপ! লেভেল ${lvlInfo.number}") },
+                text = {
+                    Text(
+                        "${lvlInfo.titleBn}\n${lvlInfo.objectiveBn}\n\n" +
+                            "পুরস্কার: +${lvlInfo.coinReward} কয়েন • +${lvlInfo.heartReward} হার্ট!"
+                    )
+                },
+                confirmButton = {
+                    Button(onClick = { mainViewModel.dismissLevelUp() }) {
+                        Text("দারুণ! চালিয়ে যাও")
+                    }
+                }
+            )
+        }
         when {
             !state.isReady -> {
                 Box(modifier = Modifier.fillMaxSize())
@@ -122,14 +149,40 @@ fun EnglishShikhiApp(
                     onTakePlacementTest = { showPlacement = true }
                 )
             }
+            showCoinShop -> {
+                CoinShopScreen(
+                    stats = state.stats,
+                    inventory = state.shopInventory,
+                    purchaseHistory = state.purchaseHistory,
+                    feedbackMessage = shopFeedback,
+                    onClearFeedback = { mainViewModel.clearShopFeedback() },
+                    onPurchaseItem = { mainViewModel.purchaseShopItem(it) },
+                    onToggleEquip = { mainViewModel.toggleEquipShopItem(it) },
+                    onBack = { showCoinShop = false }
+                )
+            }
+            showLevelMap -> {
+                LevelMapScreen(
+                    totalXp = state.stats.totalXp,
+                    onOpenLinkedModule = { modId ->
+                        showLevelMap = false
+                        learnFilter = if (modId == 16) 1 else if (modId == 17) 2 else 0
+                        currentTab = AppTab.LEARN
+                    },
+                    onBack = { showLevelMap = false }
+                )
+            }
             activeLesson != null -> {
                 val lesson = activeLesson!!
                 LessonPlayerScreen(
                     lesson = lesson,
                     hearts = state.stats.hearts,
+                    lessonHintsOwned = state.stats.lessonHintsOwned,
+                    xpBoostRemaining = state.stats.xpBoostLessonsRemaining,
                     savedWordIds = savedWordIds,
                     soundEnabled = state.preferences.soundEnabled,
                     speechHelper = speechHelper,
+                    onUseHint = { mainViewModel.useLessonHint() },
                     onToggleSaveWord = { mainViewModel.toggleSaveWord(it) },
                     onSkillAttempt = { tag, correct -> mainViewModel.recordSkillAttempt(tag, correct) },
                     onSpeakingComplete = { phrase, score -> mainViewModel.recordSpeakingPractice(phrase, score) },
@@ -228,6 +281,8 @@ fun EnglishShikhiApp(
                                                 vocabCount = vocabWords.size,
                                                 onContinueLesson = { activeLesson = it },
                                                 onClaimDailyReward = { mainViewModel.claimDailyReward() },
+                                                onOpenCoinShop = { showCoinShop = true },
+                                                onOpenLevelMap = { showLevelMap = true },
                                                 onOpenPetrolStation = {
                                                     learnFilter = 1
                                                     currentTab = AppTab.LEARN
@@ -274,8 +329,8 @@ fun EnglishShikhiApp(
                                                 onRecordListeningPractice = { phrase, ok ->
                                                     mainViewModel.recordListeningPractice(phrase, ok)
                                                 },
-                                                onRecordGameReward = { title, pct, xp, coins, hearts ->
-                                                    mainViewModel.recordGameReward(title, pct, xp, coins, hearts)
+                                                onRecordGameReward = { title, pct, xp, coins, hearts, isConvo ->
+                                                    mainViewModel.recordGameReward(title, pct, xp, coins, hearts, isConvo)
                                                 },
                                                 onStartCoachRoleplay = { prompt ->
                                                     pendingAiPrompt = prompt
@@ -309,7 +364,10 @@ fun EnglishShikhiApp(
                                                 onSetSlowAudio = { mainViewModel.setDefaultSlowAudio(it) },
                                                 onSetDailyGoal = { mainViewModel.setDailyGoalXp(it) },
                                                 onSetWrongHeartPenalty = { mainViewModel.setWrongHeartPenalty(it) },
-                                                onOpenPlacementTest = { showPlacement = true }
+                                                onOpenPlacementTest = { showPlacement = true },
+                                                onOpenCoinShop = { showCoinShop = true },
+                                                onOpenLevelMap = { showLevelMap = true },
+                                                onClaimQuest = { mainViewModel.claimQuestReward(it) }
                                             )
                                         }
                                     }

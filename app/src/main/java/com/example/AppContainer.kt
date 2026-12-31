@@ -27,7 +27,10 @@ class AppContainer(context: Context) {
             historyDao = database.historyDao(),
             dailyActivityDao = database.dailyActivityDao(),
             chatMessageDao = database.chatMessageDao(),
-            skillStatDao = database.skillStatDao()
+            skillStatDao = database.skillStatDao(),
+            shopInventoryDao = database.shopInventoryDao(),
+            purchaseHistoryDao = database.purchaseHistoryDao(),
+            questClaimDao = database.questClaimDao()
         )
     }
 

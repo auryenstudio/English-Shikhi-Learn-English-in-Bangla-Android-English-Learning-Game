@@ -21,7 +21,20 @@ data class LearnerStatsEntity(
     val lessonsCompletedToday: Int = 0,
     val xpToday: Int = 0,
     val correctAnswersTotal: Int = 0,
-    val wrongAnswersTotal: Int = 0
+    val wrongAnswersTotal: Int = 0,
+    // AR.7.0.7 progression, quests & Coin Shop fields (safe ALTER TABLE migration from v2)
+    val streakFreezesOwned: Int = 0,
+    val xpBoostLessonsRemaining: Int = 0,
+    val lessonHintsOwned: Int = 0,
+    val equippedAvatarId: String = "default",
+    val equippedThemeId: String = "default",
+    val equippedBadgeId: String = "",
+    val highestUnlockedLevel: Int = 1,
+    val wordsLearnedToday: Int = 0,
+    val conversationsCompletedToday: Int = 0,
+    val listeningCompletedToday: Int = 0,
+    val speakingCompletedToday: Int = 0,
+    val mistakesReviewedToday: Int = 0
 )
 
 @Entity(tableName = "lesson_progress")
@@ -89,4 +102,30 @@ data class SkillStatEntity(
     @PrimaryKey val skillTag: String,
     val correctCount: Int = 0,
     val wrongCount: Int = 0
+)
+
+// AR.7.0.7: Coin Shop Inventory
+@Entity(tableName = "shop_inventory")
+data class ShopInventoryEntity(
+    @PrimaryKey val itemId: String,
+    val quantity: Int = 1,
+    val isEquipped: Boolean = false,
+    val purchasedAt: Long = System.currentTimeMillis()
+)
+
+// AR.7.0.7: Purchase History Audit Log
+@Entity(tableName = "purchase_history")
+data class PurchaseHistoryEntity(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val itemId: String,
+    val itemTitleBn: String,
+    val costCoins: Int,
+    val purchasedAt: Long = System.currentTimeMillis()
+)
+
+// AR.7.0.7: Quest & Milestone Claim Guards (prevents reward farming)
+@Entity(tableName = "quest_claims")
+data class QuestClaimEntity(
+    @PrimaryKey val claimKey: String,
+    val claimedAt: Long = System.currentTimeMillis()
 )

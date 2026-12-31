@@ -62,6 +62,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
+import kotlinx.coroutines.launch
 import com.example.data.curriculum.LessonActivityEngine
 import com.example.data.model.Exercise
 import com.example.data.model.LessonInfo
@@ -84,9 +85,12 @@ import com.example.ui.theme.SubtleViolet
 fun LessonPlayerScreen(
     lesson: LessonInfo,
     hearts: Int,
+    lessonHintsOwned: Int = 0,
+    xpBoostRemaining: Int = 0,
     savedWordIds: Set<String>,
     soundEnabled: Boolean,
     speechHelper: SpeechHelper,
+    onUseHint: suspend () -> Boolean = { false },
     onToggleSaveWord: (VocabItem) -> Unit,
     onSkillAttempt: (String, Boolean) -> Unit,
     onSpeakingComplete: (String, Int) -> Unit,
@@ -128,9 +132,11 @@ fun LessonPlayerScreen(
     var speakScore by remember(currentIndex, retryNonce) { mutableStateOf<Int?>(null) }
     var speakError by remember(currentIndex, retryNonce) { mutableStateOf<String?>(null) }
 
-    // Feedback state
+    // Feedback & AR.7.0.7 Hint state
     var hasChecked by remember(currentIndex, retryNonce) { mutableStateOf(false) }
     var isAnswerCorrect by remember(currentIndex, retryNonce) { mutableStateOf(false) }
+    var showHintText by remember(currentIndex, retryNonce) { mutableStateOf(false) }
+    val coroutineScope = androidx.compose.runtime.rememberCoroutineScope()
 
     val exercise = activeExercises.getOrNull(currentIndex)
 
@@ -237,6 +243,7 @@ fun LessonPlayerScreen(
                 lesson = lesson,
                 correct = correctCount,
                 wrong = wrongCount,
+                xpBoostApplied = xpBoostRemaining > 0,
                 mistakes = mistakes.toList(),
                 onRetry = { retryNonce++ },
                 onDone = onExit
@@ -359,16 +366,80 @@ fun LessonPlayerScreen(
                         .padding(horizontal = 16.dp, vertical = 8.dp),
                     verticalArrangement = Arrangement.spacedBy(14.dp)
                 ) {
-                    Surface(
-                        shape = RoundedCornerShape(50),
-                        color = MaterialTheme.colorScheme.secondaryContainer
+                    if (hearts == 0) {
+                        Surface(
+                            shape = RoundedCornerShape(12.dp),
+                            color = EmeraldSoft,
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Text(
+                                text = "ফ্রি প্র্যাকটিস মোড! হার্ট ০ হলেও শিখতে পারো ❤️",
+                                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                                color = EmeraldDark,
+                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp)
+                            )
+                        }
+                    }
+
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Text(
-                            text = "${exercise.skillTag} • প্রশ্ন ${currentIndex + 1}/${activeExercises.size}",
-                            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
-                            color = SubtleViolet,
-                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 5.dp)
-                        )
+                        Surface(
+                            shape = RoundedCornerShape(50),
+                            color = MaterialTheme.colorScheme.secondaryContainer
+                        ) {
+                            Text(
+                                text = "${exercise.skillTag} • প্রশ্ন ${currentIndex + 1}/${activeExercises.size}",
+                                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                                color = SubtleViolet,
+                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 5.dp)
+                            )
+                        }
+                        if (!hasChecked && !showHintText) {
+                            Surface(
+                                onClick = {
+                                    if (lessonHintsOwned > 0) {
+                                        coroutineScope.launch {
+                                            if (onUseHint()) showHintText = true
+                                        }
+                                    }
+                                },
+                                shape = RoundedCornerShape(50),
+                                color = if (lessonHintsOwned > 0) AmberStreak.copy(alpha = 0.2f) else MaterialTheme.colorScheme.surfaceVariant,
+                                modifier = Modifier.testTag("lesson_hint_button")
+                            ) {
+                                Row(
+                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp),
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(4.dp)
+                                ) {
+                                    Icon(Icons.Rounded.Lightbulb, contentDescription = "Use hint", tint = AmberStreak, modifier = Modifier.size(15.dp))
+                                    Text(
+                                        text = "হিন্ট ($lessonHintsOwned)",
+                                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                                        color = MaterialTheme.colorScheme.onSurface
+                                    )
+                                }
+                            }
+                        }
+                    }
+
+                    if (showHintText) {
+                        Surface(
+                            shape = RoundedCornerShape(14.dp),
+                            color = AmberStreak.copy(alpha = 0.16f),
+                            border = BorderStroke(1.dp, AmberStreak),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Text(
+                                text = "💡 হিন্ট: ${exercise.explanationBn}",
+                                style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
+                                color = MaterialTheme.colorScheme.onSurface,
+                                modifier = Modifier.padding(12.dp)
+                            )
+                        }
                     }
 
                     Text(
@@ -766,6 +837,7 @@ private fun LessonCompleteView(
     lesson: LessonInfo,
     correct: Int,
     wrong: Int,
+    xpBoostApplied: Boolean = false,
     mistakes: List<MistakeRecord>,
     onRetry: () -> Unit,
     onDone: () -> Unit
@@ -782,6 +854,7 @@ private fun LessonCompleteView(
         2 -> 20
         else -> 10
     }
+    val displayedXp = if (xpBoostApplied) lesson.xpReward * 2 else lesson.xpReward
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -818,7 +891,7 @@ private fun LessonCompleteView(
             textAlign = TextAlign.Center
         )
         Text(
-            text = "${lesson.titleBn} • ১৫টি অনুশীলন সম্পন্ন",
+            text = "${lesson.titleBn} • ১৫টি অনুশীলন সম্পন্ন" + if (xpBoostApplied) " (২x XP বুস্ট!)" else "",
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             textAlign = TextAlign.Center
@@ -829,7 +902,7 @@ private fun LessonCompleteView(
         ) {
             ResultStatCard("সঠিক", "$correct/$total", EmeraldSuccess, Modifier.weight(1f))
             ResultStatCard("কয়েন", "+$coinsEarned", AmberStreak, Modifier.weight(1f))
-            ResultStatCard("XP", "+${lesson.xpReward}", SubtleViolet, Modifier.weight(1f))
+            ResultStatCard("XP", "+$displayedXp", SubtleViolet, Modifier.weight(1f))
         }
         Row(
             modifier = Modifier.fillMaxWidth(),

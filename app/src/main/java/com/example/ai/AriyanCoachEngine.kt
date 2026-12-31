@@ -12,7 +12,7 @@ data class GeneratedQuizQuestion(
 )
 
 /**
- * Offline-first personal AI coach engine for Ariyan Riyad (AR.6.0.6).
+ * Offline-first personal AI coach engine for Ariyan Riyad (AR.7.0.7).
  * Runs 100% locally with zero Firebase, login, or exposed API secrets.
  * Simulates petrol station customers, shop customers, managers, interviews,
  * corrects mistakes, and explains grammar in simple Bangla tailored to Robin.

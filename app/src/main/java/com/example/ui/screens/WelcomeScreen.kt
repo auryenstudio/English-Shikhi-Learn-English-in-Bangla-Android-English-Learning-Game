@@ -134,7 +134,7 @@ fun WelcomeScreen(
                             color = GameOrange
                         ) {
                             Text(
-                                text = "AR.6.0.6",
+                                text = "AR.7.0.7",
                                 style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
                                 color = Color.White,
                                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
@@ -219,8 +219,8 @@ fun WelcomeScreen(
                     Spacer(Modifier.height(6.dp))
                     Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                         MiniChip("❤️ ১০০ হার্ট", GameCoral, GamePinkSoft)
-                        MiniChip("🎮 ১০টি গেম", GamePurpleDark, GameLavender)
-                        MiniChip("⭐ অফলাইন", GameGoldDark, GameGoldSoft)
+                        MiniChip("🎮 ১২টি গেম", GamePurpleDark, GameLavender)
+                        MiniChip("🏆 ১০০ লেভেল", GameGoldDark, GameGoldSoft)
                     }
                 }
             }

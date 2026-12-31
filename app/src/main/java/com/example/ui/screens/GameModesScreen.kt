@@ -95,11 +95,13 @@ enum class GameMode(
     SENTENCE_BUILDER("সেন্টেন্স বিল্ডার", "শব্দ সাজিয়ে বাক্য গড়ো", Icons.Rounded.ViewAgenda, GameMintDark, GameMintSoft, 25, 18),
     LISTENING_CHALLENGE("লিসেনিং চ্যালেঞ্জ", "শুনে সঠিক বাক্য চেনো", Icons.Rounded.Headphones, GameOrangeDark, GameOrangeSoft, 20, 15),
     SPEAKING_CHALLENGE("স্পিকিং চ্যালেঞ্জ", "মাইকে ইংরেজি বলো", Icons.Rounded.Mic, GamePinkDark, GamePinkSoft, 20, 15),
-    CUSTOMER_SIM("কাস্টমার সিমুলেটর", "বাস্তব সংলাপ খেলো", Icons.Rounded.Forum, GamePurpleDark, GameLavender, 30, 22),
-    PETROL_GAME("পেট্রল পাম্প গেম", "কাস্টমারকে সেবা দাও", Icons.Rounded.LocalGasStation, GameOrange, GameOrangeSoft, 35, 25),
-    SHOP_GAME("শপ গেম", "দোকানের কেনাবেচা খেলো", Icons.Rounded.Storefront, GameMint, GameMintSoft, 35, 25),
+    CONVERSATION_BATTLE("কনভারসেশন ব্যাটেল", "দ্রুত বাস্তব উত্তর দাও!", Icons.Rounded.Bolt, GamePurpleDark, GameLavender, 32, 24),
+    CUSTOMER_SIM("কাস্টমার সিমুলেটর", "বাস্তব সংলাপ খেলো", Icons.Rounded.Forum, GamePurple, GameLavender, 30, 22),
+    PETROL_GAME("পেট্রল স্টেশন সিমুলেটর", "পাম্প, বিল ও নিরাপত্তা", Icons.Rounded.LocalGasStation, GameOrange, GameOrangeSoft, 35, 25),
+    SHOP_GAME("শপ সিমুলেটর", "দোকানের কেনাবেচা খেলো", Icons.Rounded.Storefront, GameMint, GameMintSoft, 35, 25),
     DAILY_QUEST("ডেইলি কোয়েস্ট", "ছোট দৈনিক চ্যালেঞ্জ", Icons.Rounded.Bolt, GameGoldDark, GameGoldSoft, 30, 30),
-    REVIEW_BATTLE("রিভিউ ব্যাটেল", "পুরোনো শব্দ আবার জিতো", Icons.Rounded.MilitaryTech, GameCoralDark, GameCoralSoft, 25, 20)
+    REVIEW_BATTLE("রিভিউ ব্যাটেল", "পুরোনো শব্দ আবার জিতো", Icons.Rounded.MilitaryTech, GameCoralDark, GameCoralSoft, 25, 20),
+    VOCAB_CHALLENGE("ভোকাবুলারি চ্যালেঞ্জ", "সব টপিক থেকে কুইজ!", Icons.Rounded.PlayArrow, GameMintDark, GameMintSoft, 28, 22)
 }
 
 @Composable
@@ -107,7 +109,7 @@ fun GameModesScreen(
     vocabWords: List<VocabItem>,
     onPlayAudio: (String, Boolean) -> Unit,
     onOpenSpeakingTab: () -> Unit,
-    onRewardEarned: (gameTitleBn: String, scorePercent: Int, xp: Int, coins: Int, hearts: Int) -> Unit
+    onRewardEarned: (gameTitleBn: String, scorePercent: Int, xp: Int, coins: Int, hearts: Int, isConversation: Boolean) -> Unit
 ) {
     var activeMode by remember { mutableStateOf<GameMode?>(null) }
 
@@ -126,7 +128,7 @@ fun GameModesScreen(
                 vocabWords = vocabWords,
                 onBack = { activeMode = null },
                 onComplete = { pct ->
-                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 5)
+                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 5, false)
                 }
             )
             GameMode.WORD_RACE -> WordRaceGame(
@@ -134,14 +136,14 @@ fun GameModesScreen(
                 vocabWords = vocabWords,
                 onBack = { activeMode = null },
                 onComplete = { pct ->
-                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 4)
+                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 4, false)
                 }
             )
             GameMode.SENTENCE_BUILDER -> SentenceBuilderGame(
                 mode = mode,
                 onBack = { activeMode = null },
                 onComplete = { pct ->
-                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 4)
+                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 4, false)
                 }
             )
             GameMode.LISTENING_CHALLENGE -> Column(
@@ -155,17 +157,26 @@ fun GameModesScreen(
                 ListeningAcademySection(
                     onPlayAudio = onPlayAudio,
                     onRecordListening = { _, correct ->
-                        if (correct) onRewardEarned(mode.titleBn, 100, 12, 8, 2)
+                        if (correct) onRewardEarned(mode.titleBn, 100, 12, 8, 2, false)
                     }
                 )
             }
+            GameMode.CONVERSATION_BATTLE -> ConversationGameScreen(
+                mode = mode,
+                prompts = ConversationCatalog.allPrompts.shuffled().take(6),
+                onPlayAudio = onPlayAudio,
+                onBack = { activeMode = null },
+                onComplete = { pct ->
+                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 5, true)
+                }
+            )
             GameMode.PETROL_GAME -> ConversationGameScreen(
                 mode = mode,
                 prompts = ConversationCatalog.allPrompts.filter { it.topicBn == "পেট্রল পাম্প" },
                 onPlayAudio = onPlayAudio,
                 onBack = { activeMode = null },
                 onComplete = { pct ->
-                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 5)
+                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 5, true)
                 }
             )
             GameMode.SHOP_GAME -> ConversationGameScreen(
@@ -174,7 +185,7 @@ fun GameModesScreen(
                 onPlayAudio = onPlayAudio,
                 onBack = { activeMode = null },
                 onComplete = { pct ->
-                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 5)
+                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 5, true)
                 }
             )
             GameMode.CUSTOMER_SIM -> ConversationGameScreen(
@@ -183,7 +194,7 @@ fun GameModesScreen(
                 onPlayAudio = onPlayAudio,
                 onBack = { activeMode = null },
                 onComplete = { pct ->
-                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 5)
+                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 5, true)
                 }
             )
             GameMode.DAILY_QUEST -> WordRaceGame(
@@ -191,7 +202,7 @@ fun GameModesScreen(
                 vocabWords = vocabWords.filter { it.category in listOf("Petrol station", "Shop", "Everyday life") }.ifEmpty { vocabWords },
                 onBack = { activeMode = null },
                 onComplete = { pct ->
-                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 6)
+                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 6, false)
                 }
             )
             GameMode.REVIEW_BATTLE -> WordMatchGame(
@@ -199,7 +210,15 @@ fun GameModesScreen(
                 vocabWords = vocabWords,
                 onBack = { activeMode = null },
                 onComplete = { pct ->
-                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 8)
+                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 8, false)
+                }
+            )
+            GameMode.VOCAB_CHALLENGE -> WordRaceGame(
+                mode = mode,
+                vocabWords = vocabWords.shuffled(),
+                onBack = { activeMode = null },
+                onComplete = { pct ->
+                    onRewardEarned(mode.titleBn, pct, mode.xpReward, mode.coinReward, 5, false)
                 }
             )
         }
@@ -222,7 +241,7 @@ fun GameModesScreen(
                     color = MaterialTheme.colorScheme.onBackground
                 )
                 Text(
-                    text = "১০টি মজার গেম • জিতলে XP, কয়েন ও হার্ট পাবে!",
+                    text = "${modes.size}টি মজার গেম ও সিমুলেটর • জিতলে XP, কয়েন ও হার্ট পাবে!",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )

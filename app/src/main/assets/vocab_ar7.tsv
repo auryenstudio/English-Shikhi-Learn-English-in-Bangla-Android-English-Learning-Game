@@ -1,4 +1,4 @@
-# English Shikhi AR.6.0.6 Verified Clean English-Bangla Vocabulary
+# English Shikhi AR.7.0.7 Verified Clean English-Bangla Vocabulary
 w1	petrol	পেট্রল	পেট্রল	Fill it with petrol, please.	দয়া করে পেট্রল দিন।	Petrol station	Beginner
 w2	gasoline	গ্যাসোলিন / পেট্রল	গ্যাসোলিন	Do you want regular gasoline?	আপনি কি সাধারণ গ্যাসোলিন চান?	Petrol station	Beginner
 w3	diesel	ডিজেল	ডিজেল	This truck uses diesel.	এই ট্রাকে ডিজেল লাগে।	Petrol station	Beginner
@@ -711,3 +711,130 @@ w709	turn right	ডানে ঘুরুন	টার্ন রাইট	Turn r
 w710	across the street	রাস্তার ওপারে	অ্যাক্রস দ্য স্ট্রিট	The bank is across the street.	ব্যাংকটি রাস্তার ওপারে।	Directions	Intermediate
 w711	traffic light	ট্রাফিক সিগন্যাল	ট্রাফিক লাইট	Wait at the red traffic light.	লাল ট্রাফিক সিগন্যালে অপেক্ষা করুন।	Transport	Beginner
 w712	metro station	মেট্রো স্টেশন	মেট্রো স্টেশন	How do I reach the metro station?	আমি মেট্রো স্টেশনে কীভাবে যাব?	Transport	Beginner
+w713	Monday	সোমবার	মানডে	The new shift starts on Monday.	নতুন শিফট সোমবার শুরু হবে।	Everyday life	Beginner
+w714	Tuesday	মঙ্গলবার	টিউজডে	My off day is Tuesday.	আমার ছুটির দিন মঙ্গলবার।	Everyday life	Beginner
+w715	Wednesday	বুধবার	ওয়েডনেসডে	We check stock on Wednesday.	আমরা বুধবার স্টক যাচাই করি।	Everyday life	Beginner
+w716	Thursday	বৃহস্পতিবার	থার্সডে	Thursday evening is very busy.	বৃহস্পতিবার সন্ধ্যা খুব ব্যস্ত থাকে।	Everyday life	Beginner
+w717	Friday	শুক্রবার	ফ্রাইডে	Shops open late on Friday morning.	শুক্রবার সকালে দোকান দেরিতে খোলে।	Everyday life	Beginner
+w718	Saturday	শনিবার	স্যাটারডে	I clean the store on Saturday.	আমি শনিবার দোকান পরিষ্কার করি।	Everyday life	Beginner
+w719	Sunday	রবিবার	সানডে	He arrives on Sunday.	তিনি রবিবার আসবেন।	Everyday life	Beginner
+w720	January	জানুয়ারি	জানুয়ারি	My contract started in January.	আমার চুক্তি জানুয়ারিতে শুরু হয়েছিল।	Everyday life	Beginner
+w721	February	ফেব্রুয়ারি	ফেব্রুয়ারি	February is cooler here.	এখানে ফেব্রুয়ারি মাস তুলনামূলক ঠান্ডা।	Everyday life	Beginner
+w722	March	মার্চ	মার্চ	We renew the license in March.	আমরা মার্চে লাইসেন্স নবায়ন করি।	Everyday life	Beginner
+w723	April	এপ্রিল	এপ্রিল	It gets warm in April.	এপ্রিলে গরম বাড়তে থাকে।	Everyday life	Beginner
+w724	August	অগাস্ট	অগাস্ট	August is very hot in the Gulf.	উপসাগরে অগাস্ট মাসে প্রচণ্ড গরম পড়ে।	Everyday life	Beginner
+w725	December	ডিসেম্বর	ডিসেম্বর	I visit home in December.	আমি ডিসেম্বরে বাড়ি বেড়াতে যাই।	Everyday life	Beginner
+w726	half past	সাড়ে (ঘণ্টা)	হাফ পাস্ট	The bus leaves at half past eight.	বাস সাড়ে আটটায় ছাড়ে।	Everyday life	Intermediate
+w727	quarter past	সোয়া (ঘণ্টা)	কোয়ার্টার পাস্ট	It is quarter past nine now.	এখন সোয়া নয়টা বাজে।	Everyday life	Intermediate
+w728	midnight	মধ্যরাত	মিডনাইট	My night shift ends at midnight.	আমার রাতের শিফট মধ্যরাতে শেষ হয়।	Everyday life	Beginner
+w729	sunrise	সূর্যোদয়	সানরাইজ	We start cleaning at sunrise.	আমরা সূর্যোদয়ের সময় পরিষ্কার শুরু করি।	Everyday life	Intermediate
+w730	sunset	সূর্যাস্ত	সানসেট	Traffic slows down after sunset.	সূর্যাস্তের পর ট্রাফিক কমে যায়।	Everyday life	Intermediate
+w731	appointment	নির্ধারিত সময় / সাক্ষাৎ	অ্যাপয়েন্টমেন্ট	I have a clinic appointment today.	আজ ক্লিনিকে আমার অ্যাপয়েন্টমেন্ট আছে।	Everyday life	Intermediate
+w732	responsible	দায়িত্বশীল	রেসপনসিবল	He is responsible for night sales.	তিনি রাতের বিক্রির দায়িত্বে আছেন।	Adjectives	Intermediate
+w733	exact	সঠিক / একদম	এগজ্যাক্ট	Do you have the exact change?	আপনার কাছে কি একদম সঠিক ভাংতি আছে?	Adjectives	Intermediate
+w734	different	ভিন্ন / আলাদা	ডিফারেন্ট	Do you want a different brand?	আপনি কি অন্য ব্র্যান্ড চান?	Adjectives	Beginner
+w735	same	একই	সেম	Both items have the same price.	দুটি পণ্যের দাম একই।	Adjectives	Beginner
+w736	check-in counter	চেক-ইন কাউন্টার	চেক-ইন কাউন্টার	The check-in counter is open now.	চেক-ইন কাউন্টার এখন খোলা আছে।	Airport	Intermediate
+w737	hand carry	হাতের ব্যাগ	হ্যান্ড ক্যারি	Keep your passport in your hand carry.	পাসপোর্ট হাতের ব্যাগে রাখুন।	Airport	Beginner
+w738	window seat	জানালার পাশের সিট	উইন্ডো সিট	Can I have a window seat, please?	আমি কি জানালার পাশের সিট পেতে পারি?	Airport	Beginner
+w739	aisle seat	রাস্তার পাশের সিট	আইল সিট	I prefer an aisle seat.	আমি রাস্তার পাশের সিট পছন্দ করি।	Airport	Intermediate
+w740	flight number	ফ্লাইট নম্বর	ফ্লাইট নাম্বার	Write your flight number on the form.	ফরমে আপনার ফ্লাইট নম্বর লিখুন।	Airport	Beginner
+w741	round trip	যাওয়া-আসার টিকিট	রাউন্ড ট্রিপ	Is this a round trip ticket?	এটি কি যাওয়া-আসার টিকিট?	Travel	Intermediate
+w742	one-way ticket	একমুখী টিকিট	ওয়ান-ওয়ে টিকিট	I booked a one-way ticket.	আমি একটি একমুখী টিকিট বুক করেছি।	Travel	Intermediate
+w743	itinerary	ভ্রমণসূচি	আইটিনারেরি	Print your travel itinerary.	আপনার ভ্রমণসূচি প্রিন্ট করুন।	Travel	Advanced
+w744	currency exchange	মুদ্রা বিনিময়	কারেন্সি এক্সচেঞ্জ	Where is the currency exchange office?	মুদ্রা বিনিময় অফিস কোথায়?	Travel	Intermediate
+w745	tourist	পর্যটক	টুরিস্ট	Many tourists visit Dubai in winter.	শীতে অনেক পর্যটক দুবাই বেড়াতে আসে।	Travel	Beginner
+w746	metro card	মেট্রো কার্ড	মেট্রো কার্ড	Tap your metro card to enter.	প্রবেশ করতে মেট্রো কার্ড স্পর্শ করুন।	Transport	Beginner
+w747	crosswalk	জেব্রা ক্রসিং	ক্রসওয়াক	Use the crosswalk safely.	নিরাপদে জেব্রা ক্রসিং ব্যবহার করুন।	Transport	Intermediate
+w748	roundabout	গোলচত্বর	রাউন্ডঅ্যাবাউট	Take the second exit at the roundabout.	গোলচত্বর থেকে দ্বিতীয় রাস্তা নিন।	Directions	Intermediate
+w749	flyover	ফ্লাইওভার	ফ্লাইওভার	Drive over the flyover.	ফ্লাইওভারের ওপর দিয়ে যান।	Directions	Intermediate
+w750	shortcut	শর্টকাট / সংক্ষিপ্ত পথ	শর্টকাট	Is there a shortcut to the market?	বাজারে যাওয়ার কোনো শর্টকাট পথ আছে?	Directions	Intermediate
+w751	work permit	কাজের অনুমতিপত্র	ওয়ার্ক পারমিট	Keep a copy of your work permit.	আপনার কাজের অনুমতিপত্রের একটি কপি রাখুন।	Immigration	Intermediate
+w752	residence visa	বসবাসের ভিসা	রেসিডেন্স ভিসা	My residence visa is valid for two years.	আমার রেসিডেন্স ভিসার মেয়াদ দুই বছর।	Immigration	Intermediate
+w753	biometrics	বায়োমেট্রিক তথ্য	বায়োমেট্রিক্স	Complete your biometrics at counter five.	পাঁচ নম্বর কাউন্টারে বায়োমেট্রিক্স সম্পন্ন করুন।	Immigration	Advanced
+w754	valid	বৈধ / মেয়াদ আছে	ভ্যালিড	Make sure your ID card is valid.	নিশ্চিত করুন আপনার আইডি কার্ডটি বৈধ।	Immigration	Intermediate
+w755	expired	মেয়াদোত্তীর্ণ	এক্সপায়ার্ড	This visa is expired.	এই ভিসার মেয়াদ শেষ হয়ে গেছে।	Immigration	Beginner
+w756	reservation	বুকিং / রিজার্ভেশন	রিজার্ভেশন	I have a hotel reservation.	আমার একটি হোটেল বুকিং আছে।	Hotel	Intermediate
+w757	key card	কী কার্ড	কী কার্ড	Here is your room key card.	এই নিন আপনার রুমের কী কার্ড।	Hotel	Beginner
+w758	checkout time	চেক-আউট সময়	চেকআউট টাইম	Checkout time is twelve noon.	চেক-আউটের সময় দুপুর বারোটা।	Hotel	Intermediate
+w759	takeaway	নিয়ে যাওয়া / পার্সেল	টেকঅ্যাওয়ে	Is this dine-in or takeaway?	আপনি এখানে খাবেন নাকি পার্সেল নেবেন?	Restaurant	Beginner
+w760	spicy	ঝাল	স্পাইসি	Not too spicy, please.	বেশি ঝাল করবেন না, দয়া করে।	Restaurant	Beginner
+w761	fork	কাঁটাচামচ	ফর্ক	Here is your fork and knife.	এই নিন আপনার কাঁটাচামচ ও ছুরি।	Restaurant	Beginner
+w762	delicious	সুস্বাদু	ডেলিশিয়াস	This grilled chicken is delicious.	এই গ্রিলড চিকেনটি খুব সুস্বাদু।	Restaurant	Beginner
+w763	vegetarian	নিরামিষভোজী	ভেজিটেরিয়ান	Do you have vegetarian soup?	আপনাদের কাছে কি নিরামিষ স্যুপ আছে?	Restaurant	Intermediate
+w764	blood pressure	রক্তচাপ	ব্লাড প্রেশার	The nurse checked my blood pressure.	নার্স আমার রক্তচাপ মেপেছেন।	Health	Intermediate
+w765	prescription	ডাক্তারের প্রেসক্রিপশন	প্রেসক্রিপশন	Bring your doctor's prescription.	ডাক্তারের প্রেসক্রিপশনটি সাথে আনুন।	Health	Intermediate
+w766	bandage	ব্যান্ডেজ	ব্যান্ডেজ	Put a clean bandage on the cut.	কাটা জায়গায় পরিষ্কার ব্যান্ডেজ বাঁধো।	Health	Beginner
+w767	allergy	অ্যালার্জি	অ্যালার্জি	I have a dust allergy.	আমার ধুলায় অ্যালার্জি আছে।	Health	Intermediate
+w768	injection	ইনজেকশন	ইনজেকশন	The doctor gave me one injection.	ডাক্তার আমাকে একটি ইনজেকশন দিয়েছেন।	Health	Intermediate
+w769	restroom	ওয়াশরুম / টয়লেট	রেস্টরুম	Where is the clinic restroom?	ক্লিনিকের ওয়াশরুম কোথায়?	Health	Beginner
+w770	dehydration	পানিশূন্যতা	ডিহাইড্রেশন	Drink more water to avoid dehydration.	পানিশূন্যতা এড়াতে বেশি পানি খাও।	Health	Advanced
+w771	clinic	ক্লিনিক / চিকিৎসালয়	ক্লিনিক	The clinic opens at eight.	ক্লিনিক আটটায় খোলে।	Health	Beginner
+w772	blueprint	নকশা / ব্লুপ্রিন্ট	ব্লুপ্রিন্ট	Follow the supervisor's blueprint.	সুপারভাইজারের নকশা অনুসরণ করো।	Construction	Advanced
+w773	assembly line	উৎপাদন লাইন	অ্যাসেম্বলি লাইন	I work on assembly line two.	আমি দুই নম্বর উৎপাদন লাইনে কাজ করি।	Factory	Intermediate
+w774	quality check	মান যাচাই	কোয়ালিটি চেক	Do a quality check on every box.	প্রতিটি বাক্সের মান যাচাই করো।	Factory	Intermediate
+w775	conveyor belt	কনভেয়র বেল্ট	কনভেয়র বেল্ট	Keep hands away from the conveyor belt.	কনভেয়র বেল্ট থেকে হাত দূরে রাখো।	Factory	Intermediate
+w776	production	উৎপাদন	প্রোডাকশন	Production must finish before five.	পাঁচটার আগে উৎপাদন শেষ করতে হবে।	Factory	Intermediate
+w777	carton	কার্টন / বড় বাক্স	কার্টন	Seal the carton with tape.	টেপ দিয়ে কার্টনটি বন্ধ করো।	Warehouse	Beginner
+w778	vacuum cleaner	ভ্যাকুয়াম ক্লিনার	ভ্যাকুয়াম ক্লিনার	Use the vacuum cleaner in the hallway.	করিডোরে ভ্যাকুয়াম ক্লিনার ব্যবহার করো।	Cleaning	Beginner
+w779	trash bag	ময়লার ব্যাগ	ট্র্যাশ ব্যাগ	Replace the full trash bag.	ভর্তি ময়লার ব্যাগটি বদলে দাও।	Cleaning	Beginner
+w780	wet floor	ভেজা মেঝে	ওয়েট ফ্লোর	Put the wet floor sign here.	এখানে ভেজা মেঝের সাইনবোর্ড দাও।	Cleaning	Beginner
+w781	disinfectant	জীবাণুনাশক	ডিসইনফেক্ট্যান্ট	Spray disinfectant on door handles.	দরজার হাতলে জীবাণুনাশক স্প্রে করো।	Cleaning	Intermediate
+w782	safety vest	নিরাপত্তা জ্যাকেট	সেফটি ভেস্ট	Put on your reflective safety vest.	প্রতিফলক নিরাপত্তা জ্যাকেট পরে নাও।	Safety	Beginner
+w783	emergency exit	জরুরি বের হওয়ার পথ	ইমার্জেন্সি এক্সিট	Never block the emergency exit.	কখনও জরুরি বের হওয়ার পথ আটকে রেখো না।	Safety	Beginner
+w784	evacuate	নিরাপদ স্থানে সরে যাওয়া	ইভ্যাকুয়েট	Evacuate the building during an alarm.	অ্যালার্ম বাজলে ভবন থেকে বের হয়ে যাও।	Safety	Advanced
+w785	steering wheel	স্টিয়ারিং হুইল	স্টিয়ারিং হুইল	Keep both hands on the steering wheel.	দুই হাত স্টিয়ারিং হুইলে রাখো।	Driving	Beginner
+w786	parking lot	পার্কিং এলাকা	পার্কিং লট	Leave the car in the parking lot.	গাড়িটি পার্কিং এলাকায় রাখো।	Driving	Beginner
+w787	license plate	নম্বর প্লেট	লাইসেন্স প্লেট	Write down the license plate number.	নম্বর প্লেটের নম্বরটি লিখে রাখো।	Driving	Intermediate
+w788	tracking number	ট্র্যাকিং নম্বর	ট্র্যাকিং নাম্বার	Give me your parcel tracking number.	আপনার পার্সেলের ট্র্যাকিং নম্বর দিন।	Delivery	Intermediate
+w789	doorbell	দরজার ঘণ্টি	ডোরবেল	Ring the doorbell once.	একবার দরজার ঘণ্টি বাজাও।	Delivery	Beginner
+w790	on the way	রাস্তায় আছি	অন দ্য ওয়ে	Your order is on the way.	আপনার অর্ডার রাস্তায় আছে।	Delivery	Beginner
+w791	package	প্যাকেজ / পার্সেল	প্যাকেজ	I have a package for Mr. Ahmed.	মি. আহমেদের জন্য আমার কাছে একটি পার্সেল আছে।	Delivery	Beginner
+w792	meter reading	মিটারের রিডিং	মিটার রিডিং	Check the meter reading every morning.	প্রতিদিন সকালে মিটারের রিডিং দেখো।	Petrol station	Intermediate
+w793	octane ninety-one	৯১ অকটেন পেট্রল	অকটেন নাইন্টি ওয়ান	Do you want octane ninety-one?	আপনি কি ৯১ অকটেন নেবেন?	Petrol station	Beginner
+w794	octane ninety-five	৯৫ অকটেন পেট্রল	অকটেন নাইন্টি ফাইভ	Octane ninety-five is the green nozzle.	৯৫ অকটেন হলো সবুজ নজল।	Petrol station	Beginner
+w795	drive safely	নিরাপদে চালান	ড্রাইভ সেফলি	Thank you, drive safely!	ধন্যবাদ, নিরাপদে চালান!	Petrol station	Beginner
+w796	barcode scanner	বারকোড স্ক্যানার	বারকোড স্ক্যানার	Pass it under the barcode scanner.	বারকোড স্ক্যানারের নিচে ধরুন।	Shop	Beginner
+w797	special offer	বিশেষ অফার	স্পেশাল অফার	We have a special offer on juice.	জুসের ওপর আমাদের বিশেষ অফার আছে।	Shop	Beginner
+w798	buy one get one	একটি কিনলে একটি ফ্রি	বাই ওয়ান গেট ওয়ান	This soap is buy one get one free.	এই সাবানটি একটি কিনলে একটি ফ্রি।	Shop	Beginner
+w799	return policy	পণ্য ফেরত দেওয়ার নিয়ম	রিটার্ন পলিসি	Keep the receipt for our return policy.	পণ্য ফেরত দেওয়ার জন্য রসিদ রেখে দিন।	Shop	Intermediate
+w800	plastic bag	প্লাস্টিক ব্যাগ	প্লাস্টিক ব্যাগ	Do you need a plastic bag?	আপনার কি প্লাস্টিক ব্যাগ লাগবে?	Shop	Beginner
+w801	welcome back	আবার স্বাগতম	ওয়েলকাম ব্যাক	Welcome back! Good to see you again.	আবার স্বাগতম! আপনাকে আবার দেখে ভালো লাগলো।	Customer service	Beginner
+w802	kafil	কফিল / স্পনসর	কফিল	Inform your kafil before travelling.	ভ্রমণের আগে আপনার কফিলকে জানান।	Middle East daily life	Beginner
+w803	riyals	রিয়াল (মুদ্রা)	রিয়ালস	That comes to twenty-five riyals.	এটা পঁচিশ রিয়াল হয়েছে।	Middle East daily life	Beginner
+w804	dirhams	দিরহাম (মুদ্রা)	দিরহামস	It costs fifteen dirhams.	এটার দাম পনেরো দিরহাম।	Middle East daily life	Beginner
+w805	halala	হালালা (পয়সা)	হালালা	Fifty halala is half a riyal.	পঞ্চাশ হালালা হলো আধ রিয়াল।	Middle East daily life	Intermediate
+w806	prayer time	নামাজের সময়	প্রেয়ার টাইম	Shops close briefly at prayer time.	নামাজের সময় দোকান কিছুক্ষণের জন্য বন্ধ থাকে।	Middle East daily life	Beginner
+w807	air conditioner	এসি / এয়ার কন্ডিশনার	এয়ার কন্ডিশনার	Turn on the air conditioner, it is hot.	এসি চালু করো, খুব গরম লাগছে।	Middle East daily life	Beginner
+w808	exchange house	মানি এক্সচেঞ্জ হাউস	এক্সচেঞ্জ হাউস	Visit the exchange house after work.	কাজের পর মানি এক্সচেঞ্জ হাউসে যাও।	Middle East daily life	Intermediate
+w809	salary slip	বেতনের রসিদ	স্যালারি স্লিপ	Save your monthly salary slip.	প্রতি মাসের বেতনের রসিদ সংরক্ষণ করো।	Middle East daily life	Intermediate
+w810	mess food	মেসের খাবার	মেস ফুড	We cook simple mess food at night.	আমরা রাতে মেসের সাধারণ খাবার রান্না করি।	Middle East daily life	Beginner
+w811	heatwave	প্রচণ্ড তাপপ্রবাহ	হিটওয়েভ	Stay hydrated during the summer heatwave.	গরমের তাপপ্রবাহে বেশি করে পানি খাও।	Middle East daily life	Intermediate
+w812	data pack	ইন্টারনেট প্যাক	ডেটা প্যাক	Buy a monthly data pack to call home.	বাড়িতে কল করতে মাসিক ইন্টারনেট প্যাক কেনো।	Middle East daily life	Beginner
+w813	atm machine	এটিএম মেশিন	এটিএম মেশিন	Withdraw cash from the ATM machine.	এটিএম মেশিন থেকে নগদ টাকা তোলো।	Money	Beginner
+w814	pin code	পিন কোড	পিন কোড	Never share your card PIN code.	কখনও কার্ডের পিন কোড কাউকে দিও না।	Money	Beginner
+w815	deposit	জমা দেওয়া	ডিপোজিট	Please deposit this cash today.	দয়া করে আজ এই নগদ টাকা জমা দাও।	Money	Intermediate
+w816	fresh vegetable	তাজা সবজি	ফ্রেশ ভেজিটেবল	Pick fresh vegetables from this shelf.	এই তাক থেকে তাজা সবজি নাও।	Food	Beginner
+w817	bottled water	বোতলজাত পানি	বটলড ওয়াটার	Give me two cases of bottled water.	আমাকে দুই কেস বোতলজাত পানি দিন।	Drinks	Beginner
+w818	green tea	সবুজ চা	গ্রিন টি	I drink green tea after dinner.	আমি রাতের খাবারের পর গ্রিন টি খাই।	Drinks	Beginner
+w819	sunscreen	রোদ থেকে সুরক্ষা ক্রিম	সানস্ক্রিন	Use sunscreen if you work outdoors.	বাইরে কাজ করলে সানস্ক্রিন ব্যবহার করো।	Middle East daily life	Intermediate
+w820	neighbor	প্রতিবেশী	নেইবার	Our neighbor is very friendly.	আমাদের প্রতিবেশী খুব মিশুক।	Family	Beginner
+w821	nephew	ভাতিজা / ভাগ্নে	নেফিউ	My nephew goes to school now.	আমার ভাতিজা এখন স্কুলে যায়।	Family	Intermediate
+w822	niece	ভাতিজি / ভাগ্নি	নিস	I bought a gift for my niece.	আমি আমার ভাতিজির জন্য একটি উপহার কিনেছি।	Family	Intermediate
+w823	video call	ভিডিও কল	ভিডিও কল	I make a video call to my mother daily.	আমি প্রতিদিন মায়ের সাথে ভিডিও কল করি।	Family	Beginner
+w824	kitchen sink	রান্নাঘরের সিংক	কিচেন সিংক	Fix the leak under the kitchen sink.	রান্নাঘরের সিংকের নিচের লিকটি ঠিক করো।	House	Intermediate
+w825	wardrobe	কাপড় রাখার আলমারি	ওয়ার্ডরোব	Fold your shirts inside the wardrobe.	শার্টগুলো ভাঁজ করে আলমারিতে রাখো।	House	Beginner
+w826	ceiling fan	সিলিং ফ্যান	সিলিং ফ্যান	Switch off the ceiling fan before leaving.	বের হওয়ার আগে সিলিং ফ্যান বন্ধ করো।	House	Beginner
+w827	power outlet	বিদ্যুতের সকেট	পাওয়ার আউটলেট	Do not overload the power outlet.	বিদ্যুতের সকেটে অতিরিক্ত লোড দিও না।	House	Intermediate
+w828	repeat	আবার বলা	রিপিট	Please repeat the last number.	দয়া করে শেষ নম্বরটি আবার বলুন।	Common verbs	Beginner
+w829	improve	উন্নতি করা	ইমপ্রুভ	Daily practice helps improve my English.	প্রতিদিনের অনুশীলন আমার ইংরেজি উন্নত করে।	Common verbs	Intermediate
+w830	calculate	হিসাব করা	ক্যালকুলেট	Calculate the total carefully.	মোট টাকাটা সাবধানে হিসাব করো।	Common verbs	Intermediate
+w831	double-check	দুইবার যাচাই করা	ডাবল-চেক	Double-check the change before giving it.	ভাংতি দেওয়ার আগে দুইবার যাচাই করো।	Common verbs	Intermediate
+w832	organize	গুছিয়ে রাখা	অর্গানাইজ	Organize the bottles by size.	আকার অনুযায়ী বোতলগুলো গুছিয়ে রাখো।	Common verbs	Intermediate
+w833	experience	অভিজ্ঞতা	এক্সপেরিয়েন্স	I have two years of retail experience.	আমার দুই বছরের দোকানের অভিজ্ঞতা আছে।	Common nouns	Intermediate
+w834	opportunity	সুযোগ	অপরচুনিটি	Thank you for this opportunity.	এই সুযোগের জন্য আপনাকে ধন্যবাদ।	Common nouns	Intermediate
+w835	responsibility	দায়িত্ব	রেসপনসিবিলিটি	Cleanliness is our responsibility.	পরিচ্ছন্নতা আমাদের সবার দায়িত্ব।	Common nouns	Intermediate
+w836	permission	অনুমতি	পারমিশন	Ask permission before leaving early.	আগে যাওয়ার আগে অনুমতি নাও।	Common nouns	Intermediate
+w837	signature pad	স্বাক্ষর করার প্যাড	সিগনেচার প্যাড	Sign on the digital signature pad.	ডিজিটাল সিগনেচার প্যাডে স্বাক্ষর করুন।	Common nouns	Intermediate
+w838	invoice	চালান / বিস্তারিত বিল	ইনভয়েস	Send the invoice to the office.	চালানটি অফিসে পাঠিয়ে দাও।	Common nouns	Intermediate
+w839	shift leader	শিফট লিডার	শিফট লিডার	Our shift leader speaks clearly.	আমাদের শিফট লিডার স্পষ্টভাবে কথা বলেন।	Common nouns	Intermediate

@@ -103,7 +103,10 @@ fun ProfileScreen(
     onSetSlowAudio: (Boolean) -> Unit,
     onSetDailyGoal: (Int) -> Unit,
     onSetWrongHeartPenalty: (Int) -> Unit = {},
-    onOpenPlacementTest: () -> Unit
+    onOpenPlacementTest: () -> Unit,
+    onOpenCoinShop: () -> Unit = {},
+    onOpenLevelMap: () -> Unit = {},
+    onClaimQuest: (com.example.data.model.DailyMission) -> Unit = {}
 ) {
     val uriHandler = LocalUriHandler.current
     var showManifestDialog by remember { mutableStateOf(false) }
@@ -190,7 +193,44 @@ fun ProfileScreen(
                         MiniHeroStat("${state.stats.hearts}", "Heart", Modifier.weight(1f))
                         MiniHeroStat("${state.stats.totalXp}", "XP", Modifier.weight(1f))
                         MiniHeroStat("${state.stats.coins}", "Coins", Modifier.weight(1f))
-                        MiniHeroStat("${state.stats.starsTotal}★", "Stars", Modifier.weight(1f))
+                        MiniHeroStat("Lv.${state.levelNumber}", "Level", Modifier.weight(1f))
+                    }
+
+                    val equippedBadgeLabel = com.example.data.curriculum.ShopCatalog.findById(state.stats.equippedBadgeId)?.titleBn
+                    val equippedAvatarLabel = if (state.stats.equippedAvatarId != "default") {
+                        com.example.data.curriculum.ShopCatalog.findById(state.stats.equippedAvatarId)?.titleBn
+                    } else null
+                    if (equippedBadgeLabel != null || equippedAvatarLabel != null) {
+                        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                            if (equippedAvatarLabel != null) {
+                                Surface(shape = RoundedCornerShape(50), color = Color.White.copy(alpha = 0.22f)) {
+                                    Text("🎭 $equippedAvatarLabel", style = MaterialTheme.typography.labelSmall, color = Color.White, modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp))
+                                }
+                            }
+                            if (equippedBadgeLabel != null) {
+                                Surface(shape = RoundedCornerShape(50), color = AmberStreak) {
+                                    Text("🏅 $equippedBadgeLabel", style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold), color = Color.Black, modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp))
+                                }
+                            }
+                        }
+                    }
+
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Button(
+                            onClick = onOpenLevelMap,
+                            shape = RoundedCornerShape(14.dp),
+                            colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = RoyalBlue),
+                            modifier = Modifier.weight(1f).testTag("profile_level_map_button")
+                        ) { Text("১০০ লেভেল ম্যাপ", fontWeight = FontWeight.Bold, maxLines = 1) }
+                        Button(
+                            onClick = onOpenCoinShop,
+                            shape = RoundedCornerShape(14.dp),
+                            colors = ButtonDefaults.buttonColors(containerColor = AmberStreak, contentColor = Color.Black),
+                            modifier = Modifier.weight(1f).testTag("profile_coin_shop_button")
+                        ) { Text("কয়েন শপ", fontWeight = FontWeight.Bold, maxLines = 1) }
                     }
                 }
             }
@@ -232,7 +272,99 @@ fun ProfileScreen(
             }
         }
 
-        // AR.6.0.6 App Updates Section
+        // AR.7.0.7 Daily & Weekly Quests
+        item {
+            SectionHeader(
+                title = "দৈনিক ও সাপ্তাহিক মিশন",
+                subtitle = "সম্পন্ন করে XP ও কয়েন নাও"
+            )
+            Spacer(Modifier.height(8.dp))
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                state.dailyMissions.forEach { mission ->
+                    val ready = mission.progress >= mission.target && !mission.claimed
+                    Surface(
+                        shape = RoundedCornerShape(16.dp),
+                        color = when {
+                            mission.claimed -> EmeraldSoft.copy(alpha = 0.65f)
+                            ready -> AmberSoft
+                            else -> MaterialTheme.colorScheme.surface
+                        },
+                        border = BorderStroke(1.dp, if (ready) AmberStreak else MaterialTheme.colorScheme.outlineVariant),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Row(
+                            modifier = Modifier.padding(12.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                                Text(
+                                    text = mission.titleBn,
+                                    style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold)
+                                )
+                                LinearProgressIndicator(
+                                    progress = { (mission.progress.toFloat() / mission.target.coerceAtLeast(1)).coerceIn(0f, 1f) },
+                                    modifier = Modifier.fillMaxWidth().height(6.dp).clip(RoundedCornerShape(50)),
+                                    color = if (mission.isWeekly) SubtleViolet else RoyalBlue,
+                                    strokeCap = StrokeCap.Round
+                                )
+                                Text(
+                                    text = "${mission.progress}/${mission.target} • +${mission.xpBonus} XP • +${mission.coinBonus} কয়েন",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                            when {
+                                mission.claimed -> Icon(Icons.Rounded.CheckCircle, contentDescription = "Claimed", tint = EmeraldDark)
+                                ready -> Button(
+                                    onClick = { onClaimQuest(mission) },
+                                    shape = RoundedCornerShape(50),
+                                    colors = ButtonDefaults.buttonColors(containerColor = AmberStreak, contentColor = Color.Black),
+                                    modifier = Modifier.testTag("claim_quest_${mission.id}")
+                                ) { Text("নাও!", fontWeight = FontWeight.Bold) }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        // AR.7.0.7 Recent Learning History
+        if (state.history.isNotEmpty()) {
+            item {
+                SectionHeader(
+                    title = "শেখার হিস্ট্রি",
+                    subtitle = "সম্প্রতি সম্পন্ন কাজ (${state.savedWords.size}টি শব্দ সেভ)"
+                )
+                Spacer(Modifier.height(8.dp))
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    state.history.take(6).forEach { h ->
+                        Surface(
+                            shape = RoundedCornerShape(14.dp),
+                            color = MaterialTheme.colorScheme.surface,
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Row(
+                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Column(modifier = Modifier.weight(1f)) {
+                                    Text(h.titleBn, style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Bold))
+                                    Text(h.detail, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                }
+                                if (h.xpDelta > 0) {
+                                    Text("+${h.xpDelta} XP", style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold), color = SubtleViolet)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        // AR.7.0.7 App Updates Section
         item {
             SectionHeader(
                 title = "অ্যাপ আপডেট",
@@ -437,7 +569,7 @@ fun ProfileScreen(
             }
         }
 
-        // About & Version Info (AR.6.0.6)
+        // About & Version Info (AR.7.0.7)
         item {
             Surface(
                 shape = RoundedCornerShape(20.dp),
