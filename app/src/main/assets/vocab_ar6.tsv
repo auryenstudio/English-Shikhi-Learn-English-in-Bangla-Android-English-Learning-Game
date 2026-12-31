@@ -1,0 +1,713 @@
+# English Shikhi AR.6.0.6 Verified Clean English-Bangla Vocabulary
+w1	petrol	পেট্রল	পেট্রল	Fill it with petrol, please.	দয়া করে পেট্রল দিন।	Petrol station	Beginner
+w2	gasoline	গ্যাসোলিন / পেট্রল	গ্যাসোলিন	Do you want regular gasoline?	আপনি কি সাধারণ গ্যাসোলিন চান?	Petrol station	Beginner
+w3	diesel	ডিজেল	ডিজেল	This truck uses diesel.	এই ট্রাকে ডিজেল লাগে।	Petrol station	Beginner
+w4	fuel	জ্বালানি / তেল	ফিউয়েল	How much fuel do you need?	আপনার কতটুকু জ্বালানি দরকার?	Petrol station	Beginner
+w5	pump	পাম্প	পাম্প	Please park at pump three.	দয়া করে তিন নম্বর পাম্পে পার্ক করুন।	Petrol station	Beginner
+w6	nozzle	নজল / তেলের মুখ	নজল	Hold the nozzle carefully.	নজলটি সাবধানে ধরুন।	Petrol station	Intermediate
+w7	tank	ট্যাংক	ট্যাংক	The fuel tank is full.	জ্বালানির ট্যাংক পূর্ণ।	Petrol station	Beginner
+w8	litre	লিটার	লিটার	That is twenty litres.	এটা বিশ লিটার।	Petrol station	Beginner
+w9	full tank	ফুল ট্যাংক	ফুল ট্যাংক	Would you like a full tank?	আপনি কি ফুল ট্যাংক নেবেন?	Petrol station	Beginner
+w10	regular fuel	সাধারণ পেট্রল	রেগুলার ফিউয়েল	Regular fuel is ready.	সাধারণ পেট্রল প্রস্তুত আছে।	Petrol station	Beginner
+w11	premium fuel	প্রিমিয়াম / ভালো পেট্রল	প্রিমিয়াম ফিউয়েল	Premium fuel costs more.	প্রিমিয়াম পেট্রলের দাম বেশি।	Petrol station	Intermediate
+w12	octane	অকটেন	অকটেন	Do you need 95 octane?	আপনার কি ৯৫ অকটেন দরকার?	Petrol station	Intermediate
+w13	fuel cap	তেলের ঢাকনা	ফিউয়েল ক্যাপ	Please open the fuel cap.	দয়া করে তেলের ঢাকনা খুলুন।	Petrol station	Beginner
+w14	attendant	পাম্প কর্মী	অ্যাটেনডেন্ট	I am a petrol station attendant.	আমি একজন পেট্রল পাম্প কর্মী।	Petrol station	Intermediate
+w15	spill	ছড়িয়ে পড়া তেল	স্পিল	Clean the fuel spill immediately.	ছড়িয়ে পড়া তেল এখনই পরিষ্কার করুন।	Petrol station	Intermediate
+w16	leak	লিক / চুঁইয়ে পড়া	লিক	There is a leak at pump two.	দুই নম্বর পাম্পে লিক আছে।	Petrol station	Intermediate
+w17	flammable	দাহ্য / আগুন লাগে এমন	ফ্ল্যামেবল	Fuel is highly flammable.	জ্বালানি খুব দাহ্য।	Petrol station	Intermediate
+w18	no smoking	ধূমপান নিষেধ	নো স্মোকিং	No smoking near the pumps.	পাম্পের কাছে ধূমপান নিষেধ।	Petrol station	Beginner
+w19	engine off	ইঞ্জিন বন্ধ	ইঞ্জিন অফ	Please turn your engine off.	দয়া করে ইঞ্জিন বন্ধ করুন।	Petrol station	Beginner
+w20	air pressure	টায়ারের হাওয়া	এয়ার প্রেশার	Check the tire air pressure.	টায়ারের হাওয়ার চাপ দেখুন।	Petrol station	Intermediate
+w21	windshield	গাড়ির সামনের কাঁচ	উইন্ডশিল্ড	Shall I clean your windshield?	আমি কি সামনের কাঁচ পরিষ্কার করে দেব?	Petrol station	Intermediate
+w22	engine oil	ইঞ্জিন অয়েল	ইঞ্জিন অয়েল	Do you need engine oil?	আপনার কি ইঞ্জিন অয়েল দরকার?	Petrol station	Beginner
+w23	coolant	কুল্যান্ট / ঠান্ডা রাখার তরল	কুল্যান্ট	Check the coolant level.	কুল্যান্টের পরিমাণ দেখুন।	Petrol station	Intermediate
+w24	car wash	গাড়ি ধোয়া	কার ওয়াশ	The car wash is behind us.	কার ওয়াশ আমাদের পিছনে।	Petrol station	Beginner
+w25	receipt printer	রসিদ প্রিন্টার	রিসিট প্রিন্টার	The receipt printer is out of paper.	রসিদ প্রিন্টারের কাগজ শেষ।	Petrol station	Intermediate
+w26	card machine	কার্ড মেশিন	কার্ড মেশিন	Please tap on the card machine.	দয়া করে কার্ড মেশিনে ট্যাপ করুন।	Petrol station	Beginner
+w27	pin number	পিন নম্বর	পিন নাম্বার	Enter your pin number, please.	দয়া করে আপনার পিন নম্বর দিন।	Petrol station	Beginner
+w28	declined	বাতিল হয়েছে	ডিক্লাইনড	Sorry, the card was declined.	দুঃখিত, কার্ডটি বাতিল হয়েছে।	Petrol station	Intermediate
+w29	approved	অনুমোদিত / সফল	অ্যাপ্রুভড	Your payment is approved.	আপনার পেমেন্ট সফল হয়েছে।	Petrol station	Beginner
+w30	total bill	মোট বিল	টোটাল বিল	Your total bill is fifty riyals.	আপনার মোট বিল পঞ্চাশ রিয়াল।	Petrol station	Beginner
+w31	fuel gauge	তেলের মিটার	ফিউয়েল গেজ	Look at the fuel gauge.	তেলের মিটারটি দেখুন।	Petrol station	Intermediate
+w32	hose	হোস / পাইপ	হোস	Put the hose back safely.	হোসটি নিরাপদে রাখুন।	Petrol station	Beginner
+w33	meter reset	মিটার শূন্য করা	মিটার রিসেট	The meter is reset to zero.	মিটার শূন্যে সেট করা আছে।	Petrol station	Intermediate
+w34	shift handover	শিফট বুঝিয়ে দেওয়া	শিফট হ্যান্ডওভার	Count the cash before shift handover.	শিফট বদলের আগে টাকা গুনে নিন।	Petrol station	Advanced
+w35	fire extinguisher	অগ্নিনির্বাপক যন্ত্র	ফায়ার এক্সটিংগুইশার	Use the fire extinguisher in emergency.	জরুরি অবস্থায় অগ্নিনির্বাপক ব্যবহার করুন।	Petrol station	Intermediate
+w36	emergency stop	জরুরি বন্ধ বাটন	ইমার্জেন্সি স্টপ	Press the emergency stop button.	জরুরি বন্ধ বাটন চাপুন।	Petrol station	Beginner
+w37	cash drawer	ক্যাশ বাক্স	ক্যাশ ড্রয়ার	Lock the cash drawer.	ক্যাশ বাক্স তালাবদ্ধ রাখুন।	Petrol station	Intermediate
+w38	change money	ভাংতি টাকা	চেঞ্জ মানি	Here is your change money.	এই নিন আপনার ভাংতি টাকা।	Petrol station	Beginner
+w39	gas station	গ্যাস স্টেশন / তেলের পাম্প	গ্যাস স্টেশন	Welcome to our gas station.	আমাদের গ্যাস স্টেশনে স্বাগতম।	Petrol station	Beginner
+w40	unleaded	আনলিডেড পেট্রল	আনলিডেড	One full tank of unleaded.	এক ফুল ট্যাংক আনলিডেড।	Petrol station	Intermediate
+w41	gallon	গ্যালন	গ্যালন	Five gallons of fuel.	পাঁচ গ্যালন জ্বালানি।	Petrol station	Intermediate
+w42	pump island	পাম্পের সারি	পাম্প আইল্যান্ড	Keep the pump island clean.	পাম্পের সারি পরিষ্কার রাখুন।	Petrol station	Intermediate
+w43	canopy	পাম্পের ছাদ	ক্যানোপি	Drive under the canopy.	ছাদের নিচে গাড়ি আনুন।	Petrol station	Intermediate
+w44	service bay	সার্ভিস বে	সার্ভিস বে	Wait in the service bay.	সার্ভিস বে-তে অপেক্ষা করুন।	Petrol station	Intermediate
+w45	fuel receipt	তেলের রসিদ	ফিউয়েল রিসিট	Do you need a fuel receipt?	আপনার কি তেলের রসিদ লাগবে?	Petrol station	Beginner
+w46	exact cash	সঠিক নগদ টাকা	এক্স্যাক্ট ক্যাশ	Do you have exact cash?	আপনার কাছে কি সঠিক নগদ টাকা আছে?	Petrol station	Beginner
+w47	contactless	ট্যাপ পেমেন্ট	কন্টাক্টলেস	We accept contactless cards.	আমরা ট্যাপ কার্ড গ্রহণ করি।	Petrol station	Intermediate
+w48	vehicle	যানবাহন / গাড়ি	ভেইকল	Move your vehicle forward.	আপনার গাড়ি সামনে নিন।	Petrol station	Beginner
+w49	bonnet	ইঞ্জিনের ঢাকনা	বনেট	Open the bonnet, please.	দয়া করে ইঞ্জিনের ঢাকনা খুলুন।	Petrol station	Intermediate
+w50	radiator	রেডিয়েটর	রেডিয়েটর	Never open a hot radiator.	গরম রেডিয়েটর কখনো খুলবেন না।	Petrol station	Advanced
+w51	battery water	ব্যাটারির পানি	ব্যাটারি ওয়াটার	We sell battery water inside.	আমরা ভেতরে ব্যাটারির পানি বিক্রি করি।	Petrol station	Intermediate
+w52	convenience store	পাম্পের দোকান	কনভিনিয়েন্স স্টোর	Pay inside the convenience store.	পাম্পের দোকানের ভেতরে পেমেন্ট করুন।	Petrol station	Intermediate
+w53	sand bucket	বালির বালতি	স্যান্ড বাকেট	Keep the sand bucket ready.	বালির বালতি প্রস্তুত রাখুন।	Petrol station	Intermediate
+w54	parking lane	পার্কিং লেন	পার্কিং লেন	Wait in the parking lane.	পার্কিং লেনে অপেক্ষা করুন।	Petrol station	Beginner
+w55	out of order	নষ্ট / বন্ধ আছে	আউট অব অর্ডার	Sorry, pump four is out of order.	দুঃখিত, চার নম্বর পাম্প নষ্ট।	Petrol station	Beginner
+w56	maximum limit	সর্বোচ্চ সীমা	ম্যাক্সিমাম লিমিট	What is the maximum limit?	সর্বোচ্চ সীমা কত?	Petrol station	Intermediate
+w57	station manager	স্টেশন ম্যানেজার	স্টেশন ম্যানেজার	I will call the station manager.	আমি স্টেশন ম্যানেজারকে ডাকছি।	Petrol station	Beginner
+w58	fuel price	জ্বালানির দাম	ফিউয়েল প্রাইস	The fuel price is on the board.	জ্বালানির দাম বোর্ডে লেখা আছে।	Petrol station	Beginner
+w59	tanker	তেলের ট্রাক	ট্যাংকার	The fuel tanker arrived.	তেলের ট্রাক এসেছে।	Petrol station	Intermediate
+w60	customer	ক্রেতা / কাস্টমার	কাস্টমার	Always smile at the customer.	সবসময় ক্রেতার দিকে হাসুন।	Shop	Beginner
+w61	shop	দোকান	শপ	Our shop opens at nine.	আমাদের দোকান নয়টায় খোলে।	Shop	Beginner
+w62	store	স্টোর / বড় দোকান	স্টোর	The store is very clean.	স্টোরটি খুব পরিষ্কার।	Shop	Beginner
+w63	product	পণ্য / জিনিস	প্রোডাক্ট	This product is fresh.	এই পণ্যটি তাজা।	Shop	Beginner
+w64	item	আইটেম / জিনিস	আইটেম	How many items do you have?	আপনার কয়টি জিনিস আছে?	Shop	Beginner
+w65	shelf	তাক / শেলফ	শেলফ	It is on the top shelf.	এটি উপরের তাকে আছে।	Shop	Beginner
+w66	aisle	দোকানের গলি	আইল	Milk is in aisle two.	দুধ দুই নম্বর গলিতে আছে।	Shop	Intermediate
+w67	basket	ঝুড়ি	বাস্কেট	Take a shopping basket.	একটি কেনাকাটার ঝুড়ি নিন।	Shop	Beginner
+w68	trolley	ট্রলি	ট্রলি	Push the trolley carefully.	ট্রলিটি সাবধানে ঠেলুন।	Shop	Beginner
+w69	counter	কাউন্টার	কাউন্টার	Please pay at the counter.	দয়া করে কাউন্টারে পেমেন্ট করুন।	Shop	Beginner
+w70	cashier	ক্যাশিয়ার	ক্যাশিয়ার	I work as a cashier.	আমি ক্যাশিয়ার হিসেবে কাজ করি।	Shop	Beginner
+w71	barcode	বারকোড	বারকোড	Scan the barcode here.	এখানে বারকোড স্ক্যান করুন।	Shop	Intermediate
+w72	scanner	স্ক্যানার	স্ক্যানার	The scanner is not working.	স্ক্যানার কাজ করছে না।	Shop	Intermediate
+w73	price tag	দামের ট্যাগ	প্রাইস ট্যাগ	Check the price tag.	দামের ট্যাগ দেখুন।	Shop	Beginner
+w74	discount	ছাড় / ডিসকাউন্ট	ডিসকাউন্ট	There is a ten percent discount.	দশ শতাংশ ছাড় আছে।	Shop	Beginner
+w75	offer	অফার	অফার	Today we have a special offer.	আজ আমাদের বিশেষ অফার আছে।	Shop	Beginner
+w76	sale	বিক্রয় / সেল	সেইল	These shirts are on sale.	এই শার্টগুলোতে সেল চলছে।	Shop	Beginner
+w77	stock	মজুদ / স্টক	স্টক	We have plenty in stock.	আমাদের পর্যাপ্ত স্টক আছে।	Shop	Beginner
+w78	out of stock	স্টক শেষ	আউট অব স্টক	Sorry, this item is out of stock.	দুঃখিত, এই জিনিসটির স্টক শেষ।	Shop	Beginner
+w79	restock	আবার স্টক ভরা	রিস্টক	We restock every morning.	আমরা প্রতিদিন সকালে স্টক ভরি।	Shop	Intermediate
+w80	expiry date	মেয়াদ শেষের তারিখ	এক্সপায়ারি ডেট	Check the expiry date first.	আগে মেয়াদ শেষের তারিখ দেখুন।	Shop	Intermediate
+w81	bag	ব্যাগ	ব্যাগ	Would you like a bag?	আপনার কি ব্যাগ লাগবে?	Shop	Beginner
+w82	receipt	রসিদ	রিসিট	Here is your receipt.	এই নিন আপনার রসিদ।	Shop	Beginner
+w83	refund	টাকা ফেরত	রিফান্ড	Do you want a refund?	আপনি কি টাকা ফেরত চান?	Shop	Intermediate
+w84	exchange	বদলানো	এক্সচেঞ্জ	You can exchange within seven days.	সাত দিনের মধ্যে বদলাতে পারবেন।	Shop	Intermediate
+w85	size	আকার / সাইজ	সাইজ	What size do you need?	আপনার কোন সাইজ দরকার?	Shop	Beginner
+w86	color	রঙ	কালার	Do you have another color?	অন্য রঙ কি আছে?	Shop	Beginner
+w87	bargain	দরদাম করা	বারগেইন	Fixed price, no bargain.	এক দাম, দরদাম নেই।	Shop	Intermediate
+w88	fixed price	নির্ধারিত দাম	ফিক্সড প্রাইস	Everything here is fixed price.	এখানে সবকিছু নির্ধারিত দাম।	Shop	Beginner
+w89	open	খোলা	ওপেন	Yes, we are open now.	জি, আমরা এখন খোলা আছি।	Shop	Beginner
+w90	closed	বন্ধ	ক্লোজড	We close at eleven PM.	আমরা রাত এগারোটায় বন্ধ করি।	Shop	Beginner
+w91	welcome	স্বাগতম	ওয়েলকাম	Welcome! How can I help you?	স্বাগতম! কীভাবে সাহায্য করতে পারি?	Customer service	Beginner
+w92	polite	ভদ্র	পোলাইট	Be polite to every guest.	প্রতিটি অতিথির সাথে ভদ্র থাকুন।	Customer service	Beginner
+w93	complaint	অভিযোগ	কমপ্লেইন্ট	I understand your complaint, sir.	আমি আপনার অভিযোগ বুঝতে পারছি স্যার।	Customer service	Intermediate
+w94	apologize	ক্ষমা চাওয়া	অ্যাপোলজাইজ	I apologize for the delay.	দেরির জন্য আমি ক্ষমা চাইছি।	Customer service	Intermediate
+w95	patience	ধৈর্য	পেশেন্স	Thank you for your patience.	আপনার ধৈর্যের জন্য ধন্যবাদ।	Customer service	Intermediate
+w96	assist	সহায়তা করা	অ্যাসিস্ট	How may I assist you today?	আজ আমি কীভাবে সহায়তা করতে পারি?	Customer service	Intermediate
+w97	solution	সমাধান	সলিউশন	Let me find a solution.	আমাকে একটি সমাধান খুঁজে দিতে দিন।	Customer service	Intermediate
+w98	wait	অপেক্ষা করা	ওয়েট	Please wait one moment.	দয়া করে এক মুহূর্ত অপেক্ষা করুন।	Customer service	Beginner
+w99	immediately	এখনই / তাৎক্ষণিক	ইমিডিয়েটলি	I will check immediately.	আমি এখনই দেখছি।	Customer service	Intermediate
+w100	feedback	মতামত	ফিডব্যাক	Thank you for your feedback.	আপনার মতামতের জন্য ধন্যবাদ।	Customer service	Intermediate
+w101	satisfied	সন্তুষ্ট	স্যাটিসফায়েড	I hope you are satisfied.	আশা করি আপনি সন্তুষ্ট।	Customer service	Intermediate
+w102	broken	ভাঙা / নষ্ট	ব্রোকেন	This box is broken.	এই বাক্সটি ভাঙা।	Customer service	Beginner
+w103	damaged	ক্ষতিগ্রস্ত	ড্যামেজড	I will replace the damaged item.	আমি ক্ষতিগ্রস্ত পণ্যটি বদলে দেব।	Customer service	Intermediate
+w104	warranty	ওয়ারেন্টি	ওয়ারেন্টি	It has one year warranty.	এটির এক বছরের ওয়ারেন্টি আছে।	Customer service	Intermediate
+w105	guarantee	গ্যারান্টি	গ্যারান্টি	Quality is guaranteed.	মানের গ্যারান্টি আছে।	Customer service	Intermediate
+w106	service	সেবা	সার্ভিস	Good service brings customers back.	ভালো সেবা ক্রেতাদের ফিরিয়ে আনে।	Customer service	Beginner
+w107	respect	সম্মান	রেসপেক্ট	Treat everyone with respect.	সবাইকে সম্মানের সাথে দেখুন।	Customer service	Beginner
+w108	thank you	ধন্যবাদ	থ্যাংক ইউ	Thank you for visiting us.	আসার জন্য আপনাকে ধন্যবাদ।	Customer service	Beginner
+w109	come again	আবার আসবেন	কাম অ্যাগেইন	Please come again soon.	দয়া করে আবার আসবেন।	Customer service	Beginner
+w110	water	পানি	ওয়াটার	I need water.	আমার পানি দরকার।	Everyday life	Beginner
+w111	hello	হ্যালো	হ্যালো	Hello, how are you?	হ্যালো, আপনি কেমন আছেন?	Everyday life	Beginner
+w112	good morning	সুপ্রভাত	গুড মর্নিং	Good morning, sir.	সুপ্রভাত, স্যার।	Everyday life	Beginner
+w113	good afternoon	শুভ অপরাহ্ণ	গুড আফটারনুন	Good afternoon, brother.	শুভ অপরাহ্ণ, ভাই।	Everyday life	Beginner
+w114	good evening	শুভ সন্ধ্যা	গুড ইভিনিং	Good evening, everyone.	শুভ সন্ধ্যা, সবাই।	Everyday life	Beginner
+w115	good night	শুভ রাত্রি	গুড নাইট	Good night, sleep well.	শুভ রাত্রি, ভালো ঘুমান।	Everyday life	Beginner
+w116	goodbye	বিদায়	গুডবাই	Goodbye, see you tomorrow.	বিদায়, কাল দেখা হবে।	Everyday life	Beginner
+w117	please	দয়া করে	প্লিজ	Speak slowly, please.	দয়া করে ধীরে বলুন।	Everyday life	Beginner
+w118	sorry	দুঃখিত	সরি	Sorry, I am late.	দুঃখিত, আমার দেরি হয়েছে।	Everyday life	Beginner
+w119	excuse me	শুনুন / মাফ করবেন	এক্সকিউজ মি	Excuse me, can you help?	শুনুন, সাহায্য করবেন?	Everyday life	Beginner
+w120	yes	হ্যাঁ	ইয়েস	Yes, I understand.	হ্যাঁ, আমি বুঝতে পেরেছি।	Everyday life	Beginner
+w121	no	না	নো	No, thank you.	না, ধন্যবাদ।	Everyday life	Beginner
+w122	okay	ঠিক আছে	ওকে	Okay, no problem.	ঠিক আছে, সমস্যা নেই।	Everyday life	Beginner
+w123	friend	বন্ধু	ফ্রেন্ড	He is my good friend.	সে আমার ভালো বন্ধু।	Everyday life	Beginner
+w124	name	নাম	নেইম	My name is Robin.	আমার নাম রবিন।	Everyday life	Beginner
+w125	country	দেশ	কান্ট্রি	Bangladesh is my country.	বাংলাদেশ আমার দেশ।	Everyday life	Beginner
+w126	language	ভাষা	ল্যাঙ্গুয়েজ	I am learning English language.	আমি ইংরেজি ভাষা শিখছি।	Everyday life	Beginner
+w127	question	প্রশ্ন	কোয়েশ্চন	I have a simple question.	আমার একটি সহজ প্রশ্ন আছে।	Everyday life	Beginner
+w128	answer	উত্তর	অ্যান্সার	Give me the right answer.	আমাকে সঠিক উত্তর দিন।	Everyday life	Beginner
+w129	problem	সমস্যা	প্রবলেম	No problem, I will fix it.	সমস্যা নেই, আমি ঠিক করব।	Everyday life	Beginner
+w130	idea	ধারণা / বুদ্ধি	আইডিয়া	That is a good idea.	এটি একটি ভালো ধারণা।	Everyday life	Beginner
+w131	news	খবর	নিউজ	Good news for everyone!	সবার জন্য ভালো খবর!	Everyday life	Beginner
+w132	truth	সত্য	ট্রুথ	Always tell the truth.	সবসময় সত্য বলো।	Everyday life	Beginner
+w133	reason	কারণ	রিজন	What is the reason?	কারণ কী?	Everyday life	Intermediate
+w134	promise	প্রতিশ্রুতি	প্রমিস	I promise to work hard.	আমি পরিশ্রম করার প্রতিশ্রুতি দিচ্ছি।	Everyday life	Intermediate
+w135	luck	ভাগ্য	লাক	Good luck with your job!	তোমার কাজের জন্য শুভকামনা!	Everyday life	Beginner
+w136	peace	শান্তি	পিস	We want peace.	আমরা শান্তি চাই।	Everyday life	Beginner
+w137	dream	স্বপ্ন	ড্রিম	My dream is to help my family.	আমার স্বপ্ন পরিবারকে সাহায্য করা।	Everyday life	Beginner
+w138	hope	আশা	হোপ	I hope everything goes well.	আশা করি সব ভালো হবে।	Everyday life	Beginner
+w139	trust	বিশ্বাস	ট্রাস্ট	Thank you for your trust.	আপনার বিশ্বাসের জন্য ধন্যবাদ।	Everyday life	Intermediate
+w140	voice	কণ্ঠস্বর	ভয়েস	Speak in a clear voice.	স্পষ্ট কণ্ঠে কথা বলুন।	Everyday life	Beginner
+w141	smile	হাসি	স্মাইল	A smile makes people happy.	হাসি মানুষকে খুশি করে।	Everyday life	Beginner
+w142	habit	অভ্যাস	হ্যাবিট	Daily study is a good habit.	প্রতিদিন পড়া ভালো অভ্যাস।	Everyday life	Intermediate
+w143	plan	পরিকল্পনা	প্ল্যান	What is our plan today?	আজ আমাদের পরিকল্পনা কী?	Everyday life	Beginner
+w144	choice	পছন্দ / বিকল্প	চয়েস	Good choice, brother.	ভালো পছন্দ, ভাই।	Everyday life	Beginner
+w145	mistake	ভুল	মিস্টেক	Everyone makes mistakes.	সবাই ভুল করে।	Everyday life	Beginner
+w146	success	সাফল্য	সাকসেস	Hard work brings success.	কঠোর পরিশ্রম সাফল্য আনে।	Everyday life	Intermediate
+w147	confidence	আত্মবিশ্বাস	কনফিডেন্স	Speak with confidence.	আত্মবিশ্বাসের সাথে বলো।	Everyday life	Intermediate
+w148	effort	প্রচেষ্টা	এফোর্ট	Great effort today!	আজ দারুণ চেষ্টা করেছো!	Everyday life	Intermediate
+w149	go	যাওয়া	গো	I go to work early.	আমি তাড়াতাড়ি কাজে যাই।	Common verbs	Beginner
+w150	come	আসা	কাম	Please come inside.	দয়া করে ভেতরে আসুন।	Common verbs	Beginner
+w151	eat	খাওয়া	ইট	I eat rice for lunch.	আমি দুপুরে ভাত খাই।	Common verbs	Beginner
+w152	drink	পান করা	ড্রিংক	Drink enough water.	পর্যাপ্ত পানি পান করুন।	Common verbs	Beginner
+w153	sleep	ঘুমানো	স্লিপ	I sleep at ten.	আমি দশটায় ঘুমাই।	Common verbs	Beginner
+w154	wake up	ঘুম থেকে ওঠা	ওয়েক আপ	I wake up at six.	আমি ছয়টায় উঠি।	Common verbs	Beginner
+w155	walk	হাঁটা	ওয়াক	I walk to the shop.	আমি হেঁটে দোকানে যাই।	Common verbs	Beginner
+w156	run	দৌড়ানো	রান	Do not run here.	এখানে দৌড়াবেন না।	Common verbs	Beginner
+w157	sit	বসা	সিট	Please sit down.	দয়া করে বসুন।	Common verbs	Beginner
+w158	stand	দাঁড়ানো	স্ট্যান্ড	Stand in the line.	লাইনে দাঁড়ান।	Common verbs	Beginner
+w159	speak	কথা বলা	স্পিক	I speak Bangla and English.	আমি বাংলা ও ইংরেজি বলি।	Common verbs	Beginner
+w160	listen	শোনা	লিসেন	Listen carefully, please.	মনোযোগ দিয়ে শুনুন।	Common verbs	Beginner
+w161	read	পড়া	রিড	Read this sign board.	এই সাইনবোর্ডটি পড়ুন।	Common verbs	Beginner
+w162	write	লেখা	রাইট	Write your name here.	এখানে আপনার নাম লিখুন।	Common verbs	Beginner
+w163	learn	শেখা	লার্ন	I learn English every day.	আমি প্রতিদিন ইংরেজি শিখি।	Common verbs	Beginner
+w164	teach	শেখানো	টিচ	Ariyan teaches me well.	আরিয়ান আমাকে ভালো শেখায়।	Common verbs	Beginner
+w165	work	কাজ করা	ওয়ার্ক	I work six days a week.	আমি সপ্তাহে ছয় দিন কাজ করি।	Common verbs	Beginner
+w166	help	সাহায্য করা	হেল্প	Can I help you?	আমি কি সাহায্য করতে পারি?	Common verbs	Beginner
+w167	need	দরকার হওয়া	নিড	I need a pen.	আমার একটি কলম দরকার।	Common verbs	Beginner
+w168	want	চাওয়া	ওয়ান্ট	I want to learn fast.	আমি দ্রুত শিখতে চাই।	Common verbs	Beginner
+w169	like	পছন্দ করা	লাইক	I like my job.	আমি আমার কাজ পছন্দ করি।	Common verbs	Beginner
+w170	love	ভালোবাসা	লাভ	I love my family.	আমি আমার পরিবারকে ভালোবাসি।	Common verbs	Beginner
+w171	know	জানা	নো	I know the answer.	আমি উত্তর জানি।	Common verbs	Beginner
+w172	understand	বোঝা	আন্ডারস্ট্যান্ড	Now I understand clearly.	এখন আমি স্পষ্ট বুঝতে পারছি।	Common verbs	Beginner
+w173	remember	মনে রাখা	রিমেম্বার	Remember to lock the door.	দরজা তালা দিতে মনে রাখো।	Common verbs	Beginner
+w174	forget	ভুলে যাওয়া	ফরগেট	Do not forget your passport.	পাসপোর্ট ভুলবেন না।	Common verbs	Beginner
+w175	buy	কেনা	বাই	I buy fresh bread.	আমি তাজা রুটি কিনি।	Common verbs	Beginner
+w176	sell	বিক্রি করা	সেল	We sell fuel and snacks.	আমরা তেল ও নাস্তা বিক্রি করি।	Common verbs	Beginner
+w177	pay	পরিশোধ করা	পে	Pay by cash or card.	নগদ বা কার্ডে পরিশোধ করুন।	Common verbs	Beginner
+w178	give	দেওয়া	গিভ	Give me two minutes.	আমাকে দুই মিনিট দিন।	Common verbs	Beginner
+w179	take	নেওয়া	টেক	Take this receipt.	এই রসিদটি নিন।	Common verbs	Beginner
+w180	bring	নিয়ে আসা	ব্রিং	Bring the tools here.	যন্ত্রপাতিগুলো এখানে আনুন।	Common verbs	Beginner
+w181	send	পাঠানো	সেন্ড	Send me your location.	আমাকে আপনার লোকেশন পাঠান।	Common verbs	Beginner
+w182	receive	গ্রহণ করা	রিসিভ	Did you receive the money?	আপনি কি টাকা পেয়েছেন?	Common verbs	Intermediate
+w183	check	পরীক্ষা করা	চেক	Check the oil level.	তেলের মাত্রা দেখুন।	Common verbs	Beginner
+w184	clean	পরিষ্কার করা	ক্লিন	Clean the counter well.	কাউন্টার ভালো করে পরিষ্কার করুন।	Common verbs	Beginner
+w185	wash	ধোয়া	ওয়াশ	Wash your hands first.	আগে হাত ধুয়ে নিন।	Common verbs	Beginner
+w186	close	বন্ধ করা	ক্লোজ	Close the door quietly.	দরজাটি আস্তে বন্ধ করো।	Common verbs	Beginner
+w187	start	শুরু করা	স্টার্ট	We start at seven AM.	আমরা সকাল সাতটায় শুরু করি।	Common verbs	Beginner
+w188	stop	থামা	স্টপ	Stop at the red light.	লাল বাতিতে থামুন।	Common verbs	Beginner
+w189	finish	শেষ করা	ফিনিশ	I finished my duty.	আমি আমার ডিউটি শেষ করেছি।	Common verbs	Beginner
+w190	call	ডাকা / ফোন করা	কল	Call me if needed.	প্রয়োজনে আমাকে ফোন করো।	Common verbs	Beginner
+w191	ask	জিজ্ঞাসা করা	আস্ক	Ask the manager.	ম্যানেজারকে জিজ্ঞাসা করো।	Common verbs	Beginner
+w192	show	দেখানো	শো	Show me the way.	আমাকে পথটি দেখান।	Common verbs	Beginner
+w193	find	খুঁজে পাওয়া	ফাইন্ড	I cannot find my key.	আমি চাবি পাচ্ছি না।	Common verbs	Beginner
+w194	carry	বহন করা	ক্যারি	Carry the box with care.	বাক্সটি সাবধানে বহন করো।	Common verbs	Beginner
+w195	hold	ধরে রাখা	হোল্ড	Hold this for a second.	এক সেকেন্ড এটি ধরুন।	Common verbs	Beginner
+w196	push	ধাক্কা দেওয়া	পুশ	Push the door to enter.	ঢুকতে দরজাটি ঠেলুন।	Common verbs	Beginner
+w197	pull	টানা	পুল	Pull the handle down.	হ্যান্ডেলটি নিচে টানুন।	Common verbs	Beginner
+w198	turn on	চালু করা	টার্ন অন	Turn on the light.	আলোটি চালু করো।	Common verbs	Beginner
+w199	turn off	বন্ধ করা (সুইচ)	টার্ন অফ	Turn off the engine.	ইঞ্জিন বন্ধ করুন।	Common verbs	Beginner
+w200	repair	মেরামত করা	রিপেয়ার	He will repair the pump.	সে পাম্পটি মেরামত করবে।	Common verbs	Intermediate
+w201	replace	বদলে দেওয়া	রিপ্লেস	Replace the old battery.	পুরোনো ব্যাটারিটি বদলে দিন।	Common verbs	Intermediate
+w202	count	গণনা করা	কাউন্ট	Count the money twice.	টাকা দুবার গুনুন।	Common verbs	Beginner
+w203	save	সঞ্চয় করা	সেভ	Save money every month.	প্রতি মাসে টাকা জমাও।	Common verbs	Beginner
+w204	spend	খরচ করা	স্পেন্ড	Do not spend too much.	অতিরিক্ত খরচ কোরো না।	Common verbs	Beginner
+w205	drive	গাড়ি চালানো	ড্রাইভ	Drive slowly and safely.	ধীরে ও নিরাপদে চালান।	Common verbs	Beginner
+w206	park	পার্ক করা	পার্ক	Park your car here.	এখানে গাড়ি পার্ক করুন।	Common verbs	Beginner
+w207	fill	ভরা / পূরণ করা	ফিল	Fill the tank slowly.	ধীরে ট্যাংকটি ভরুন।	Common verbs	Beginner
+w208	sign	স্বাক্ষর করা	সাইন	Sign your name below.	নিচে স্বাক্ষর করুন।	Common verbs	Beginner
+w209	print	প্রিন্ট করা	প্রিন্ট	Print a receipt, please.	দয়া করে রসিদ প্রিন্ট করুন।	Common verbs	Beginner
+w210	scan	স্ক্যান করা	স্ক্যান	Scan the QR code.	কিউআর কোড স্ক্যান করুন।	Common verbs	Beginner
+w211	pack	প্যাক করা	প্যাক	Pack these items safely.	এই জিনিসগুলো নিরাপদে প্যাক করো।	Common verbs	Beginner
+w212	deliver	পৌঁছে দেওয়া	ডেলিভার	Deliver before five PM.	বিকেল পাঁচটার আগে পৌঁছে দাও।	Common verbs	Beginner
+w213	wear	পরিধান করা	ওয়্যার	Wear clean uniform.	পরিষ্কার ইউনিফর্ম পরো।	Common verbs	Beginner
+w214	change	বদলানো	চেঞ্জ	Change your shift tomorrow.	কাল তোমার শিফট বদলাবে।	Common verbs	Beginner
+w215	move	সরানো	মুভ	Move this table left.	টেবিলটি বামে সরাও।	Common verbs	Beginner
+w216	try	চেষ্টা করা	ট্রাই	Try again, you can do it.	আবার চেষ্টা করো, তুমি পারবে।	Common verbs	Beginner
+w217	explain	ব্যাখ্যা করা	এক্সপ্লেইন	Please explain in simple words.	সহজ কথায় বুঝিয়ে বলুন।	Common verbs	Intermediate
+w218	confirm	নিশ্চিত করা	কনফার্ম	Confirm the order amount.	অর্ডারের পরিমাণ নিশ্চিত করুন।	Common verbs	Intermediate
+w219	prepare	প্রস্তুত করা	প্রিপেয়ার	Prepare the room now.	রুমটি এখন প্রস্তুত করো।	Common verbs	Intermediate
+w220	report	রিপোর্ট করা	রিপোর্ট	Report any issue to me.	যেকোনো সমস্যা আমাকে জানাও।	Common verbs	Intermediate
+w221	follow	অনুসরণ করা	ফলো	Follow the safety rules.	নিরাপত্তা নিয়ম মেনে চলো।	Common verbs	Beginner
+w222	agree	একমত হওয়া	অ্যাগ্রি	I agree with you.	আমি আপনার সাথে একমত।	Common verbs	Intermediate
+w223	borrow	ধার নেওয়া	বরো	May I borrow a pen?	আমি কি একটি কলম ধার নিতে পারি?	Common verbs	Intermediate
+w224	return	ফিরিয়ে দেওয়া / ফেরা	রিটার্ন	Return to work on time.	সময়মতো কাজে ফিরবে।	Common verbs	Beginner
+w225	person	ব্যক্তি / মানুষ	পার্সন	He is a kind person.	তিনি একজন দয়ালু মানুষ।	Common nouns	Beginner
+w226	man	পুরুষ	ম্যান	The man is waiting.	পুরুষটি অপেক্ষা করছেন।	Common nouns	Beginner
+w227	woman	মহিলা	উইম্যান	The woman bought tea.	মহিলাটি চা কিনলেন।	Common nouns	Beginner
+w228	child	শিশু	চাইল্ড	Be careful, a child is near.	সাবধান, কাছে একটি শিশু আছে।	Common nouns	Beginner
+w229	place	জায়গা	প্লেস	This is a nice place.	এটি একটি সুন্দর জায়গা।	Common nouns	Beginner
+w230	thing	জিনিস	থিং	Put this thing there.	জিনিসটি ওখানে রাখো।	Common nouns	Beginner
+w231	phone	ফোন	ফোন	Charge your phone.	ফোন চার্জ দাও।	Common nouns	Beginner
+w232	key	চাবি	কি	Where is my room key?	আমার রুমের চাবি কোথায়?	Common nouns	Beginner
+w233	door	দরজা	ডোর	Lock the door.	দরজা তালা দাও।	Common nouns	Beginner
+w234	window	জানালা	উইন্ডো	Clean the window.	জানালা পরিষ্কার করো।	Common nouns	Beginner
+w235	table	টেবিল	টেবিল	Wipe the table.	টেবিলটি মুছে দাও।	Common nouns	Beginner
+w236	chair	চেয়ার	চেয়ার	Bring one chair.	একটি চেয়ার আনো।	Common nouns	Beginner
+w237	paper	কাগজ	পেপার	I need printer paper.	আমার প্রিন্টারের কাগজ দরকার।	Common nouns	Beginner
+w238	pen	কলম	পেন	Can I use your pen?	তোমার কলম ব্যবহার করতে পারি?	Common nouns	Beginner
+w239	book	বই	বুক	This is my English book.	এটি আমার ইংরেজি বই।	Common nouns	Beginner
+w240	card	কার্ড	কার্ড	Show your ID card.	আপনার আইডি কার্ড দেখান।	Common nouns	Beginner
+w241	box	বাক্স	বক্স	Open this box.	এই বাক্সটি খোলো।	Common nouns	Beginner
+w242	bottle	বোতল	বটল	One bottle of water.	এক বোতল পানি।	Common nouns	Beginner
+w243	cup	কাপ	কাপ	A cup of coffee.	এক কাপ কফি।	Common nouns	Beginner
+w244	light	আলো	লাইট	Switch off the light.	আলোটি নিভিয়ে দাও।	Common nouns	Beginner
+w245	fan	পাখা / ফ্যান	ফ্যান	Turn on the fan.	ফ্যান চালু করো।	Common nouns	Beginner
+w246	sun	সূর্য	সান	The sun is very hot today.	আজ সূর্য খুব গরম।	Common nouns	Beginner
+w247	rain	বৃষ্টি	রেইন	It might rain tonight.	আজ রাতে বৃষ্টি হতে পারে।	Common nouns	Beginner
+w248	weather	আবহাওয়া	ওয়েদার	The weather is nice.	আবহাওয়া ভালো।	Common nouns	Beginner
+w249	city	শহর	সিটি	Dubai is a big city.	দুবাই একটি বড় শহর।	Common nouns	Beginner
+w250	village	গ্রাম	ভিলেজ	My village is green.	আমার গ্রাম সবুজ।	Common nouns	Beginner
+w251	road	রাস্তা	রোড	Cross the road carefully.	সাবধানে রাস্তা পার হও।	Common nouns	Beginner
+w252	market	বাজার	মার্কেট	Go to the market.	বাজারে যাও।	Common nouns	Beginner
+w253	mosque	মসজিদ	মস্ক	The mosque is near.	মসজিদটি কাছেই।	Common nouns	Beginner
+w254	bank	ব্যাংক	ব্যাংক	I go to the bank.	আমি ব্যাংকে যাই।	Common nouns	Beginner
+w255	office	অফিস	অফিস	Go to the office.	অফিসে যাও।	Common nouns	Beginner
+w256	number	নম্বর	নাম্বার	What is your phone number?	আপনার ফোন নম্বর কত?	Common nouns	Beginner
+w257	picture	ছবি	পিকচার	Take a picture.	একটি ছবি তোলো।	Common nouns	Beginner
+w258	clock	ঘড়ি	ক্লক	Look at the wall clock.	দেয়াল ঘড়িটি দেখো।	Common nouns	Beginner
+w259	good	ভালো	গুড	That is very good.	এটা খুব ভালো।	Adjectives	Beginner
+w260	bad	খারাপ	ব্যাড	Bad weather today.	আজ আবহাওয়া খারাপ।	Adjectives	Beginner
+w261	big	বড়	বিগ	It is a big truck.	এটি একটি বড় ট্রাক।	Adjectives	Beginner
+w262	small	ছোট	স্মল	I need a small bag.	আমার ছোট ব্যাগ দরকার।	Adjectives	Beginner
+w263	hot	গরম	হট	Hot tea, please.	গরম চা দিন।	Adjectives	Beginner
+w264	cold	ঠান্ডা	কোল্ড	Cold water is nice.	ঠান্ডা পানি ভালো লাগে।	Adjectives	Beginner
+w265	new	নতুন	নিউ	I have a new job.	আমার নতুন চাকরি হয়েছে।	Adjectives	Beginner
+w266	old	পুরোনো	ওল্ড	This hose is old.	এই পাইপটি পুরোনো।	Adjectives	Beginner
+w267	dirty	নোংরা	ডার্টি	The floor is dirty.	মেঝে নোংরা।	Adjectives	Beginner
+w268	easy	সহজ	ইজি	English is easy with practice.	অনুশীলনে ইংরেজি সহজ।	Adjectives	Beginner
+w269	hard	কঠিন	হার্ড	Work is hard but good.	কাজ কঠিন কিন্তু ভালো।	Adjectives	Beginner
+w270	fast	দ্রুত	ফাস্ট	Do not drive too fast.	বেশি দ্রুত চালাবে না।	Adjectives	Beginner
+w271	slow	ধীর	স্লো	Speak at a slow speed.	ধীর গতিতে বলুন।	Adjectives	Beginner
+w272	cheap	সস্তা	চিপ	This item is cheap.	এই জিনিসটি সস্তা।	Adjectives	Beginner
+w273	expensive	দামি	এক্সপেনসিভ	It is too expensive.	এটি খুব দামি।	Adjectives	Beginner
+w274	heavy	ভারী	হেভি	Very heavy box.	খুব ভারী বাক্স।	Adjectives	Beginner
+w275	full	ভর্তি / পূর্ণ	ফুল	The tank is full.	ট্যাংক পূর্ণ।	Adjectives	Beginner
+w276	empty	খালি	এম্পটি	The bottle is empty.	বোতলটি খালি।	Adjectives	Beginner
+w277	safe	নিরাপদ	সেফ	Stay safe at work.	কাজে নিরাপদ থাকো।	Adjectives	Beginner
+w278	dangerous	বিপজ্জনক	ডেঞ্জারাস	Fire is dangerous.	আগুন বিপজ্জনক।	Adjectives	Beginner
+w279	busy	ব্যস্ত	বিজি	Today the shop is busy.	আজ দোকান খুব ব্যস্ত।	Adjectives	Beginner
+w280	free	ফাঁকা / বিনামূল্যে	ফ্রি	I am free on Friday.	শুক্রবার আমি ফ্রি আছি।	Adjectives	Beginner
+w281	ready	প্রস্তুত	রেডি	Everything is ready.	সবকিছু প্রস্তুত।	Adjectives	Beginner
+w282	tired	ক্লান্ত	টায়ার্ড	I am tired tonight.	আজ রাতে আমি ক্লান্ত।	Adjectives	Beginner
+w283	happy	খুশি	হ্যাপি	I am happy to help.	সাহায্য করতে পেরে খুশি।	Adjectives	Beginner
+w284	angry	রাগান্বিত	অ্যাংরি	Stay calm if someone is angry.	কেউ রাগ করলে শান্ত থাকো।	Adjectives	Beginner
+w285	careful	সাবধান	কেয়ারফুল	Be careful near machines.	মেশিনের কাছে সাবধান।	Adjectives	Beginner
+w286	correct	সঠিক	কারেক্ট	Your answer is correct.	তোমার উত্তর সঠিক।	Adjectives	Beginner
+w287	wrong	ভুল	রং	That pump is wrong.	ওই পাম্পটি ভুল।	Adjectives	Beginner
+w288	early	তাড়াতাড়ি	আর্লি	Arrive early for work.	কাজে তাড়াতাড়ি আসো।	Adjectives	Beginner
+w289	late	দেরি	লেট	Sorry I am late.	দুঃখিত আমার দেরি হলো।	Adjectives	Beginner
+w290	fresh	তাজা	ফ্রেশ	Fresh milk and juice.	তাজা দুধ ও জুস।	Adjectives	Beginner
+w291	wet	ভেজা	ওয়েট	Caution: wet floor.	সতর্কতা: ভেজা মেঝে।	Adjectives	Beginner
+w292	dry	শুকনো	ড্রাই	Use a dry cloth.	শুকনো কাপড় ব্যবহার করো।	Adjectives	Beginner
+w293	quiet	নীরব / শান্ত	কোয়াইট	Keep the room quiet.	রুম শান্ত রাখো।	Adjectives	Beginner
+w294	loud	জোরে / উচ্চ শব্দ	লাউড	Too loud inside.	ভেতরে খুব জোরে শব্দ।	Adjectives	Beginner
+w295	important	গুরুত্বপূর্ণ	ইম্পর্ট্যান্ট	Safety is important.	নিরাপত্তা গুরুত্বপূর্ণ।	Adjectives	Beginner
+w296	kind	দয়ালু	কাইন্ড	Thank you, you are very kind.	ধন্যবাদ, আপনি খুব দয়ালু।	Adjectives	Beginner
+w297	rice	ভাত / চাল	রাইস	I eat rice daily.	আমি প্রতিদিন ভাত খাই।	Food	Beginner
+w298	bread	রুটি	ব্রেড	Two packets of bread.	দুই প্যাকেট রুটি।	Food	Beginner
+w299	milk	দুধ	মিল্ক	Fresh milk is cold.	তাজা দুধ ঠান্ডা।	Drinks	Beginner
+w300	tea	চা	টি	One cup of tea.	এক কাপ চা।	Drinks	Beginner
+w301	coffee	কফি	কফি	Hot coffee, please.	গরম কফি দিন।	Drinks	Beginner
+w302	juice	জুস	জুস	Orange juice is sweet.	কমলার জুস মিষ্টি।	Drinks	Beginner
+w303	chicken	মুরগির মাংস	চিকেন	Grilled chicken with rice.	ভাতের সাথে গ্রিল চিকেন।	Food	Beginner
+w304	beef	গরুর মাংস	বিফ	Beef curry is tasty.	গরুর মাংসের তরকারি মজার।	Food	Beginner
+w305	fish	মাছ	ফিশ	Fried fish for dinner.	রাতের খাবারে ভাজা মাছ।	Food	Beginner
+w306	egg	ডিম	এগ	Boiled egg for breakfast.	নাশতায় সিদ্ধ ডিম।	Food	Beginner
+w307	vegetable	সবজি	ভেজিটেবল	Eat fresh vegetables.	তাজা সবজি খান।	Food	Beginner
+w308	fruit	ফল	ফ্রুট	I like sweet fruit.	আমি মিষ্টি ফল পছন্দ করি।	Food	Beginner
+w309	apple	আপেল	অ্যাপল	One red apple.	একটি লাল আপেল।	Food	Beginner
+w310	banana	কলা	ব্যানানা	Buy six bananas.	ছয়টি কলা কিনুন।	Food	Beginner
+w311	orange	কমলা	অরেঞ্জ	Fresh orange juice.	তাজা কমলার জুস।	Food	Beginner
+w312	dates	খেজুর	ডেটস	Middle East dates are sweet.	মধ্যপ্রাচ্যের খেজুর মিষ্টি।	Food	Beginner
+w313	sugar	চিনি	সুগার	Less sugar, please.	কম চিনি দিন।	Food	Beginner
+w314	salt	লবণ	সল্ট	Pass the salt.	লবণটি দিন।	Food	Beginner
+w315	oil	তেল (রান্নার)	অয়েল	Cooking oil bottle.	রান্নার তেলের বোতল।	Food	Beginner
+w316	onion	পেঁয়াজ	অনিয়ন	One kilo onion.	এক কেজি পেঁয়াজ।	Food	Beginner
+w317	potato	আলু	পটেটো	Potato and rice.	আলু আর ভাত।	Food	Beginner
+w318	tomato	টমেটো	টমেটো	Red tomatoes are fresh.	লাল টমেটো তাজা।	Food	Beginner
+w319	snack	নাস্তা	স্নাক	Light snack for the road.	রাস্তার জন্য হালকা নাস্তা।	Food	Beginner
+w320	sandwich	স্যান্ডউইচ	স্যান্ডউইচ	One chicken sandwich.	একটি চিকেন স্যান্ডউইচ।	Food	Beginner
+w321	biscuit	বিস্কুট	বিস্কিট	Tea and biscuits.	চা আর বিস্কুট।	Food	Beginner
+w322	breakfast	সকালের নাশতা	ব্রেকফাস্ট	Breakfast at seven.	সাতটায় নাশতা।	Food	Beginner
+w323	lunch	দুপুরের খাবার	লাঞ্চ	Lunch break at one.	একটায় লাঞ্চ ব্রেক।	Food	Beginner
+w324	dinner	রাতের খাবার	ডিনার	Dinner at eight PM.	রাত আটটায় ডিনার।	Food	Beginner
+w325	hungry	ক্ষুধার্ত	হাংরি	I am hungry now.	আমার এখন খিদে পেয়েছে।	Food	Beginner
+w326	thirsty	তৃষ্ণার্ত	থার্স্টি	I am very thirsty.	আমার খুব পিপাসা পেয়েছে।	Food	Beginner
+w327	shirt	শার্ট	শার্ট	Clean blue shirt.	পরিষ্কার নীল শার্ট।	Clothing	Beginner
+w328	pants	প্যান্ট	প্যান্টস	Black work pants.	কালো কাজের প্যান্ট।	Clothing	Beginner
+w329	t-shirt	টি-শার্ট	টি-শার্ট	Soft cotton t-shirt.	নরম সুতির টি-শার্ট।	Clothing	Beginner
+w330	jacket	জ্যাকেট	জ্যাকেট	Wear a warm jacket.	গরম জ্যাকেট পরো।	Clothing	Beginner
+w331	uniform	ইউনিফর্ম	ইউনিফর্ম	Wear your company uniform.	কোম্পানির ইউনিফর্ম পরো।	Clothing	Beginner
+w332	shoes	জুতা	শুজ	Polished black shoes.	পালিশ করা কালো জুতা।	Clothing	Beginner
+w333	socks	মোজা	সক্স	Clean white socks.	পরিষ্কার সাদা মোজা।	Clothing	Beginner
+w334	cap	টুপি	ক্যাপ	Wear a cap in the sun.	রোদে টুপি পরো।	Clothing	Beginner
+w335	belt	বেল্ট	বেল্ট	Leather waist belt.	চামড়ার বেল্ট।	Clothing	Beginner
+w336	gloves	হাতমোজা	গ্লাভস	Wear safety gloves.	নিরাপত্তা গ্লাভস পরো।	Clothing	Beginner
+w337	vest	ভেস্ট / জ্যাকেট	ভেস্ট	High visibility safety vest.	রিফ্লেক্টিভ সেফটি ভেস্ট।	Clothing	Beginner
+w338	boots	বুট জুতা	বুটস	Heavy safety boots.	শক্ত সেফটি বুট।	Clothing	Beginner
+w339	towel	তোয়ালে	টাওয়েল	Clean dry towel.	পরিষ্কার শুকনো তোয়ালে।	Clothing	Beginner
+w340	pocket	পকেট	পকেট	Keep change in your pocket.	ভাংতি টাকা পকেটে রাখো।	Clothing	Beginner
+w341	laundry	কাপড় ধোয়া	লন্ড্রি	Laundry day is Friday.	কাপড় ধোয়ার দিন শুক্রবার।	Clothing	Beginner
+w342	father	বাবা	ফাদার	I call my father daily.	আমি প্রতিদিন বাবাকে ফোন করি।	Family	Beginner
+w343	mother	মা	মাদার	My mother cooks well.	আমার মা ভালো রান্না করেন।	Family	Beginner
+w344	brother	ভাই	ব্রাদার	My brother lives home.	আমার ভাই দেশে থাকে।	Family	Beginner
+w345	sister	বোন	সিস্টার	My sister is a student.	আমার বোন ছাত্রী।	Family	Beginner
+w346	wife	স্ত্রী	ওয়াইফ	I send money to my wife.	আমি স্ত্রীকে টাকা পাঠাই।	Family	Beginner
+w347	husband	স্বামী	হাসব্যান্ড	Her husband works here.	তার স্বামী এখানে কাজ করেন।	Family	Beginner
+w348	son	ছেলে	সান	My son goes to school.	আমার ছেলে স্কুলে যায়।	Family	Beginner
+w349	daughter	মেয়ে	ডটার	My daughter is smart.	আমার মেয়ে বুদ্ধিমান।	Family	Beginner
+w350	family	পরিবার	ফ্যামিলি	Family comes first.	পরিবার সবার আগে।	Family	Beginner
+w351	uncle	চাচা / মামা	আংকেল	Thank you, uncle.	ধন্যবাদ, আংকেল।	Family	Beginner
+w352	aunt	খালা / ফুপু	আন্ট	My aunt visited us.	আমার খালা এসেছিলেন।	Family	Beginner
+w353	baby	শিশু / বাচ্চা	বেবি	Cute baby.	মিষ্টি বাচ্চা।	Family	Beginner
+w354	parents	বাবা-মা	প্যারেন্টস	Respect your parents.	বাবা-মাকে সম্মান করো।	Family	Beginner
+w355	relative	আত্মীয়	রিলেটিভ	He is my relative.	সে আমার আত্মীয়।	Family	Intermediate
+w356	home	বাড়ি	হোম	I miss my home.	আমি আমার বাড়ি মিস করি।	Family	Beginner
+w357	house	বাড়ি	হাউস	Big clean house.	বড় পরিষ্কার বাড়ি।	House	Beginner
+w358	room	রুম / কক্ষ	রুম	My room is cool.	আমার রুম ঠান্ডা।	House	Beginner
+w359	bed	বিছানা	বেড	Make the bed.	বিছানা গোছাও।	House	Beginner
+w360	pillow	বালিশ	পিলো	One soft pillow.	একটি নরম বালিশ।	House	Beginner
+w361	blanket	কম্বল	ব্ল্যাংকেট	Thick winter blanket.	মোটা শীতের কম্বল।	House	Beginner
+w362	kitchen	রান্নাঘর	কিচেন	Clean the kitchen.	রান্নাঘর পরিষ্কার করো।	House	Beginner
+w363	bathroom	বাথরুম	বাথরুম	Where is the bathroom?	বাথরুম কোথায়?	House	Beginner
+w364	floor	মেঝে	ফ্লোর	Mop the floor.	মেঝে মুছে দাও।	House	Beginner
+w365	wall	দেয়াল	ওয়াল	White clean wall.	সাদা পরিষ্কার দেয়াল।	House	Beginner
+w366	roof	ছাদ	রুফ	Hot roof in summer.	গরমে ছাদ গরম।	House	Beginner
+w367	stairs	সিঁড়ি	স্টেয়ার্স	Hold the rail on stairs.	সিঁড়িতে রেলিং ধরো।	House	Beginner
+w368	elevator	লিফট	এলিভেটর	Take the elevator.	লিফট ব্যবহার করো।	House	Intermediate
+w369	ac	এসি / এয়ার কন্ডিশনার	এসি	Turn on the AC.	এসি চালু করো।	House	Beginner
+w370	fridge	ফ্রিজ	ফ্রিজ	Keep milk in the fridge.	দুধ ফ্রিজে রাখো।	House	Beginner
+w371	stove	চুলা	স্টোভ	Turn off the gas stove.	গ্যাসের চুলা বন্ধ করো।	House	Beginner
+w372	mirror	আয়না	মিরর	Clean the mirror.	আয়না পরিষ্কার করো।	House	Beginner
+w373	soap	সাবান	সোপ	Liquid hand soap.	তরল হাতের সাবান।	House	Beginner
+w374	brush	ব্রাশ	ব্রাশ	Use a clean brush.	পরিষ্কার ব্রাশ ব্যবহার করো।	House	Beginner
+w375	bucket	বালতি	বাকেট	Fill the water bucket.	পানির বালতি ভরো।	House	Beginner
+w376	trash	ময়লা / আবর্জনা	ট্র্যাশ	Empty the trash bin.	ময়লার ঝুড়ি খালি করো।	House	Beginner
+w377	car	গাড়ি	কার	Clean white car.	পরিষ্কার সাদা গাড়ি।	Transport	Beginner
+w378	bus	বাস	বাস	Company staff bus.	কোম্পানির স্টাফ বাস।	Transport	Beginner
+w379	taxi	ট্যাক্সি	ট্যাক্সি	Call a taxi, please.	ট্যাক্সি ডাকুন।	Transport	Beginner
+w380	truck	ট্রাক	ট্রাক	Delivery truck arrived.	ডেলিভারি ট্রাক এসেছে।	Transport	Beginner
+w381	bike	বাইক / মোটরসাইকেল	বাইক	Delivery bike rider.	ডেলিভারি বাইক রাইডার।	Transport	Beginner
+w382	metro	মেট্রো রেল	মেট্রো	The metro is fast.	মেট্রো খুব দ্রুত।	Transport	Beginner
+w383	train	ট্রেন	ট্রেইন	Train station is near.	ট্রেন স্টেশন কাছে।	Transport	Beginner
+w384	plane	বিমান	প্লেইন	The plane lands at six.	বিমান ছয়টায় নামবে।	Transport	Beginner
+w385	station	স্টেশন	স্টেশন	Next bus station.	পরের বাস স্টেশন।	Transport	Beginner
+w386	bridge	সেতু	ব্রিজ	Cross the bridge.	সেতু পার হও।	Transport	Beginner
+w387	signal	ট্রাফিক সিগন্যাল	সিগন্যাল	Wait at the signal.	সিগন্যালে অপেক্ষা করো।	Transport	Beginner
+w388	traffic	যানজট	ট্রাফিক	Heavy traffic today.	আজ বেশি যানজট।	Transport	Beginner
+w389	parking	পার্কিং	পার্কিং	Free parking here.	এখানে ফ্রি পার্কিং।	Transport	Beginner
+w390	tire	টায়ার / চাকা	টায়ার	Flat tire on left.	বাম দিকের চাকা পাংচার।	Transport	Beginner
+w391	seatbelt	সিটবেল্ট	সিটবেল্ট	Fasten your seatbelt.	সিটবেল্ট বেঁধে নিন।	Transport	Beginner
+w392	left	বাম	লেফট	Turn left.	বামে ঘুরুন।	Directions	Beginner
+w393	right	ডান	রাইট	Turn right.	ডানে ঘুরুন।	Directions	Beginner
+w394	straight	সোজা	স্ট্রেইট	Go straight ahead.	সোজা সামনে যান।	Directions	Beginner
+w395	near	কাছে	নিয়ার	The shop is near.	দোকান কাছেই।	Directions	Beginner
+w396	far	দূরে	ফার	The camp is far.	ক্যাম্প দূরে।	Directions	Beginner
+w397	upstairs	উপর তলায়	আপস্টেয়ার্স	Office is upstairs.	অফিস উপর তলায়।	Directions	Beginner
+w398	downstairs	নিচ তলায়	ডাউনস্টেয়ার্স	Storage is downstairs.	স্টোর নিচ তলায়।	Directions	Beginner
+w399	inside	ভেতরে	ইনসাইড	Pay inside, please.	ভেতরে পেমেন্ট করুন।	Directions	Beginner
+w400	outside	বাইরে	আউটসাইড	Wait outside.	বাইরে অপেক্ষা করুন।	Directions	Beginner
+w401	behind	পিছনে	বিহাইন্ড	Parking is behind.	পার্কিং পিছনে।	Directions	Beginner
+w402	in front of	সামনে	ইন ফ্রন্ট অব	Stop in front of pump two.	দুই নম্বর পাম্পের সামনে থামুন।	Directions	Beginner
+w403	corner	কোণা / মোড়	কর্নার	At the corner.	মোড়ের মাথায়।	Directions	Beginner
+w404	exit	বের হওয়ার পথ	এক্সিট	Exit is over there.	বের হওয়ার পথ ওদিকে।	Directions	Beginner
+w405	entrance	ঢোকার পথ	এন্ট্রান্স	Main entrance.	প্রধান প্রবেশপথ।	Directions	Beginner
+w406	north	উত্তর	নর্থ	Drive north.	উত্তর দিকে চালান।	Directions	Intermediate
+w407	south	দক্ষিণ	সাউথ	South gate.	দক্ষিণ গেট।	Directions	Intermediate
+w408	east	পূর্ব	ইস্ট	East side.	পূর্ব দিক।	Directions	Intermediate
+w409	west	পশ্চিম	ওয়েস্ট	West road.	পশ্চিম রাস্তা।	Directions	Intermediate
+w410	money	টাকা	মানি	Count the money.	টাকা গুনুন।	Money	Beginner
+w411	cash	নগদ টাকা	ক্যাশ	Cash or card?	নগদ নাকি কার্ড?	Money	Beginner
+w412	coin	কয়েন / খুচরা	কয়েন	Five riyal coin.	পাঁচ রিয়ালের কয়েন।	Money	Beginner
+w413	note	কাগজের নোট	নোট	Fifty dollar note.	পঞ্চাশ ডলারের নোট।	Money	Beginner
+w414	salary	বেতন	স্যালারি	Monthly salary.	মাসিক বেতন।	Money	Beginner
+w415	overtime pay	ওভারটাইম ভাতা	ওভারটাইম পে	Extra overtime pay.	অতিরিক্ত ওভারটাইম ভাতা।	Money	Beginner
+w416	remittance	বিদেশ থেকে টাকা পাঠানো	রেমিট্যান্স	Send remittance home.	বাড়িতে রেমিট্যান্স পাঠাও।	Money	Intermediate
+w417	balance	ব্যালেন্স / অবশিষ্ট	ব্যালেন্স	Check account balance.	একাউন্ট ব্যালেন্স দেখুন।	Money	Intermediate
+w418	bill	বিল	বিল	Here is your bill.	এই নিন আপনার বিল।	Money	Beginner
+w419	riyal	রিয়াল	রিয়াল	Twenty riyals.	বিশ রিয়াল।	Money	Beginner
+w420	dirham	দিরহাম	দিরহাম	Fifty dirhams.	পঞ্চাশ দিরহাম।	Money	Beginner
+w421	dinar	দিনার	দিনার	Ten dinars.	দশ দিনার।	Money	Beginner
+w422	dollar	ডলার	ডলার	Twenty dollars fuel.	বিশ ডলারের তেল।	Money	Beginner
+w423	wallet	মানিব্যাগ	ওয়ালেট	Keep your wallet safe.	মানিব্যাগ নিরাপদে রাখো।	Money	Beginner
+w424	atm	এটিএম মেশিন	এটিএম	ATM is next door.	এটিএম পাশের দোকানে।	Money	Beginner
+w425	bank account	ব্যাংক একাউন্ট	ব্যাংক একাউন্ট	Open a bank account.	ব্যাংক একাউন্ট খোলো।	Money	Intermediate
+w426	price	দাম	প্রাইস	What is the price?	দাম কত?	Shopping	Beginner
+w427	cost	খরচ / মূল্য	কস্ট	How much does it cost?	এটার দাম কত?	Shopping	Beginner
+w428	total	মোট	টোটাল	Total is forty.	মোট চল্লিশ।	Shopping	Beginner
+w429	discount code	ছাড়ের কোড	ডিসকাউন্ট কোড	Apply discount code.	ডিসকাউন্ট কোড দাও।	Shopping	Intermediate
+w430	quantity	পরিমাণ	কোয়ান্টিটি	Check the quantity.	পরিমাণ দেখুন।	Shopping	Intermediate
+w431	quality	মান	কোয়ালিটি	Good quality item.	ভালো মানের জিনিস।	Shopping	Beginner
+w432	brand	ব্র্যান্ড	ব্র্যান্ড	Which brand?	কোন ব্র্যান্ড?	Shopping	Beginner
+w433	packet	প্যাকেট	প্যাকেট	One packet rice.	এক প্যাকেট চাল।	Shopping	Beginner
+w434	kilo	কেজি	কিলো	Two kilos sugar.	দুই কেজি চিনি।	Shopping	Beginner
+w435	half	অর্ধেক	হাফ	Half kilo dates.	আধা কেজি খেজুর।	Shopping	Beginner
+w436	dozen	ডজন (১২টি)	ডজন	One dozen eggs.	এক ডজন ডিম।	Shopping	Beginner
+w437	supervisor	সুপারভাইজার	সুপারভাইজার	Ask the supervisor.	সুপারভাইজারকে জিজ্ঞাসা করো।	Everyday life	Beginner
+w438	manager	ম্যানেজার	ম্যানেজার	Talk to the manager.	ম্যানেজারের সাথে কথা বলো।	Everyday life	Beginner
+w439	colleague	সহকর্মী	কলিগ	Help your colleague.	সহকর্মীকে সাহায্য করো।	Everyday life	Intermediate
+w440	shift	কাজের পালা	শিফট	Morning shift starts early.	সকালের শিফট তাড়াতাড়ি শুরু।	Everyday life	Beginner
+w441	duty	দায়িত্ব / ডিউটি	ডিউটি	Finish your duty.	তোমার ডিউটি শেষ করো।	Everyday life	Beginner
+w442	break	বিরতি	ব্রেক	Fifteen minute break.	পনেরো মিনিট বিরতি।	Everyday life	Beginner
+w443	holiday	ছুটির দিন	হলিডে	Friday is my holiday.	শুক্রবার আমার ছুটি।	Everyday life	Beginner
+w444	leave	ছুটি নেওয়া	লিভ	I need sick leave.	আমার অসুস্থতার ছুটি দরকার।	Everyday life	Intermediate
+w445	contract	চুক্তিপত্র	কন্ট্র্যাক্ট	Two year contract.	দুই বছরের চুক্তি।	Everyday life	Intermediate
+w446	id badge	আইডি কার্ড	আইডি ব্যাজ	Wear your ID badge.	তোমার আইডি ব্যাজ পরো।	Everyday life	Beginner
+w447	attendance	হাজিরা	অ্যাটেনডেন্স	Punch your attendance.	হাজিরা পাঞ্চ করো।	Everyday life	Intermediate
+w448	schedule	সময়সূচি	স্কেডিউল	Check your schedule.	তোমার সময়সূচি দেখো।	Everyday life	Intermediate
+w449	teamwork	দলগত কাজ	টিমওয়ার্ক	Good teamwork wins.	ভালো দলগত কাজ জেতে।	Everyday life	Intermediate
+w450	instruction	নির্দেশনা	ইনস্ট্রাকশন	Follow the instruction.	নির্দেশনা মানো।	Everyday life	Intermediate
+w451	hammer	হাতুড়ি	হ্যামার	Pass the hammer.	হাতুড়িটা দাও।	Construction	Beginner
+w452	nail	পেরেক	নেইল	Small steel nail.	ছোট লোহার পেরেক।	Construction	Beginner
+w453	brick	ইট	ব্রিক	Stack the bricks.	ইটগুলো সাজিয়ে রাখো।	Construction	Beginner
+w454	cement	সিমেন্ট	সিমেন্ট	Mix the cement.	সিমেন্ট মেশাও।	Construction	Beginner
+w455	sand	বালি	স্যান্ড	Dry yellow sand.	শুকনো হলুদ বালি।	Construction	Beginner
+w456	ladder	মই	ল্যাডার	Hold the ladder.	মইটি ধরে রাখো।	Construction	Beginner
+w457	drill	ড্রিল মেশিন	ড্রিল	Use the drill carefully.	ড্রিল সাবধানে চালাও।	Construction	Intermediate
+w458	tape measure	মাপার ফিতা	টেপ মেজার	Measure the wall.	দেয়ালটি মাপো।	Construction	Intermediate
+w459	scaffold	মাচা / স্ক্যাফোল্ড	স্ক্যাফোল্ড	Lock the scaffold.	মাচাটি লক করো।	Construction	Advanced
+w460	concrete	কংক্রিট	কংক্রিট	Fresh concrete slab.	তাজা কংক্রিটের ছাদ।	Construction	Intermediate
+w461	paint	রঙ	পেইন্ট	Paint this door.	এই দরজায় রঙ করো।	Construction	Beginner
+w462	wire	তার	ওয়্যার	Careful, live wire.	সাবধান, কারেন্টের তার।	Construction	Beginner
+w463	pipe	পাইপ	পাইপ	Water supply pipe.	পানি সরবরাহের পাইপ।	Construction	Beginner
+w464	machine	মেশিন	মেশিন	Check the machine.	মেশিন পরীক্ষা করো।	Factory	Beginner
+w465	conveyor	কনভেয়র বেল্ট	কনভেয়র	Stay clear of conveyor.	কনভেয়র থেকে দূরে থাকো।	Factory	Intermediate
+w466	assembly	সংযোজন লাইন	অ্যাসেম্বলি	Assembly line two.	সংযোজন লাইন দুই।	Factory	Intermediate
+w467	packaging	প্যাকিং কাজ	প্যাকেজিং	Careful packaging.	সাবধানী প্যাকিং।	Factory	Intermediate
+w468	label	লেবেল	লেবেল	Paste the label.	লেবেল লাগাও।	Factory	Beginner
+w469	target	লক্ষ্যমাত্রা	টার্গেট	Daily production target.	দৈনিক উৎপাদন লক্ষ্য।	Factory	Beginner
+w470	switch	সুইচ	সুইচ	Turn off main switch.	মেইন সুইচ বন্ধ করো।	Factory	Beginner
+w471	operator	মেশিন চালক	অপারেটর	Machine operator.	মেশিন অপারেটর।	Factory	Intermediate
+w472	defect	ত্রুটি	ডিফেক্ট	Remove any defect.	ত্রুটিপূর্ণ জিনিস সরাও।	Factory	Intermediate
+w473	guest	অতিথি	গেস্ট	Welcome the guest.	অতিথিকে স্বাগত জানাও।	Hotel	Beginner
+w474	lobby	লবি	লবি	Wait in the lobby.	লবিতে অপেক্ষা করুন।	Hotel	Beginner
+w475	reception	রিসেপশন	রিসেপশন	Ask at reception.	রিসেপশনে জিজ্ঞাসা করুন।	Hotel	Beginner
+w476	keycard	রুমের কার্ড	কিকার্ড	Here is your keycard.	এই নিন রুমের কার্ড।	Hotel	Beginner
+w477	luggage	মালপত্র / ব্যাগ	লাগেজ	Carry the luggage.	লাগেজ বহন করো।	Hotel	Beginner
+w478	bedsheet	বিছানার চাদর	বেডশিট	Fresh white bedsheet.	পরিষ্কার সাদা চাদর।	Hotel	Beginner
+w479	housekeeping	হাউসকিপিং	হাউসকিপিং	Housekeeping service.	হাউসকিপিং সার্ভিস।	Hotel	Intermediate
+w480	checkout	চেক-আউট	চেকআউট	Checkout is at twelve.	চেকআউট বারোটায়।	Hotel	Beginner
+w481	menu	মেনু	মেনু	Here is the menu.	এই নিন মেনু।	Restaurant	Beginner
+w482	order	অর্ডার	অর্ডার	Ready to order?	অর্ডার করতে প্রস্তুত?	Restaurant	Beginner
+w483	waiter	ওয়েটার	ওয়েটার	Friendly waiter.	বন্ধুত্বপূর্ণ ওয়েটার।	Restaurant	Beginner
+w484	chef	বাবুর্চি / শেফ	শেফ	Ask the chef.	শেফকে জিজ্ঞাসা করো।	Restaurant	Beginner
+w485	plate	প্লেট	প্লেট	Hot plate, careful.	গরম প্লেট, সাবধান।	Restaurant	Beginner
+w486	spoon	চামচ	স্পুন	Extra spoon, please.	আরেকটি চামচ দিন।	Restaurant	Beginner
+w487	napkin	টিস্যু / ন্যাপকিন	ন্যাপকিন	Fresh paper napkin.	পরিষ্কার ন্যাপকিন।	Restaurant	Beginner
+w488	bill please	বিল দিন	বিল প্লিজ	Bring the bill please.	দয়া করে বিল দিন।	Restaurant	Beginner
+w489	mop	ঘর মোছার লাঠি	মপ	Wash the mop.	মপটি ধুয়ে রাখো।	Cleaning	Beginner
+w490	broom	ঝাড়ু	ব্রুম	Sweep with broom.	ঝাড়ু দিয়ে পরিষ্কার করো।	Cleaning	Beginner
+w491	detergent	ডিটারজেন্ট	ডিটারজেন্ট	Mix little detergent.	অল্প ডিটারজেন্ট মেশাও।	Cleaning	Intermediate
+w492	sanitize	জীবাণুমুক্ত করা	স্যানিটাইজ	Sanitize the counter.	কাউন্টার জীবাণুমুক্ত করো।	Cleaning	Intermediate
+w493	dust	ধুলাবালি	ডাস্ট	Wipe off the dust.	ধুলা মুছে ফেলো।	Cleaning	Beginner
+w494	spray	স্প্রে	স্প্রে	Glass cleaner spray.	কাঁচ পরিষ্কারের স্প্রে।	Cleaning	Beginner
+w495	wet floor sign	ভেজা মেঝের সাইন	ওয়েট ফ্লোর সাইন	Put wet floor sign.	ভেজা মেঝের সাইন বসাও।	Cleaning	Beginner
+w496	license	ড্রাইভিং লাইসেন্স	লাইসেন্স	Carry your license.	লাইসেন্স সাথে রাখো।	Driving	Beginner
+w497	steering	স্টিয়ারিং	স্টিয়ারিং	Hold steering firm.	স্টিয়ারিং শক্ত করে ধরো।	Driving	Beginner
+w498	brake	ব্রেক	ব্রেক	Press brake gently.	ব্রেক আলতো করে চাপো।	Driving	Beginner
+w499	route	রাস্তা / রুট	রুট	Best route to airport.	এয়ারপোর্টের সেরা রুট।	Driving	Intermediate
+w500	gps	জিপিএস / ম্যাপ	জিপিএস	Follow the GPS map.	জিপিএস ম্যাপ দেখো।	Driving	Beginner
+w501	speed limit	গতির সীমা	স্পিড লিমিট	Obey the speed limit.	গতির সীমা মানো।	Driving	Beginner
+w502	horn	হর্ন	হর্ন	Do not honk loudly.	জোরে হর্ন বাজাবে না।	Driving	Beginner
+w503	pallet	প্যালেট	প্যালেট	Load the wood pallet.	কাঠের প্যালেট লোড করো।	Warehouse	Intermediate
+w504	forklift	ফর্কলিফট	ফর্কলিফট	Watch for forklift.	ফর্কলিফট থেকে সাবধান।	Warehouse	Intermediate
+w505	inventory	মজুদের তালিকা	ইনভেন্টরি	Daily inventory count.	দৈনিক মজুদের গণনা।	Warehouse	Intermediate
+w506	shipment	মালপত্রের চালান	শিপমেন্ট	Morning shipment came.	সকালের চালান এসেছে।	Warehouse	Intermediate
+w507	cargo	মালামাল	কার্গো	Secure the cargo.	মালামাল ভালো করে বাঁধো।	Warehouse	Intermediate
+w508	loading bay	লোডিং বে	লোডিং বে	Truck at loading bay.	ট্রাক লোডিং বে-তে।	Warehouse	Intermediate
+w509	fragile	ভঙ্গুর / সাবধান	ফ্র্যাজাইল	Fragile glass inside.	ভেতরে ভঙ্গুর কাঁচ।	Warehouse	Intermediate
+w510	stack	স্তূপ করা	স্ট্যাক	Stack heavy below.	ভারীগুলো নিচে রাখো।	Warehouse	Intermediate
+w511	passport	পাসপোর্ট	পাসপোর্ট	Show your passport.	পাসপোর্ট দেখান।	Airport	Beginner
+w512	boarding pass	বোর্ডিং পাস	বোর্ডিং পাস	Keep your boarding pass.	বোর্ডিং পাস সাথে রাখো।	Airport	Beginner
+w513	gate	গেট	গেট	Go to gate twelve.	বারো নম্বর গেটে যাও।	Airport	Beginner
+w514	flight	ফ্লাইট	ফ্লাইট	My flight is on time.	আমার ফ্লাইট সময়মতো।	Airport	Beginner
+w515	luggage belt	ব্যাগের বেল্ট	লাগেজ বেল্ট	Wait at luggage belt.	লাগেজ বেল্টে অপেক্ষা করো।	Airport	Beginner
+w516	customs	কাস্টমস	কাস্টমস	Pass through customs.	কাস্টমস পার হও।	Airport	Intermediate
+w517	check-in	চেক-ইন	চেক ইন	Check-in desk two.	দুই নম্বর চেক-ইন ডেস্ক।	Airport	Beginner
+w518	delay	বিলম্ব	ডিলে	One hour flight delay.	ফ্লাইট এক ঘণ্টা দেরি।	Airport	Intermediate
+w519	visa	ভিসা	ভিসা	Work visa valid.	কাজের ভিসা বৈধ।	Immigration	Beginner
+w520	iqama	ইকামা / রেসিডেন্ট কার্ড	ইকামা	Carry your iqama always.	সবসময় ইকামা সাথে রাখো।	Immigration	Beginner
+w521	sponsor	কফিল / স্পন্সর	স্পন্সর	Company is my sponsor.	কোম্পানি আমার স্পন্সর।	Immigration	Intermediate
+w522	permit	অনুমতিপত্র	পারমিট	Valid work permit.	বৈধ কাজের অনুমতিপত্র।	Immigration	Intermediate
+w523	embassy	দূতাবাস	এমব্যাসি	Bangladesh embassy.	বাংলাদেশ দূতাবাস।	Immigration	Intermediate
+w524	fingerprint	আঙুলের ছাপ	ফিঙ্গারপ্রিন্ট	Put finger for print.	আঙুলের ছাপের জন্য রাখো।	Immigration	Intermediate
+w525	arrival	আগমন	অ্যারাইভাল	Arrival hall.	আগমন হল।	Immigration	Beginner
+w526	departure	প্রস্থান	ডিপার্চার	Departure terminal.	প্রস্থান টার্মিনাল।	Immigration	Beginner
+w527	doctor	ডাক্তার	ডক্টর	I need a doctor.	আমার ডাক্তার দরকার।	Health	Beginner
+w528	hospital	হাসপাতাল	হসপিটাল	Take me to hospital.	আমাকে হাসপাতালে নিন।	Health	Beginner
+w529	ambulance	অ্যাম্বুলেন্স	অ্যাম্বুলেন্স	Call an ambulance!	অ্যাম্বুলেন্স ডাকুন!	Health	Beginner
+w530	medicine	ওষুধ	মেডিসিন	Take medicine on time.	সময়মতো ওষুধ খাও।	Health	Beginner
+w531	pharmacy	ফার্মেসি	ফার্মেসি	Nearest pharmacy.	কাছের ফার্মেসি।	Health	Beginner
+w532	fever	জ্বর	ফিভার	I have high fever.	আমার বেশি জ্বর।	Health	Beginner
+w533	headache	মাথাব্যথা	হেডেক	Bad headache today.	আজ বেশি মাথাব্যথা।	Health	Beginner
+w534	injury	আঘাত	ইনজুরি	Report any injury.	যেকোনো আঘাত জানাও।	Health	Intermediate
+w535	blood	রক্ত	ব্লাড	Stop the bleeding.	রক্ত বন্ধ করো।	Health	Beginner
+w536	burn	পোড়া	বার্ন	Cool burn with water.	পোড়ায় ঠান্ডা পানি দাও।	Health	Beginner
+w537	first aid	প্রাথমিক চিকিৎসা	ফার্স্ট এইড	Open first aid box.	ফার্স্ট এইড বাক্স খোলো।	Health	Beginner
+w538	dizzy	মাথা ঘোরা	ডিজি	I feel dizzy.	আমার মাথা ঘুরছে।	Health	Intermediate
+w539	helmet	হেলমেট	হেলমেট	Wear your helmet.	হেলমেট পরো।	Safety	Beginner
+w540	safety shoes	সেফটি জুতা	সেফটি শুজ	Heavy steel shoes.	শক্ত সেফটি জুতা।	Safety	Beginner
+w541	caution	সতর্কতা	কশন	Caution: hot surface.	সতর্কতা: গরম জায়গা।	Safety	Beginner
+w542	danger	বিপদ	ডেঞ্জার	Danger! Keep away.	বিপদ! দূরে থাকো।	Safety	Beginner
+w543	warning	সতর্কবার্তা	ওয়ার্নিং	Read warning signs.	সতর্কবার্তা পড়ো।	Safety	Beginner
+w544	emergency	জরুরি অবস্থা	ইমার্জেন্সি	Call emergency number.	জরুরি নম্বরে কল করো।	Safety	Beginner
+w545	fire	আগুন	ফায়ার	Fire alarm ringing!	ফায়ার অ্যালার্ম বাজছে!	Safety	Beginner
+w546	smoke	ধোঁয়া	স্মোক	Leave if you see smoke.	ধোঁয়া দেখলে বেরিয়ে যাও।	Safety	Beginner
+w547	goggles	নিরাপত্তা চশমা	গগলস	Wear eye goggles.	চোখের চশমা পরো।	Safety	Intermediate
+w548	mask	মাস্ক	মাস্ক	Wear a dust mask.	ধুলার মাস্ক পরো।	Safety	Beginner
+w549	alarm	অ্যালার্ম	অ্যালার্ম	Pull the fire alarm.	ফায়ার অ্যালার্ম টানো।	Safety	Beginner
+w550	assembly point	নিরাপদ মিলনস্থল	অ্যাসেম্বলি পয়েন্ট	Go to assembly point.	নিরাপদ স্থানে যাও।	Safety	Intermediate
+w551	camp	লেবার ক্যাম্প	ক্যাম্প	Clean accommodation camp.	পরিষ্কার ক্যাম্প।	Middle East daily life	Beginner
+w552	roommate	রুমমেট	রুমমেট	Friendly roommate.	বন্ধুত্বপূর্ণ রুমমেট।	Middle East daily life	Beginner
+w553	weekend	সাপ্তাহিক ছুটি	উইকএন্ড	Happy weekend!	শুভ সাপ্তাহিক ছুটি!	Middle East daily life	Beginner
+w554	prayer	নামাজ / প্রার্থনা	প্রেয়ার	Prayer time now.	এখন নামাজের সময়।	Middle East daily life	Beginner
+w555	halal	হালাল	হালাল	Halal food restaurant.	হালাল খাবারের রেস্টুরেন্ট।	Middle East daily life	Beginner
+w556	sim card	সিম কার্ড	সিম কার্ড	Buy a local SIM card.	লোকাল সিম কার্ড কেনো।	Middle East daily life	Beginner
+w557	wifi	ওয়াইফাই	ওয়াইফাই	Free wifi in camp.	ক্যাম্পে ফ্রি ওয়াইফাই।	Middle East daily life	Beginner
+w558	desert	মরুভূমি	ডেজার্ট	Hot desert wind.	গরম মরুভূমির বাতাস।	Middle East daily life	Beginner
+w559	heat	প্রচণ্ড গরম	হিট	Drink water in heat.	গরমে পানি খাও।	Middle East daily life	Beginner
+w560	mall	শপিং মল	মল	Meet at the mall.	মলে দেখা হবে।	Middle East daily life	Beginner
+w561	bakala	বাকালা / ছোট দোকান	বাকালা	Go to nearby bakala.	কাছের বাকালায় যাও।	Middle East daily life	Beginner
+w562	exchange shop	মানি এক্সচেঞ্জ	এক্সচেঞ্জ শপ	Send money at exchange.	এক্সচেঞ্জ থেকে টাকা পাঠাও।	Middle East daily life	Beginner
+w563	taxi stand	ট্যাক্সি স্ট্যান্ড	ট্যাক্সি স্ট্যান্ড	Wait at taxi stand.	ট্যাক্সি স্ট্যান্ডে অপেক্ষা করো।	Middle East daily life	Beginner
+w564	grocery	মুদি দোকান	গ্রোসারি	Buy weekly grocery.	সাপ্তাহিক বাজার কেনো।	Middle East daily life	Beginner
+w565	zero	শূন্য (0)	জিরো	The number is zero.	সংখ্যাটি হলো 0।	Everyday life	Beginner
+w566	one	এক (1)	ওয়ান	The number is one.	সংখ্যাটি হলো 1।	Everyday life	Beginner
+w567	two	দুই (2)	টু	The number is two.	সংখ্যাটি হলো 2।	Everyday life	Beginner
+w568	three	তিন (3)	থ্রি	The number is three.	সংখ্যাটি হলো 3।	Everyday life	Beginner
+w569	four	চার (4)	ফোর	The number is four.	সংখ্যাটি হলো 4।	Everyday life	Beginner
+w570	five	পাঁচ (5)	ফাইভ	The number is five.	সংখ্যাটি হলো 5।	Everyday life	Beginner
+w571	six	ছয় (6)	সিক্স	The number is six.	সংখ্যাটি হলো 6।	Everyday life	Beginner
+w572	seven	সাত (7)	সেভেন	The number is seven.	সংখ্যাটি হলো 7।	Everyday life	Beginner
+w573	eight	আট (8)	এইট	The number is eight.	সংখ্যাটি হলো 8।	Everyday life	Beginner
+w574	nine	নয় (9)	নাইন	The number is nine.	সংখ্যাটি হলো 9।	Everyday life	Beginner
+w575	ten	দশ (10)	টেন	The number is ten.	সংখ্যাটি হলো 10।	Everyday life	Beginner
+w576	eleven	এগারো (11)	ইলেভেন	The number is eleven.	সংখ্যাটি হলো 11।	Everyday life	Beginner
+w577	twelve	বারো (12)	টুয়েলভ	The number is twelve.	সংখ্যাটি হলো 12।	Everyday life	Beginner
+w578	thirteen	তেরো (13)	থার্টিন	The number is thirteen.	সংখ্যাটি হলো 13।	Everyday life	Beginner
+w579	fourteen	চৌদ্দ (14)	ফোর্টিন	The number is fourteen.	সংখ্যাটি হলো 14।	Everyday life	Beginner
+w580	fifteen	পনেরো (15)	ফিফটিন	The number is fifteen.	সংখ্যাটি হলো 15।	Everyday life	Beginner
+w581	sixteen	ষোলো (16)	সিক্সটিন	The number is sixteen.	সংখ্যাটি হলো 16।	Everyday life	Beginner
+w582	seventeen	সতেরো (17)	সেভেন্টিন	The number is seventeen.	সংখ্যাটি হলো 17।	Everyday life	Beginner
+w583	eighteen	আঠারো (18)	এইটটিন	The number is eighteen.	সংখ্যাটি হলো 18।	Everyday life	Beginner
+w584	nineteen	উনিশ (19)	নাইনটিন	The number is nineteen.	সংখ্যাটি হলো 19।	Everyday life	Beginner
+w585	twenty	বিশ (20)	টুয়েন্টি	The number is twenty.	সংখ্যাটি হলো 20।	Everyday life	Beginner
+w586	Petrol or diesel?	পেট্রল নাকি ডিজেল?	পেট্রল অর ডিজেল?	Petrol or diesel, sir?	স্যার, পেট্রল নাকি ডিজেল?	Petrol station	Beginner
+w587	How much fuel would you like?	আপনি কতটুকু জ্বালানি নেবেন?	হাউ মাচ ফুয়েল উড ইউ লাইক?	How much fuel would you like today?	আজ আপনি কতটুকু জ্বালানি নেবেন?	Petrol station	Beginner
+w588	Would you like a full tank?	আপনি কি ফুল ট্যাংক নেবেন?	উড ইউ লাইক আ ফুল ট্যাংক?	Would you like a full tank, sir?	স্যার, আপনি কি ফুল ট্যাংক নেবেন?	Petrol station	Beginner
+w589	Please open the fuel cap.	দয়া করে তেলের ঢাকনা খুলুন।	প্লিজ ওপেন দ্য ফুয়েল ক্যাপ।	Please open the fuel cap now.	দয়া করে এখন তেলের ঢাকনা খুলুন।	Petrol station	Beginner
+w590	Your tank is full.	আপনার ট্যাংক ভর্তি হয়ে গেছে।	ইয়োর ট্যাংক ইজ ফুল।	Your tank is full now.	আপনার ট্যাংক এখন ভর্তি হয়ে গেছে।	Petrol station	Beginner
+w591	Cash or card?	নগদ টাকা নাকি কার্ডে দেবেন?	ক্যাশ অর কার্ড?	Will you pay by cash or card?	আপনি কি নগদ নাকি কার্ডে টাকা দেবেন?	Petrol station	Beginner
+w592	Would you like a receipt?	আপনি কি রসিদ চান?	উড ইউ লাইক আ রিসিট?	Would you like a receipt for this payment?	আপনি কি এই পেমেন্টের রসিদ চান?	Petrol station	Beginner
+w593	Please wait a moment.	দয়া করে একটু অপেক্ষা করুন।	প্লিজ ওয়েট আ মোমেন্ট।	Please wait a moment while I print the bill.	আমি বিল প্রিন্ট করা পর্যন্ত দয়া করে একটু অপেক্ষা করুন।	Petrol station	Beginner
+w594	The payment was declined.	পেমেন্টটি গ্রহণ করা হয়নি।	দ্য পেমেন্ট ওয়াজ ডিক্লাইনড।	Sorry, the payment was declined. Please try another card.	দুঃখিত, পেমেন্টটি গ্রহণ করা হয়নি। অন্য কার্ড দিয়ে চেষ্টা করুন।	Petrol station	Intermediate
+w595	Thank you. Have a nice day.	ধন্যবাদ। আপনার দিনটি শুভ হোক।	থ্যাংক ইউ। হ্যাভ আ নাইস ডে।	Thank you. Have a nice day and drive safely.	ধন্যবাদ। আপনার দিনটি শুভ হোক, নিরাপদে গাড়ি চালান।	Petrol station	Beginner
+w596	Regular petrol	সাধারণ পেট্রল	রেগুলার পেট্রল	Do you want regular petrol or super?	আপনি কি সাধারণ পেট্রল নাকি সুপার নেবেন?	Petrol station	Beginner
+w597	Super petrol	সুপার পেট্রল	সুপার পেট্রল	Super petrol is on pump two.	সুপার পেট্রল দুই নম্বর পাম্পে আছে।	Petrol station	Beginner
+w598	Unleaded fuel	আনলেডেড জ্বালানি	আনলেডেড ফুয়েল	This car uses unleaded fuel.	এই গাড়িতে আনলেডেড জ্বালানি লাগে।	Petrol station	Intermediate
+w599	Turn off the engine	ইঞ্জিন বন্ধ করুন	টার্ন অফ দ্য ইঞ্জিন	Please turn off the engine before refueling.	তেল নেওয়ার আগে দয়া করে ইঞ্জিন বন্ধ করুন।	Petrol station	Beginner
+w600	Windshield wiper	গাড়ির কাচ পরিষ্কারের ওয়াইপার	উইন্ডশিল্ড ওয়াইপার	I will clean the windshield for you.	আমি আপনার গাড়ির সামনের কাচ পরিষ্কার করে দিচ্ছি।	Petrol station	Intermediate
+w601	Air pump	হাওয়া দেওয়ার পাম্প	এয়ার পাম্প	The air pump is next to the shop.	হাওয়া দেওয়ার পাম্পটি দোকানের পাশে আছে।	Petrol station	Beginner
+w602	Tyre pressure	চাকার বাতাসের চাপ	টায়ার প্রেশার	Let me check your tyre pressure.	আমি আপনার চাকার বাতাসের চাপ দেখে দিই।	Petrol station	Intermediate
+w603	Pump is out of order	পাম্পটি নষ্ট আছে	পাম্প ইজ আউট অব অর্ডার	Sorry, pump three is out of order.	দুঃখিত, তিন নম্বর পাম্পটি নষ্ট আছে।	Petrol station	Intermediate
+w604	Please pull forward	দয়া করে গাড়ি একটু সামনে নিন	প্লিজ পুল ফরওয়ার্ড	Please pull forward to pump four.	দয়া করে গাড়ি একটু সামনে নিয়ে চার নম্বর পাম্পে দাঁড়ান।	Petrol station	Intermediate
+w605	Tap your card here	আপনার কার্ড এখানে স্পর্শ করুন	ট্যাপ ইয়োর কার্ড হিয়ার	Please tap your card here to pay.	টাকা দেওয়ার জন্য দয়া করে এখানে কার্ড স্পর্শ করুন।	Petrol station	Beginner
+w606	Enter your PIN	আপনার পিন নম্বর দিন	এন্টার ইয়োর পিন	Please enter your PIN on the machine.	দয়া করে মেশিনে আপনার পিন নম্বর দিন।	Petrol station	Beginner
+w607	Here is your change	এই নিন আপনার ভাংতি টাকা	হিয়ার ইজ ইয়োর চেঞ্জ	Here is your change and receipt.	এই নিন আপনার ভাংতি টাকা ও রসিদ।	Petrol station	Beginner
+w608	Fuel spill	তেল পড়ে যাওয়া	ফুয়েল স্পিল	Sir, there is a small fuel spill at pump two.	স্যার, দুই নম্বর পাম্পে সামান্য তেল পড়েছে।	Petrol station	Intermediate
+w609	Receipt paper	রসিদের কাগজ	রিসিট পেপার	I need to change the receipt paper.	আমাকে রসিদের কাগজ বদলাতে হবে।	Petrol station	Intermediate
+w610	Price per litre	প্রতি লিটারের দাম	প্রাইস পার লিটার	Look at the board for price per litre.	প্রতি লিটারের দাম দেখতে বোর্ডে দেখুন।	Petrol station	Intermediate
+w611	Fifty litres	পঞ্চাশ লিটার	ফিফটি লিটার্স	Fifty litres of diesel, please.	দয়া করে পঞ্চাশ লিটার ডিজেল দিন।	Petrol station	Beginner
+w612	Move to the next pump	পরের পাম্পে যান	মুভ টু দ্য নেক্সট পাম্প	Please move to the next pump.	দয়া করে পরের পাম্পে যান।	Petrol station	Beginner
+w613	Please switch off your phone	দয়া করে ফোন বন্ধ রাখুন	প্লিজ সুইচ অফ ইয়োর ফোন	For safety, please switch off your phone.	নিরাপত্তার জন্য দয়া করে আপনার ফোন বন্ধ রাখুন।	Petrol station	Intermediate
+w614	Tank cap is locked	ট্যাংকের ঢাকনা লক করা আছে	ট্যাংক ক্যাপ ইজ লকড	Sir, your fuel tank cap is locked.	স্যার, আপনার তেলের ট্যাংকের ঢাকনা লক করা আছে।	Petrol station	Beginner
+w615	Please step aside	দয়া করে একটু পাশে দাঁড়ান	প্লিজ স্টেপ অ্যাসাইড	Please step aside while I clean the spill.	আমি তেল পরিষ্কার করা পর্যন্ত দয়া করে পাশে দাঁড়ান।	Petrol station	Intermediate
+w616	Emergency stop button	জরুরি থামানোর বোতাম	ইমার্জেন্সি স্টপ বাটন	Press the emergency stop button in danger.	বিপদে জরুরি থামানোর বোতামটি চাপুন।	Petrol station	Advanced
+w617	I will call my manager	আমি আমার ম্যানেজারকে ডাকছি	আই উইল কল মাই ম্যানেজার	Wait a moment, I will call my manager.	একটু অপেক্ষা করুন, আমি আমার ম্যানেজারকে ডাকছি।	Petrol station	Beginner
+w618	How can I help you?	আমি আপনাকে কীভাবে সাহায্য করতে পারি?	হাউ ক্যান আই হেল্প ইউ?	Hello! How can I help you today?	হ্যালো! আজ আমি আপনাকে কীভাবে সাহায্য করতে পারি?	Shop	Beginner
+w619	Are you looking for something?	আপনি কি কোনো কিছু খুঁজছেন?	আর ইউ লুকিং ফর সামথিং?	Are you looking for something special?	আপনি কি বিশেষ কিছু খুঁজছেন?	Shop	Beginner
+w620	It is on the top shelf	এটি উপরের তাকে আছে	ইট ইজ অন দ্য টপ শেল্ফ	The sugar is on the top shelf.	চিনি উপরের তাকে আছে।	Shop	Beginner
+w621	Right this way	এই দিকে আসুন	রাইট দিস ওয়ে	Follow me, right this way please.	আমার সাথে আসুন, দয়া করে এই দিকে।	Shop	Beginner
+w622	In stock	স্টকে আছে	ইন স্টক	Yes, we have large size in stock.	হ্যাঁ, আমাদের কাছে বড় সাইজ স্টকে আছে।	Shop	Beginner
+w623	Small size	ছোট সাইজ	স্মল সাইজ	Do you want the small size?	আপনি কি ছোট সাইজ চান?	Shop	Beginner
+w624	Medium size	মাঝারি সাইজ	মিডিয়াম সাইজ	Here is the medium size bottle.	এই নিন মাঝারি সাইজের বোতল।	Shop	Beginner
+w625	Large size	বড় সাইজ	লার্জ সাইজ	The large size saves you money.	বড় সাইজ নিলে আপনার টাকা বাঁচবে।	Shop	Beginner
+w626	Special discount	বিশেষ ছাড়	স্পেশাল ডিসকাউন্ট	There is a special discount today.	আজ একটি বিশেষ ছাড় আছে।	Shop	Beginner
+w627	Buy one get one free	একটি কিনলে একটি ফ্রি	বাই ওয়ান গেট ওয়ান ফ্রি	This juice is buy one get one free.	এই জুসে একটি কিনলে একটি ফ্রি।	Shop	Intermediate
+w628	Do you need a bag?	আপনার কি ব্যাগ লাগবে?	ডু ইউ নিড আ ব্যাগ?	Do you need a plastic bag for this?	এর জন্য কি আপনার প্লাস্টিক ব্যাগ লাগবে?	Shop	Beginner
+w629	Your total is twenty riyals	আপনার মোট বিল বিশ রিয়াল	ইয়োর টোটাল ইজ টুয়েন্টি রিয়ালস	Your total is twenty riyals, please.	আপনার মোট বিল বিশ রিয়াল হয়েছে।	Shop	Beginner
+w630	Check the expiry date	মেয়াদ শেষের তারিখ দেখুন	চেক দ্য এক্সপায়ারি ডেট	Always check the expiry date on milk.	সবসময় দুধের মেয়াদ শেষের তারিখ দেখুন।	Shop	Intermediate
+w631	Fresh stock arrived	নতুন মাল এসেছে	ফ্রেশ স্টক অ্যারাইভড	Fresh stock arrived this morning.	আজ সকালে নতুন মাল এসেছে।	Shop	Intermediate
+w632	We are open now	আমরা এখন খোলা আছি	উই আর ওপেন নাউ	Welcome! We are open now.	স্বাগতম! আমাদের দোকান এখন খোলা।	Shop	Beginner
+w633	We close at eleven	আমরা রাত এগারোটায় বন্ধ করি	উই ক্লোজ অ্যাট ইলেভেন	Today we close at eleven at night.	আজ আমরা রাত এগারোটায় দোকান বন্ধ করি।	Shop	Beginner
+w634	Sorry for the wait	অপেক্ষার জন্য দুঃখিত	সরি ফর দ্য ওয়েট	Sorry for the wait. I am ready to help.	অপেক্ষার জন্য দুঃখিত। আমি সাহায্য করতে প্রস্তুত।	Customer service	Beginner
+w635	I understand your problem	আমি আপনার সমস্যা বুঝতে পেরেছি	আই আন্ডারস্ট্যান্ড ইয়োর প্রবলেম	Sir, I understand your problem clearly.	স্যার, আমি আপনার সমস্যা পরিষ্কার বুঝতে পেরেছি।	Customer service	Intermediate
+w636	Let me check for you	আমি আপনার জন্য দেখে নিচ্ছি	লেট মি চেক ফর ইউ	Hold on, let me check for you in the back.	একটু দাঁড়ান, আমি ভিতরে আপনার জন্য দেখে নিচ্ছি।	Customer service	Beginner
+w637	Would you like to exchange it?	আপনি কি এটি বদলে নিতে চান?	উড ইউ লাইক টু এক্সচেঞ্জ ইট?	Would you like to exchange it for a new one?	আপনি কি এটি নতুন একটি দিয়ে বদলে নিতে চান?	Customer service	Intermediate
+w638	Please keep the receipt	দয়া করে রসিদটি রেখে দিন	প্লিজ কিপ দ্য রিসিট	Please keep the receipt for refunds.	টাকা ফেরত পাওয়ার জন্য দয়া করে রসিদটি রেখে দিন।	Customer service	Intermediate
+w639	Freezer	ডিপ ফ্রিজ	ফ্রিজার	Ice cream is in the freezer.	আইসক্রিম ডিপ ফ্রিজে আছে।	Shop	Beginner
+w640	Shopping basket	কেনাকাটার ঝুড়ি	শপিং বাস্কেট	Take a shopping basket near the door.	দরজার কাছ থেকে একটি কেনাকাটার ঝুড়ি নিন।	Shop	Beginner
+w641	hot tea	গরম চা	হট টি	Would you like hot tea?	আপনি কি গরম চা নেবেন?	Drinks	Beginner
+w642	black coffee	কালো কফি	ব্ল্যাক কফি	I drink black coffee in the morning.	আমি সকালে কালো কফি খাই।	Drinks	Beginner
+w643	cold juice	ঠান্ডা জুস	কোল্ড জুস	This cold juice is very fresh.	এই ঠান্ডা জুসটি খুব তাজা।	Drinks	Beginner
+w644	mineral water	মিনারেল ওয়াটার	মিনারেল ওয়াটার	Give me two bottles of mineral water.	আমাকে দুই বোতল মিনারেল ওয়াটার দিন।	Drinks	Beginner
+w645	lemonade	লেবুর শরবত	লেমনেড	Cold lemonade feels great in summer.	গরমে ঠান্ডা লেবুর শরবত খুব ভালো লাগে।	Drinks	Beginner
+w646	smoothie	ফলের স্মুদি	স্মুদি	I ordered a mango smoothie.	আমি একটি আমের স্মুদি অর্ডার করেছি।	Drinks	Intermediate
+w647	iced coffee	বরফ দেওয়া ঠান্ডা কফি	আইসড কফি	One iced coffee, please.	দয়া করে একটি আইসড কফি দিন।	Drinks	Beginner
+w648	fresh milk	তাজা দুধ	ফ্রেশ মিল্ক	We sell fresh milk every morning.	আমরা প্রতিদিন সকালে তাজা দুধ বিক্রি করি।	Drinks	Beginner
+w649	delivery	পণ্য পৌঁছে দেওয়া	ডেলিভারি	The delivery arrived on time.	ডেলিভারিটি সময়মতো পৌঁছে গেছে।	Delivery	Beginner
+w650	parcel	পার্সেল / প্যাকেট	পার্সেল	I have a parcel for Mr. Ahmed.	মি. আহমেদের জন্য আমার কাছে একটি পার্সেল আছে।	Delivery	Beginner
+w651	address	ঠিকানা	অ্যাড্রেস	Please send me your full address.	দয়া করে আমাকে আপনার পুরো ঠিকানা পাঠান।	Delivery	Beginner
+w652	location pin	লোকেশন পিন	লোকেশন পিন	Can you share your location pin?	আপনি কি আপনার লোকেশন পিন পাঠাতে পারবেন?	Delivery	Beginner
+w653	building number	ভবন নম্বর	বিল্ডিং নাম্বার	What is your building number?	আপনার ভবন নম্বর কত?	Delivery	Beginner
+w654	apartment	ফ্ল্যাট / অ্যাপার্টমেন্ট	অ্যাপার্টমেন্ট	Leave the order at apartment four.	চার নম্বর ফ্ল্যাটে অর্ডারটি রেখে দিন।	Delivery	Beginner
+w655	call on arrival	পৌঁছে ফোন করা	কল অন অ্যারাইভাল	I will call on arrival.	আমি পৌঁছে ফোন করব।	Delivery	Intermediate
+w656	cash on delivery	পণ্য হাতে পেয়ে টাকা	ক্যাশ অন ডেলিভারি	This order is cash on delivery.	এই অর্ডারের টাকা পণ্য হাতে পেয়ে দিতে হবে।	Delivery	Intermediate
+w657	signature	স্বাক্ষর	সিগনেচার	Please put your signature here.	দয়া করে এখানে আপনার স্বাক্ষর দিন।	Delivery	Beginner
+w658	customer is waiting	কাস্টমার অপেক্ষা করছেন	কাস্টমার ইজ ওয়েটিং	Please hurry, the customer is waiting.	দয়া করে তাড়াতাড়ি করুন, কাস্টমার অপেক্ষা করছেন।	Delivery	Beginner
+w659	wrong address	ভুল ঠিকানা	রং অ্যাড্রেস	Sorry, I went to the wrong address.	দুঃখিত, আমি ভুল ঠিকানায় চলে গিয়েছিলাম।	Delivery	Beginner
+w660	delivery fee	ডেলিভারি চার্জ	ডেলিভারি ফি	The delivery fee is ten riyals.	ডেলিভারি চার্জ দশ রিয়াল।	Delivery	Beginner
+w661	received	হাতে পেয়েছি	রিসিভড	The customer received the package.	কাস্টমার প্যাকেটটি হাতে পেয়েছেন।	Delivery	Beginner
+w662	journey	যাত্রা	জার্নি	Have a safe journey!	আপনার যাত্রা নিরাপদ হোক!	Travel	Beginner
+w663	ticket	টিকিট	টিকিট	Keep your ticket safe.	আপনার টিকিট নিরাপদে রাখুন।	Travel	Beginner
+w664	map	মানচিত্র	ম্যাপ	Check the map before leaving.	বের হওয়ার আগে মানচিত্র দেখে নিন।	Travel	Beginner
+w665	bus station	বাস স্টেশন	বাস স্টেশন	Take a bus from the bus station.	বাস স্টেশন থেকে বাসে উঠুন।	Travel	Beginner
+w666	return ticket	আসা-যাওয়ার টিকিট	রিটার্ন টিকিট	I booked a return ticket to Dhaka.	আমি ঢাকায় আসা-যাওয়ার টিকিট বুক করেছি।	Travel	Intermediate
+w667	I work at a petrol station.	আমি একটি পেট্রল পাম্পে কাজ করি।	আই ওয়ার্ক অ্যাট আ পেট্রল স্টেশন।	I work at a petrol station in Riyadh.	আমি রিয়াদের একটি পেট্রল পাম্পে কাজ করি।	Everyday life	Beginner
+w668	I can open early every day.	আমি প্রতিদিন তাড়াতাড়ি খুলতে পারি।	আই ক্যান ওপেন আর্লি এভরি ডে।	Sir, I can open early every day.	স্যার, আমি প্রতিদিন তাড়াতাড়ি দোকান খুলতে পারি।	Everyday life	Beginner
+w669	Where is the nearest shop?	সবচেয়ে কাছের দোকান কোথায়?	হোয়্যার ইজ দ্য নিয়ারেস্ট শপ?	Excuse me, where is the nearest shop?	শুনুন, সবচেয়ে কাছের দোকান কোথায়?	Directions	Beginner
+w670	I need some water.	আমার একটু পানি দরকার।	আই নিড সাম ওয়াটার।	It is hot today, I need some water.	আজ খুব গরম, আমার একটু পানি দরকার।	Everyday life	Beginner
+w671	I do not understand.	আমি বুঝতে পারছি না।	আই ডু নট আন্ডারস্ট্যান্ড।	Sorry, I do not understand. Please speak slowly.	দুঃখিত, আমি বুঝতে পারছি না। দয়া করে ধীরে বলুন।	Everyday life	Beginner
+w672	Can you repeat that?	আপনি কি ওটা আবার বলতে পারবেন?	ক্যান ইউ রিপিট দ্যাট?	Sorry sir, can you repeat that?	দুঃখিত স্যার, আপনি কি ওটা আবার বলতে পারবেন?	Everyday life	Beginner
+w673	How much does it cost?	এটার দাম কত?	হাউ মাচ ডাজ ইট কস্ট?	How much does this bottle cost?	এই বোতলটির দাম কত?	Shopping	Beginner
+w674	I am learning English.	আমি ইংরেজি শিখছি।	আই অ্যাম লার্নিং ইংলিশ।	I am learning English every day.	আমি প্রতিদিন ইংরেজি শিখছি।	Everyday life	Beginner
+w675	My shift starts at eight.	আমার শিফট সকাল আটটায় শুরু হয়।	মাই শিফট স্টার্টস অ্যাট এইট।	My shift starts at eight in the morning.	আমার শিফট সকাল আটটায় শুরু হয়।	Middle East daily life	Beginner
+w676	I feel sick today.	আজ আমার শরীর ভালো লাগছে না।	আই ফিল সিক টুডে।	Sir, I feel sick today. I need to rest.	স্যার, আজ আমার শরীর ভালো লাগছে না। আমার বিশ্রাম দরকার।	Health	Beginner
+w677	Call an ambulance	অ্যাম্বুলেন্স ডাকুন	কল অ্যান অ্যাম্বুলেন্স	Please call an ambulance quickly!	দয়া করে তাড়াতাড়ি অ্যাম্বুলেন্স ডাকুন!	Health	Beginner
+w678	First aid kit	প্রাথমিক চিকিৎসার বাক্স	ফার্স্ট এইড কিট	Bring the first aid kit right away.	এখনই প্রাথমিক চিকিৎসার বাক্সটা আনো।	Safety	Beginner
+w679	twenty-one	একুশ (21)	টুয়েন্টি ওয়ান	Pump twenty-one is free.	একুশ নম্বর পাম্প খালি আছে।	Everyday life	Beginner
+w680	twenty-five	পঁচিশ (25)	টুয়েন্টি ফাইভ	The bill is twenty-five riyals.	বিল হয়েছে পঁচিশ রিয়াল।	Money	Beginner
+w681	thirty	ত্রিশ (30)	থার্টি	Please wait thirty seconds.	দয়া করে ত্রিশ সেকেন্ড অপেক্ষা করুন।	Everyday life	Beginner
+w682	thirty-six	ছত্রিশ (36)	থার্টি সিক্স	The price is thirty-six dirhams.	দাম ছত্রিশ দিরহাম।	Money	Beginner
+w683	forty	চল্লিশ (40)	ফর্টি	Forty litres of petrol, please.	দয়া করে চল্লিশ লিটার পেট্রল দিন।	Petrol station	Beginner
+w684	fifty	পঞ্চাশ (50)	ফিফটি	Here is fifty riyals.	এই নিন পঞ্চাশ রিয়াল।	Money	Beginner
+w685	sixty	ষাট (60)	সিক্সটি	I work sixty minutes per hour.	এক ঘণ্টায় ষাট মিনিট।	Everyday life	Beginner
+w686	seventy	সত্তর (70)	সেভেন্টি	The total is seventy riyals.	মোট হয়েছে সত্তর রিয়াল।	Money	Beginner
+w687	eighty	আশি (80)	এইটি	Drive under eighty on this road.	এই রাস্তায় আশির নিচে গাড়ি চালান।	Driving	Beginner
+w688	ninety	নব্বই (90)	নাইনটি	He gave me ninety dirhams.	তিনি আমাকে নব্বই দিরহাম দিলেন।	Money	Beginner
+w689	one hundred	একশো (100)	ওয়ান হান্ড্রেড	Fill it for one hundred riyals.	একশো রিয়ালের তেল ভরে দিন।	Petrol station	Beginner
+w690	five hundred	পাঁচশো (500)	ফাইভ হান্ড্রেড	Do you have change for five hundred?	আপনার কাছে পাঁচশো টাকার ভাংতি হবে?	Money	Intermediate
+w691	one thousand	এক হাজার (1,000)	ওয়ান থাউজ্যান্ড	I sent one thousand riyals home.	আমি বাড়িতে এক হাজার রিয়াল পাঠিয়েছি।	Money	Intermediate
+w692	lend	ধার দেওয়া	লেন্ড	I can lend you my charger.	আমি তোমাকে আমার চার্জার ধার দিতে পারি।	Common verbs	Intermediate
+w693	fix	মেরামত করা	ফিক্স	He will fix the pump soon.	তিনি শিগগিরই পাম্পটি ঠিক করবেন।	Common verbs	Beginner
+w694	honest	সৎ	অনেস্ট	An honest worker earns trust.	একজন সৎ কর্মী সবার বিশ্বাস অর্জন করে।	Adjectives	Beginner
+w695	patient	ধৈর্যশীল	পেশেন্ট	Be patient when talking to guests.	অতিথিদের সাথে কথা বলার সময় ধৈর্যশীল থাকো।	Adjectives	Intermediate
+w696	available	পাওয়া যাচ্ছে / খালি আছে	অ্যাভেইলেবল	Is this size available?	এই সাইজটি কি পাওয়া যাবে?	Adjectives	Intermediate
+w697	crowded	ভিড়	ক্রাউডেড	The station is crowded on Friday.	শুক্রবারে পাম্পে ভিড় থাকে।	Adjectives	Intermediate
+w698	comfortable	আরামদায়ক	কমফোর্টেবল	These work shoes are comfortable.	এই কাজের জুতাগুলো আরামদায়ক।	Adjectives	Intermediate
+w699	urgent	জরুরি	আর্জেন্ট	This message is urgent.	এই বার্তাটি জরুরি।	Adjectives	Intermediate
+w700	residence permit	বসবাসের অনুমতিপত্র (ইকামা)	রেসিডেন্স পারমিট	Always carry your residence permit.	সবসময় আপনার ইকামা সাথে রাখুন।	Immigration	Intermediate
+w701	overtime	অতিরিক্ত কাজের সময়	ওভারটাইম	I worked two hours of overtime today.	আজ আমি দুই ঘণ্টা ওভারটাইম করেছি।	Middle East daily life	Beginner
+w702	day off	ছুটির দিন	ডে অফ	Friday is my day off.	শুক্রবার আমার ছুটির দিন।	Middle East daily life	Beginner
+w703	money transfer	টাকা পাঠানো	মানি ট্রান্সফার	I did a money transfer to Bangladesh.	আমি বাংলাদেশে টাকা পাঠিয়েছি।	Money	Beginner
+w704	exchange rate	টাকার বিনিময় হার	এক্সচেঞ্জ রেট	What is today's exchange rate?	আজকের টাকার রেট কত?	Money	Intermediate
+w705	charger	চার্জার	চার্জার	Where is my phone charger?	আমার ফোনের চার্জার কোথায়?	Common nouns	Beginner
+w706	headphones	হেডফোন	হেডফোনস	Use headphones to listen quietly.	শান্তভাবে শুনতে হেডফোন ব্যবহার করো।	Common nouns	Beginner
+w707	umbrella	ছাতা	আমব্রেলা	Bring an umbrella for the sun.	রোদের জন্য একটি ছাতা সাথে নাও।	Common nouns	Beginner
+w708	straight ahead	সোজা সামনে	স্ট্রেইট অ্যাহেড	Go straight ahead and turn right.	সোজা সামনে গিয়ে ডানে ঘুরুন।	Directions	Beginner
+w709	turn right	ডানে ঘুরুন	টার্ন রাইট	Turn right after the signal.	সিগন্যালের পর ডানে ঘুরুন।	Directions	Beginner
+w710	across the street	রাস্তার ওপারে	অ্যাক্রস দ্য স্ট্রিট	The bank is across the street.	ব্যাংকটি রাস্তার ওপারে।	Directions	Intermediate
+w711	traffic light	ট্রাফিক সিগন্যাল	ট্রাফিক লাইট	Wait at the red traffic light.	লাল ট্রাফিক সিগন্যালে অপেক্ষা করুন।	Transport	Beginner
+w712	metro station	মেট্রো স্টেশন	মেট্রো স্টেশন	How do I reach the metro station?	আমি মেট্রো স্টেশনে কীভাবে যাব?	Transport	Beginner
